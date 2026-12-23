@@ -1,185 +1,149 @@
 import json
 import os
-import re
-import time
 from datetime import datetime, timezone
-from urllib.parse import urljoin
 
-import requests
-from bs4 import BeautifulSoup
+import scraper
 
-INDEX_URL = "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html"
 OUTPUT_DIR = os.environ.get("OUTPUT_DIR", "data")
 OUTPUT_FILE = os.path.join(OUTPUT_DIR, "d11_data.json")
-HEADERS = {
-    "User-Agent": "KeystoneSideline-D11Aggregator/1.0 (+https://keystonesideline.com)"
-}
+MEDIA_FILE = os.path.join(OUTPUT_DIR, "media_links.json")
+MAXPREPS_MANUAL_FILE = os.path.join(OUTPUT_DIR, "maxpreps_manual.json")
 
-TEAM_ALIASES = {
-    "allentown central catholic": "Allentown Central Catholic",
-    "central catholic": "Allentown Central Catholic",
-    "acchs": "Allentown Central Catholic",
-    "cchs": "Allentown Central Catholic",
-    "east stroudsburg - south": "East Stroudsburg South",
-    "east stroudsburg - north": "East Stroudsburg North",
-    "wilson area (11)": "Wilson Area",
-    "bethlehem catholic": "Bethlehem Catholic",
-    "becahi": "Bethlehem Catholic",
-}
-
-LEAGUE_NAMES = {
-    "Eastern Pa Conference",
-    "Schuylkill League",
-    "Colonial League",
-    "Independent",
-}
-
-
-def normalize_team(raw: str) -> str:
-    cleaned = re.sub(r"\s+", " ", raw or "").strip()
-    cleaned = re.sub(r"\s*\(\d+-\d+(?:-\d+)?\)\s*$", "", cleaned)
-    return TEAM_ALIASES.get(cleaned.lower(), cleaned)
+FALLBACK_SPORT_LINKS = [
+    {"sport": "Field Hockey", "url": "https://powerranking.gimpsoftware.com/Rankings/Field HockeyXIRanking.html"},
+    {"sport": "Football", "url": "https://powerranking.gimpsoftware.com/Rankings/FootballXIRanking.html"},
+    {"sport": "Golf - Boys", "url": "https://powerranking.gimpsoftware.com/Rankings/Golf - BoysXIRanking.html"},
+    {"sport": "Soccer - Boys", "url": "https://powerranking.gimpsoftware.com/Rankings/Soccer - BoysXIRanking.html"},
+    {"sport": "Soccer - Girls", "url": "https://powerranking.gimpsoftware.com/Rankings/Soccer - GirlsXIRanking.html"},
+    {"sport": "Tennis - Girls", "url": "https://powerranking.gimpsoftware.com/Rankings/Tennis - GirlsXIRanking.html"},
+    {"sport": "Volleyball - Girls", "url": "https://powerranking.gimpsoftware.com/Rankings/Volleyball - GirlsXIRanking.html"},
+    {"sport": "Wrestling - Boys", "url": "https://powerranking.gimpsoftware.com/Rankings/Wrestling - BoysXIRanking.html"},
+    {"sport": "Wrestling - Girls", "url": "https://powerranking.gimpsoftware.com/Rankings/Wrestling - GirlsXIRanking.html"},
+    {"sport": "Basketball - Boys", "url": "https://powerranking.gimpsoftware.com/Rankings/Basketball - BoysXIRanking.html"},
+    {"sport": "Basketball - Girls", "url": "https://powerranking.gimpsoftware.com/Rankings/Basketball - GirlsXIRanking.html"},
+    {"sport": "Baseball", "url": "https://powerranking.gimpsoftware.com/Rankings/BaseballXIRanking.html"},
+    {"sport": "Lacrosse - Boys", "url": "https://powerranking.gimpsoftware.com/Rankings/Lacrosse - BoysXIRanking.html"},
+    {"sport": "Lacrosse - Girls", "url": "https://powerranking.gimpsoftware.com/Rankings/Lacrosse - GirlsXIRanking.html"},
+    {"sport": "Softball", "url": "https://powerranking.gimpsoftware.com/Rankings/SoftballXIRanking.html"},
+    {"sport": "Tennis - Boys", "url": "https://powerranking.gimpsoftware.com/Rankings/Tennis - BoysXIRanking.html"},
+    {"sport": "Volleyball - Boys", "url": "https://powerranking.gimpsoftware.com/Rankings/Volleyball - BoysXIRanking.html"},
+]
 
 
-def _clean_int(text: str) -> int:
-    m = re.search(r"-?\d+", text or "")
-    return int(m.group(0)) if m else 0
+def game_key(date: str, team_a: str, team_b: str) -> str:
+    pair = sorted([team_a.strip().lower(), team_b.strip().lower()])
+    return f"{date}|{pair[0]}|{pair[1]}"
 
 
-def _clean_float(text: str) -> float:
-    m = re.search(r"\d+(?:\.\d+)?", text or "")
-    return float(m.group(0)) if m else 0.0
+def load_json_if_exists(path: str, default: dict) -> dict:
+    if not os.path.exists(path):
+        return default
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, dict) else default
+    except Exception as exc:
+        print(f"[WARN] Failed to parse {path}, using default: {exc}")
+        return default
 
 
-def fetch_html(url: str) -> str:
-    resp = requests.get(url, headers=HEADERS, timeout=25)
-    resp.raise_for_status()
-    return resp.text
+def scrape_sports_from_gimp() -> tuple[str, dict]:
+    index_url = getattr(
+        scraper,
+        "INDEX_URL",
+        "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html",
+    )
+    has_modular_api = all(
+        hasattr(scraper, fn)
+        for fn in ("discover_sport_links", "fetch_html", "parse_district11_html")
+    )
+
+    if has_modular_api:
+        links = scraper.discover_sport_links()
+        print(f"[INFO] Discovered {len(links)} sport links from {index_url}")
+        if not links:
+            links = FALLBACK_SPORT_LINKS
+            print(f"[WARN] Falling back to {len(links)} static District 11 sport URLs")
+
+        sports_data = {}
+        for s in links:
+            try:
+                html = scraper.fetch_html(s["url"])
+                parsed = scraper.parse_district11_html(html)
+                parsed["sourceUrl"] = s["url"]
+                sports_data[s["sport"]] = parsed
+                print(
+                    f"[OK] {s['sport']}: {len(parsed.get('classifications', {}))} classes, "
+                    f"{len(parsed.get('recentGames', []))} recent games"
+                )
+            except Exception as exc:
+                print(f"[WARN] {s['sport']} ({s['url']}): {exc}")
+        return index_url, sports_data
+
+    print("[INFO] Modular scraper API not found; invoking scraper.main() fallback")
+    if hasattr(scraper, "main"):
+        scraper.main()
+    existing = load_json_if_exists(OUTPUT_FILE, {})
+    return existing.get("source", index_url), existing.get("sports", {})
 
 
-def discover_sport_links() -> list[dict]:
-    soup = BeautifulSoup(fetch_html(INDEX_URL), "lxml")
-    sports, seen = [], set()
-    for a in soup.find_all("a", href=True):
-        name = re.sub(r"\s+", " ", a.get_text()).strip()
-        href = urljoin(INDEX_URL, a["href"])
-        if not name or href in seen or href == INDEX_URL:
-            continue
-        if "powerranking.gimpsoftware.com" not in href:
-            continue
-        seen.add(href)
-        sports.append({"sport": name, "url": href})
-    return sports
+def build_merged_payload() -> dict:
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
 
+    index_url, sports_data = scrape_sports_from_gimp()
 
-def parse_district11_html(html: str) -> dict:
-    soup = BeautifulSoup(html, "lxml")
+    if not sports_data:
+        raise RuntimeError(
+            "No sports were parsed from GIMP Software; aborting write to protect existing d11_data.json"
+        )
 
-    h2 = soup.find("h2")
-    h3 = soup.find("h3")
-    as_of = h2.get_text(" ", strip=True) if h2 else None
-    eligibility = h3.get_text(" ", strip=True) if h3 else None
+    media_links = load_json_if_exists(MEDIA_FILE, {})
+    maxpreps_manual = load_json_if_exists(MAXPREPS_MANUAL_FILE, {})
 
-    classifications = {}
-    for tbl in soup.find_all("table", attrs={"name": re.compile(r"^a+$")}):
-        rows = tbl.find_all("tr", recursive=False)
-        if not rows:
-            continue
-        header_cells = [c.get_text(" ", strip=True) for c in rows[0].find_all(["td", "th"])]
-        classification = header_cells[0] if header_cells else tbl.get("name")
-        entries = []
-        for tr in rows[1:]:
-            tds = tr.find_all("td", recursive=False)
-            if len(tds) < 9:
+    for sport_name, sport_obj in sports_data.items():
+        existing = list(sport_obj.get("recentGames", []))
+        seen = {
+            game_key(g.get("date", ""), g.get("teamA", ""), g.get("teamB", ""))
+            for g in existing
+            if g.get("teamA") and g.get("teamB")
+        }
+
+        mp_sport = maxpreps_manual.get(sport_name, {})
+        for g in mp_sport.get("games", []):
+            if not (g.get("teamA") and g.get("teamB")):
                 continue
-            link = tds[1].find("a")
-            raw_school = link.get_text(strip=True) if link else tds[1].get_text(" ", strip=True)
-            bg = (tr.get("bgcolor") or "").strip().lower()
-            entries.append({
-                "rank": _clean_int(tds[0].get_text()),
-                "school": normalize_team(raw_school),
-                "w": _clean_int(tds[2].get_text()),
-                "l": _clean_int(tds[3].get_text()),
-                "t": _clean_int(tds[4].get_text()),
-                "rating": _clean_float(tds[5].get_text()),
-                "twp": _clean_float(tds[6].get_text()),
-                "owp": _clean_float(tds[7].get_text()),
-                "gamesScheduledLeft": tds[8].get_text(" ", strip=True),
-                "playoffCutoff": bg == "#00ff33",
-                "scheduleHref": link.get("xhref") if link else None,
-            })
-        classifications[classification] = entries
+            k = game_key(g.get("date", ""), g["teamA"], g["teamB"])
+            if k not in seen:
+                entry = dict(g)
+                entry.setdefault("source", "maxpreps_manual")
+                existing.append(entry)
+                seen.add(k)
 
-    recent_games, upcoming_games, leagues = [], [], {}
-    for tbl in soup.find_all("table"):
-        banner = tbl.find("td", attrs={"colspan": "5"})
-        if not banner:
-            continue
-        title = banner.get_text(" ", strip=True)
-        if title == "Recent Games":
-            for tr in tbl.find_all("tr", recursive=False)[1:]:
-                tds = [c.get_text(" ", strip=True) for c in tr.find_all("td", recursive=False)]
-                if len(tds) == 5:
-                    recent_games.append({
-                        "date": tds[0],
-                        "result": tds[1],
-                        "teamA": normalize_team(tds[2]),
-                        "teamB": normalize_team(tds[3]),
-                        "score": tds[4],
-                    })
-        elif title.startswith("Upcoming Games"):
-            for tr in tbl.find_all("tr", recursive=False)[1:]:
-                tds = [c.get_text(" ", strip=True) for c in tr.find_all("td", recursive=False)]
-                if len(tds) >= 2:
-                    upcoming_games.append({"raw": tds})
-        elif title in LEAGUE_NAMES:
-            standings = []
-            for tr in tbl.find_all("tr", recursive=False)[1:]:
-                tds = [c.get_text(" ", strip=True) for c in tr.find_all("td", recursive=False)]
-                if len(tds) >= 4:
-                    standings.append({
-                        "school": normalize_team(tds[0]),
-                        "w": _clean_int(tds[1]),
-                        "l": _clean_int(tds[2]),
-                        "t": _clean_int(tds[3]),
-                    })
-            leagues[title] = standings
+        sport_media = media_links.get(sport_name, {})
+        for g in existing:
+            k = game_key(g.get("date", ""), g.get("teamA", ""), g.get("teamB", ""))
+            if k in sport_media:
+                g["media"] = sport_media[k]
+
+        sport_obj["recentGames"] = existing
+        sport_obj["playerStats"] = mp_sport.get("playerStats", [])
 
     return {
-        "asOf": as_of,
-        "eligibility": eligibility,
-        "classifications": classifications,
-        "recentGames": recent_games,
-        "upcomingGames": upcoming_games,
-        "leagues": leagues,
-    }
-
-
-def run_sync():
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-    sports = discover_sport_links()
-    print(f"Found {len(sports)} sport links on DistrictXISchedulePage.html")
-
-    data = {}
-    for s in sports:
-        try:
-            parsed = parse_district11_html(fetch_html(s["url"]))
-            parsed["sourceUrl"] = s["url"]
-            data[s["sport"]] = parsed
-            print(f"  - {s['sport']}: {len(parsed['classifications'])} classes, {len(parsed['recentGames'])} recent games")
-        except Exception as exc:
-            print(f"  [WARN] {s['sport']} ({s['url']}): {exc}")
-        time.sleep(0.5)
-
-    payload = {
         "updatedAt": datetime.now(timezone.utc).isoformat(),
-        "source": INDEX_URL,
-        "sports": data,
+        "source": index_url,
+        "sources": [index_url],
+        "sports": sports_data,
     }
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+
+
+def main() -> None:
+    payload = build_merged_payload()
+    tmp_file = f"{OUTPUT_FILE}.tmp"
+    with open(tmp_file, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2)
-    print(f"Saved {OUTPUT_FILE}")
+    os.replace(tmp_file, OUTPUT_FILE)
+    print(f"[DONE] Merged feed written to {OUTPUT_FILE} ({len(payload['sports'])} sports)")
 
 
 if __name__ == "__main__":
-    run_sync()
+    main()
