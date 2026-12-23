@@ -13,7 +13,6 @@ MEDIA_FILE = os.path.join(OUTPUT_DIR, "media_links.json")
 MAXPREPS_MANUAL_FILE = os.path.join(OUTPUT_DIR, "maxpreps_manual.json")
 
 INDEX_URL = "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html"
-BASE_URL = "https://powerranking.gimpsoftware.com/"
 
 HEADERS = {
     "User-Agent": (
@@ -50,7 +49,12 @@ def fetch_html(url: str) -> str:
     return resp.text
 
 
+def clean_text(val: str) -> str:
+    return " ".join(val.replace("\xa0", " ").split()).strip()
+
+
 def clean_school(name: str) -> str:
+    name = clean_text(name)
     name = re.sub(r"\s*\(11\)\s*", "", name)
     name = name.replace("East Stroudsburg - South", "East Stroudsburg South")
     name = name.replace("East Stroudsburg - North", "East Stroudsburg North")
@@ -74,14 +78,45 @@ def load_json_if_exists(path: str, default: dict) -> dict:
         return default
 
 
+def find_context_label(table) -> str:
+    parts = []
+    cur = table
+    for _ in range(8):
+        prev = cur.find_previous(["h1", "h2", "h3", "h4", "p", "div", "b", "strong"])
+        if not prev:
+            break
+        txt = clean_text(prev.get_text(" ", strip=True))
+        if txt and len(txt) < 120:
+            parts.append(txt)
+        cur = prev
+    return " | ".join(parts)
+
+
+def parse_record(cells: list[str]) -> tuple[int, int, int] | None:
+    joined = " ".join(cells)
+    m = re.search(r"\b(\d+)\s*[-–]\s*(\d+)(?:\s*[-–]\s*(\d+))?\b", joined)
+    if m:
+        return int(m.group(1)), int(m.group(2)), int(m.group(3) or 0)
+    nums = [int(c) for c in cells if re.fullmatch(r"\d+", c)]
+    if len(nums) >= 3:
+        return nums[0], nums[1], nums[2]
+    if len(nums) == 2:
+        return nums[0], nums[1], 0
+    return None
+
+
 def parse_district11_html(html: str) -> dict:
     soup = BeautifulSoup(html, "lxml")
-    text = soup.get_text(" ", strip=True)
+    full_text = clean_text(soup.get_text(" ", strip=True))
 
-    as_of_match = re.search(r"([A-Za-z \-]+ as of \d{4}-\d{2}-\d{2} \d{1,2}:\d{2} [ap]m)", text)
+    as_of_match = re.search(
+        r"([A-Za-z \-]+ as of \d{4}-\d{2}-\d{2} \d{1,2}:\d{2} [ap]m)",
+        full_text,
+        re.IGNORECASE,
+    )
     as_of = as_of_match.group(1).strip() if as_of_match else None
 
-    elig_match = re.search(r"(Must have \d+ contests to be eligible)", text, re.IGNORECASE)
+    elig_match = re.search(r"(Must have \d+ contests to be eligible)", full_text, re.IGNORECASE)
     eligibility = elig_match.group(1).strip() if elig_match else None
 
     classifications = {}
@@ -96,94 +131,112 @@ def parse_district11_html(html: str) -> dict:
 
     for table in soup.find_all("table"):
         rows = table.find_all("tr")
-        if not rows:
+        if len(rows) < 2:
             continue
-        header_text = " ".join(rows[0].get_text(" ", strip=True).split()).lower()
 
-        # Power rankings table
-        if "rating" in header_text and "twp" in header_text:
-            prev_heading = table.find_previous(["h1", "h2", "h3", "h4", "b", "strong"])
-            heading_txt = prev_heading.get_text(" ", strip=True) if prev_heading else ""
-            cls_match = re.search(r"\b([1-6]A)\b", heading_txt)
+        table_text = clean_text(table.get_text(" ", strip=True)).lower()
+        ctx = find_context_label(table).lower()
+
+        # Classification / power ranking tables
+        if "rating" in table_text or "twp" in table_text or "owp" in table_text:
+            cls_match = re.search(r"\b([1-6]A)\b", ctx.upper())
             cls_key = cls_match.group(1) if cls_match else "Open"
             entries = []
-            for tr in rows[1:]:
-                tds = [td.get_text(" ", strip=True) for td in tr.find_all(["td", "th"])]
-                if len(tds) < 6:
+            for tr in rows:
+                tds = [clean_text(td.get_text(" ", strip=True)) for td in tr.find_all(["td", "th"])]
+                if len(tds) < 4:
                     continue
-                try:
-                    rank = int(re.sub(r"\D", "", tds[0]))
-                    school = clean_school(tds[1])
-                    w, l, t = int(tds[2]), int(tds[3]), int(tds[4])
-                    rating = float(tds[5])
-                    twp = float(tds[6]) if len(tds) > 6 and tds[6] else 0.0
-                    owp = float(tds[7]) if len(tds) > 7 and tds[7] else 0.0
-                    games_left = tds[8] if len(tds) > 8 else ""
-                    link_tag = tr.find("a", href=True)
-                    schedule_href = link_tag["href"] if link_tag else None
-                    entries.append({
-                        "rank": rank,
-                        "school": school,
-                        "w": w,
-                        "l": l,
-                        "t": t,
-                        "rating": rating,
-                        "twp": twp,
-                        "owp": owp,
-                        "gamesScheduledLeft": games_left,
-                        "playoffCutoff": False,
-                        "scheduleHref": schedule_href,
-                    })
-                except Exception:
+                if not re.fullmatch(r"\d+", re.sub(r"\D", "", tds[0]) or ""):
                     continue
+                rank = int(re.sub(r"\D", "", tds[0]))
+                school = clean_school(tds[1])
+                if not school or school.lower() in ("school", "team"):
+                    continue
+
+                floats = []
+                for cell in tds[2:]:
+                    m = re.search(r"0?\.\d+", cell)
+                    if m:
+                        floats.append(float(m.group(0)))
+
+                rec = parse_record(tds[2:6]) or (0, 0, 0)
+                rating = floats[0] if len(floats) > 0 else 0.0
+                twp = floats[1] if len(floats) > 1 else 0.0
+                owp = floats[2] if len(floats) > 2 else 0.0
+
+                games_left = ""
+                for cell in tds[2:]:
+                    if re.search(r"\d+\(\d+\)", cell):
+                        games_left = cell
+                        break
+
+                link_tag = tr.find("a", href=True)
+                entries.append({
+                    "rank": rank,
+                    "school": school,
+                    "w": rec[0],
+                    "l": rec[1],
+                    "t": rec[2],
+                    "rating": rating,
+                    "twp": twp,
+                    "owp": owp,
+                    "gamesScheduledLeft": games_left,
+                    "playoffCutoff": False,
+                    "scheduleHref": link_tag["href"] if link_tag else None,
+                })
             if entries:
-                classifications[cls_key] = entries
+                classifications.setdefault(cls_key, []).extend(entries)
+            continue
 
         # Recent / upcoming games tables
-        elif "date" in header_text and ("score" in header_text or "opponent" in header_text):
-            for tr in rows[1:]:
-                tds = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
-                if len(tds) < 3:
-                    continue
-                if len(tds) >= 5 and re.match(r"^\d{2}-\d{2}$", tds[0]) and tds[1] in ("W", "L", "T"):
+        game_rows_found = 0
+        for tr in rows:
+            tds = [clean_text(td.get_text(" ", strip=True)) for td in tr.find_all("td")]
+            if len(tds) < 3:
+                continue
+            if re.fullmatch(r"\d{2}-\d{2}", tds[0]):
+                if len(tds) >= 5 and tds[1].upper() in ("W", "L", "T"):
                     recent_games.append({
                         "date": tds[0],
-                        "result": tds[1],
+                        "result": tds[1].upper(),
                         "teamA": clean_school(tds[2]),
                         "teamB": clean_school(tds[3]),
                         "score": tds[4],
                     })
-                elif re.match(r"^\d{2}-\d{2}$", tds[0]):
+                    game_rows_found += 1
+                else:
                     upcoming_games.append({"raw": tds[:4]})
+                    game_rows_found += 1
+        if game_rows_found:
+            continue
 
         # League standings tables
-        elif "school" in header_text and "w" in header_text and "l" in header_text:
-            prev_heading = table.find_previous(["h1", "h2", "h3", "h4", "b", "strong"])
-            heading_txt = (prev_heading.get_text(" ", strip=True) if prev_heading else "").lower()
-            league_name = None
-            if "eastern pa" in heading_txt or "epc" in heading_txt:
-                league_name = "Eastern Pa Conference"
-            elif "schuylkill" in heading_txt:
-                league_name = "Schuylkill League"
-            elif "colonial" in heading_txt:
-                league_name = "Colonial League"
-            elif "independent" in heading_txt:
-                league_name = "Independent"
+        league_name = None
+        if "eastern pa" in ctx or "epc" in ctx:
+            league_name = "Eastern Pa Conference"
+        elif "schuylkill" in ctx:
+            league_name = "Schuylkill League"
+        elif "colonial" in ctx:
+            league_name = "Colonial League"
+        elif "independent" in ctx:
+            league_name = "Independent"
 
-            if league_name:
-                for tr in rows[1:]:
-                    tds = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
-                    if len(tds) < 3:
-                        continue
-                    try:
-                        leagues[league_name].append({
-                            "school": clean_school(tds[0]),
-                            "w": int(tds[1]),
-                            "l": int(tds[2]),
-                            "t": int(tds[3]) if len(tds) > 3 and tds[3].isdigit() else 0,
-                        })
-                    except Exception:
-                        continue
+        if league_name:
+            for tr in rows:
+                tds = [clean_text(td.get_text(" ", strip=True)) for td in tr.find_all("td")]
+                if len(tds) < 2:
+                    continue
+                school = clean_school(tds[0])
+                if not school or school.lower() in ("school", "team"):
+                    continue
+                rec = parse_record(tds[1:])
+                if rec:
+                    leagues[league_name].append({
+                        "school": school,
+                        "w": rec[0],
+                        "l": rec[1],
+                        "t": rec[2],
+                    })
 
     return {
         "asOf": as_of,
@@ -207,7 +260,8 @@ def build_merged_payload() -> dict:
             sports_data[s["sport"]] = parsed
             print(
                 f"[OK] {s['sport']}: {len(parsed['classifications'])} classes, "
-                f"{len(parsed['recentGames'])} recent games"
+                f"{len(parsed['recentGames'])} recent games, "
+                f"{sum(len(v) for v in parsed['leagues'].values())} league rows"
             )
         except Exception as exc:
             print(f"[WARN] {s['sport']} ({s['url']}): {exc}")
@@ -215,6 +269,17 @@ def build_merged_payload() -> dict:
     if not sports_data:
         raise RuntimeError(
             "No sports were parsed from GIMP Software; aborting write to protect existing d11_data.json"
+        )
+
+    total_rows = sum(
+        sum(len(v) for v in s.get("classifications", {}).values())
+        + len(s.get("recentGames", []))
+        + sum(len(v) for v in s.get("leagues", {}).values())
+        for s in sports_data.values()
+    )
+    if total_rows == 0:
+        raise RuntimeError(
+            "Parsed 0 rows across all sports; aborting write to protect existing d11_data.json"
         )
 
     media_links = load_json_if_exists(MEDIA_FILE, {})
