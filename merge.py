@@ -18,27 +18,52 @@ def game_key(date: str, team_a: str, team_b: str) -> str:
 def load_json_if_exists(path: str, default: dict) -> dict:
     if not os.path.exists(path):
         return default
-    with open(path, "r", encoding="utf-8") as f:
-        return json.load(f)
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, dict) else default
+    except Exception as exc:
+        print(f"[WARN] Failed to parse {path}, using default: {exc}")
+        return default
+
+
+def scrape_sports_from_gimp() -> tuple[str, dict]:
+    index_url = getattr(scraper, "INDEX_URL", "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html")
+    has_modular_api = all(
+        hasattr(scraper, fn)
+        for fn in ("discover_sport_links", "fetch_html", "parse_district11_html")
+    )
+
+    if has_modular_api:
+        links = scraper.discover_sport_links()
+        print(f"[INFO] Discovered {len(links)} sport links from {index_url}")
+        sports_data = {}
+        for s in links:
+            try:
+                html = scraper.fetch_html(s["url"])
+                parsed = scraper.parse_district11_html(html)
+                parsed["sourceUrl"] = s["url"]
+                sports_data[s["sport"]] = parsed
+                print(
+                    f"[OK] {s['sport']}: {len(parsed.get('classifications', {}))} classes, "
+                    f"{len(parsed.get('recentGames', []))} recent games"
+                )
+            except Exception as exc:
+                print(f"[WARN] {s['sport']} ({s['url']}): {exc}")
+        return index_url, sports_data
+
+    # Fallback if scraper.py is a monolithic script that writes OUTPUT_FILE directly
+    print("[INFO] Modular scraper API not found; invoking scraper.main() fallback")
+    if hasattr(scraper, "main"):
+        scraper.main()
+    existing = load_json_if_exists(OUTPUT_FILE, {})
+    return existing.get("source", index_url), existing.get("sports", {})
 
 
 def build_merged_payload() -> dict:
     os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-    links = scraper.discover_sport_links()
-    print(f"[INFO] Discovered {len(links)} sport links from {scraper.INDEX_URL}")
-
-    sports_data = {}
-    for s in links:
-        try:
-            html = scraper.fetch_html(s["url"])
-            parsed = scraper.parse_district11_html(html)
-            parsed["sourceUrl"] = s["url"]
-            sports_data[s["sport"]] = parsed
-            print(f"[OK] {s['sport']}: {len(parsed.get('classifications', {}))} classes, "
-                  f"{len(parsed.get('recentGames', []))} recent games")
-        except Exception as exc:
-            print(f"[WARN] {s['sport']} ({s['url']}): {exc}")
+    index_url, sports_data = scrape_sports_from_gimp()
 
     if not sports_data:
         raise RuntimeError(
@@ -49,7 +74,7 @@ def build_merged_payload() -> dict:
     maxpreps_manual = load_json_if_exists(MAXPREPS_MANUAL_FILE, {})
 
     for sport_name, sport_obj in sports_data.items():
-        existing = sport_obj.get("recentGames", [])
+        existing = list(sport_obj.get("recentGames", []))
         seen = {
             game_key(g.get("date", ""), g.get("teamA", ""), g.get("teamB", ""))
             for g in existing
@@ -78,16 +103,18 @@ def build_merged_payload() -> dict:
 
     return {
         "updatedAt": datetime.now(timezone.utc).isoformat(),
-        "source": scraper.INDEX_URL,
-        "sources": [scraper.INDEX_URL],
+        "source": index_url,
+        "sources": [index_url],
         "sports": sports_data,
     }
 
 
 def main() -> None:
     payload = build_merged_payload()
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+    tmp_file = f"{OUTPUT_FILE}.tmp"
+    with open(tmp_file, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2)
+    os.replace(tmp_file, OUTPUT_FILE)
     print(f"[DONE] Merged feed written to {OUTPUT_FILE} ({len(payload['sports'])} sports)")
 
 
