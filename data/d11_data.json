@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:53:45.324087+00:00",
+  "updatedAt": "2026-12-24T01:59:17.438848+00:00",
   "source": "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html",
   "sources": [
     "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html"
@@ -6608,18 +6608,11 @@
           "score": "51-15"
         },
         {
-          "date": "12-22",
-          "result": "W",
-          "teamA": "Nazareth",
-          "teamB": "East Stroudsburg South 63-12 Tri-Valley d. Pottsville",
-          "score": "46-15"
-        },
-        {
           "date": "12-21",
           "result": "W",
           "teamA": "Phillipsburg (NJ)",
-          "teamB": "North Hunterdon 62-16 Pine Grove Area d. North Schuylkill",
-          "score": "35-33"
+          "teamB": "North Hunterdon",
+          "score": "62-16"
         },
         {
           "date": "12-19",
@@ -7635,13 +7628,6 @@
           "teamA": "Whitehall",
           "teamB": "Freedom",
           "score": "39-28"
-        },
-        {
-          "date": "12-22",
-          "result": "W",
-          "teamA": "Freedom",
-          "teamB": "Pleasant Valley 45-24 Nazareth Area d. East Stroudsburg South",
-          "score": "42-27"
         }
       ],
       "upcomingGames": [
@@ -7962,7 +7948,7 @@
       "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Wrestling - GirlsXIRanking.html"
     },
     "Basketball - Boys": {
-      "asOf": "Basketball - Boys as of 2026-12-23 8:48 pm",
+      "asOf": "Basketball - Boys as of 2026-12-23 8:55 pm",
       "eligibility": null,
       "classifications": {
         "1A": [
@@ -8037,9 +8023,9 @@
             "w": 3,
             "l": 5,
             "t": 0,
-            "rating": 0.329074,
+            "rating": 0.325236,
             "twp": 0.267857,
-            "owp": 0.417166,
+            "owp": 0.407805,
             "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8091,9 +8077,9 @@
             "w": 5,
             "l": 3,
             "t": 0,
-            "rating": 0.521831,
+            "rating": 0.518402,
             "twp": 0.585526,
-            "owp": 0.430172,
+            "owp": 0.421809,
             "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8115,12 +8101,12 @@
             "rank": 3,
             "school": "Marian Catholic",
             "w": 4,
-            "l": 3,
+            "l": 4,
             "t": 0,
-            "rating": 0.462105,
-            "twp": 0.520325,
-            "owp": 0.378325,
-            "gamesScheduledLeft": "22(15)",
+            "rating": 0.434959,
+            "twp": 0.438356,
+            "owp": 0.43007,
+            "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -8156,9 +8142,9 @@
             "w": 2,
             "l": 3,
             "t": 0,
-            "rating": 0.326906,
+            "rating": 0.323171,
             "twp": 0.336634,
-            "owp": 0.312907,
+            "owp": 0.303797,
             "gamesScheduledLeft": "20(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8169,9 +8155,9 @@
             "w": 0,
             "l": 7,
             "t": 0,
-            "rating": 0.254388,
+            "rating": 0.257164,
             "twp": 0.0,
-            "owp": 0.620459,
+            "owp": 0.62723,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8223,9 +8209,9 @@
             "w": 4,
             "l": 2,
             "t": 0,
-            "rating": 0.62081,
+            "rating": 0.625092,
             "twp": 0.689655,
-            "owp": 0.521739,
+            "owp": 0.532184,
             "gamesScheduledLeft": "21(15)-PP=1",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8236,9 +8222,9 @@
             "w": 4,
             "l": 3,
             "t": 0,
-            "rating": 0.53142,
+            "rating": 0.525353,
             "twp": 0.589147,
-            "owp": 0.448349,
+            "owp": 0.433551,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8249,9 +8235,9 @@
             "w": 3,
             "l": 4,
             "t": 0,
-            "rating": 0.468575,
+            "rating": 0.472242,
             "twp": 0.430657,
-            "owp": 0.523139,
+            "owp": 0.532083,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8262,9 +8248,9 @@
             "w": 3,
             "l": 6,
             "t": 0,
-            "rating": 0.437746,
+            "rating": 0.433099,
             "twp": 0.309091,
-            "owp": 0.622885,
+            "owp": 0.611551,
             "gamesScheduledLeft": "22(13)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8275,9 +8261,9 @@
             "w": 3,
             "l": 4,
             "t": 0,
-            "rating": 0.435585,
+            "rating": 0.431465,
             "twp": 0.422222,
-            "owp": 0.454813,
+            "owp": 0.444765,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8288,9 +8274,9 @@
             "w": 3,
             "l": 4,
             "t": 0,
-            "rating": 0.397684,
+            "rating": 0.391419,
             "twp": 0.413534,
-            "owp": 0.374876,
+            "owp": 0.359596,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8301,9 +8287,9 @@
             "w": 2,
             "l": 6,
             "t": 0,
-            "rating": 0.375292,
+            "rating": 0.371436,
             "twp": 0.246914,
-            "owp": 0.560033,
+            "owp": 0.550628,
             "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8325,40 +8311,40 @@
         "4A": [
           {
             "rank": 1,
-            "school": "Salisbury Township",
+            "school": "Northwestern Lehigh",
             "w": 6,
             "l": 1,
             "t": 0,
-            "rating": 0.677763,
-            "twp": 0.859259,
-            "owp": 0.416586,
+            "rating": 0.683804,
+            "twp": 0.874074,
+            "owp": 0.41,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
           {
             "rank": 2,
-            "school": "Jim Thorpe",
-            "w": 5,
+            "school": "Salisbury Township",
+            "w": 6,
             "l": 1,
             "t": 0,
-            "rating": 0.676512,
-            "twp": 0.827869,
-            "owp": 0.458705,
-            "gamesScheduledLeft": "22(16)",
+            "rating": 0.672012,
+            "twp": 0.859259,
+            "owp": 0.402559,
+            "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
           {
             "rank": 3,
-            "school": "Northwestern Lehigh",
-            "w": 6,
+            "school": "Jim Thorpe",
+            "w": 5,
             "l": 1,
             "t": 0,
-            "rating": 0.671634,
-            "twp": 0.853448,
-            "owp": 0.41,
-            "gamesScheduledLeft": "22(15)",
+            "rating": 0.657778,
+            "twp": 0.796117,
+            "owp": 0.458705,
+            "gamesScheduledLeft": "22(16)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -8394,9 +8380,9 @@
             "w": 5,
             "l": 4,
             "t": 0,
-            "rating": 0.514286,
+            "rating": 0.509555,
             "twp": 0.57377,
-            "owp": 0.428687,
+            "owp": 0.417148,
             "gamesScheduledLeft": "22(13)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8407,9 +8393,9 @@
             "w": 3,
             "l": 4,
             "t": 0,
-            "rating": 0.456966,
+            "rating": 0.461397,
             "twp": 0.459854,
-            "owp": 0.45281,
+            "owp": 0.463617,
             "gamesScheduledLeft": "23(16)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8459,9 +8445,9 @@
             "w": 1,
             "l": 7,
             "t": 0,
-            "rating": 0.29196,
+            "rating": 0.287868,
             "twp": 0.123377,
-            "owp": 0.534555,
+            "owp": 0.524576,
             "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8474,9 +8460,9 @@
             "w": 6,
             "l": 1,
             "t": 0,
-            "rating": 0.760012,
+            "rating": 0.763166,
             "twp": 0.857143,
-            "owp": 0.620239,
+            "owp": 0.627932,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8487,9 +8473,9 @@
             "w": 5,
             "l": 1,
             "t": 0,
-            "rating": 0.692589,
+            "rating": 0.687093,
             "twp": 0.842593,
-            "owp": 0.47673,
+            "owp": 0.463325,
             "gamesScheduledLeft": "22(16)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8539,9 +8525,9 @@
             "w": 2,
             "l": 6,
             "t": 0,
-            "rating": 0.390905,
+            "rating": 0.39393,
             "twp": 0.265823,
-            "owp": 0.570902,
+            "owp": 0.578281,
             "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8759,6 +8745,13 @@
           "teamA": "Mahanoy",
           "teamB": "Williams Valley",
           "score": "56-42"
+        },
+        {
+          "date": "12-23",
+          "result": "L",
+          "teamA": "Marian Catholic",
+          "teamB": "Halifax",
+          "score": "44-42"
         },
         {
           "date": "12-23",
@@ -9405,36 +9398,176 @@
           "date": "12-22",
           "result": "W",
           "teamA": "Bethlehem Catholic",
-          "teamB": "Lehigh Valley Academy 60-58 Catasauqua d. Palmerton Area 68-59 East Stroudsburg North d. Dieruff 64-53 Liberty d. Wallenpaupack 64-41 Northampton d. Red Lion 50-49 Northwestern Lehigh d. Saucon Valley 62-29 Notre Dame GP 79, Southern Lehigh 71 Notre Dame Jr/Sr d. Salem Christian 59-44 Palisades d. Lehighton 54-44 Parkland d. Pocono Mountain East 57-43 Pocono Mountain West d. Abington Heights 61-46 Salisbury d. Northern Lehigh 47-41 Stroudsburg d. Whitehall 58-38 Wilson Area d. Bangor",
-          "score": "37-30"
+          "teamB": "Lehigh Valley Academy",
+          "score": "60-58"
+        },
+        {
+          "date": "12-22",
+          "result": "W",
+          "teamA": "Southern Lehigh 71 Notre Dame Jr/Sr",
+          "teamB": "Salem Christian",
+          "score": "59-44"
+        },
+        {
+          "date": "12-22",
+          "result": "W",
+          "teamA": "Salisbury",
+          "teamB": "Northern Lehigh",
+          "score": "47-41"
+        },
+        {
+          "date": "12-22",
+          "result": "W",
+          "teamA": "Blue Mountain",
+          "teamB": "Panther Valley",
+          "score": "58-49"
+        },
+        {
+          "date": "12-22",
+          "result": "W",
+          "teamA": "Dieruff",
+          "teamB": "East Stroudsburg South",
+          "score": "52-22"
         },
         {
           "date": "12-21",
           "result": "W",
-          "teamA": "Blue Mountain",
-          "teamB": "Panther Valley 58-49 Dieruff d. East Stroudsburg South 52-22 Easton Area d. Warren Hills (NJ) 56-49 Emmaus d. Daniel Boone 71-64 OT Freedom d. Northampton 55-51 Lehigh Valley Academy d. East Stroudsburg North 52-43 Marian Catholic d. Our Lady of Lourdes Regional 59-31 Minersville d. Williams Valley 58-44 Palisades d. Pen Argyl 37-35 Phillipsburg (NJ) d. Pope John 51-35 Pottsville d. North Schuylkill 54-52 Saucon Valley d. Quakertown 51-43 Schuylkill Haven d. Tri-Valley 56-44 Shenandoah Valley d. Mahanoy Area 59-47 Tamaqua Area d. Pine Grove Area 69-56 Weatherly d. Nativity BVM",
-          "score": "52-39"
+          "teamA": "OT Freedom",
+          "teamB": "Northampton",
+          "score": "55-51"
+        },
+        {
+          "date": "12-21",
+          "result": "W",
+          "teamA": "Lehigh Valley Academy",
+          "teamB": "East Stroudsburg North",
+          "score": "52-43"
+        },
+        {
+          "date": "12-21",
+          "result": "W",
+          "teamA": "Phillipsburg (NJ)",
+          "teamB": "Pope John",
+          "score": "51-35"
+        },
+        {
+          "date": "12-21",
+          "result": "W",
+          "teamA": "Saucon Valley",
+          "teamB": "Quakertown",
+          "score": "51-43"
+        },
+        {
+          "date": "12-21",
+          "result": "W",
+          "teamA": "Bethlehem Catholic",
+          "teamB": "Lehigh Valley Academy",
+          "score": "60-58"
+        },
+        {
+          "date": "12-21",
+          "result": "W",
+          "teamA": "Catasauqua",
+          "teamB": "Palmerton",
+          "score": "68-59"
         },
         {
           "date": "12-19",
           "result": "W",
           "teamA": "Bethlehem Catholic",
-          "teamB": "Central Catholic 71-52 Conwell Egan d. Executive Education Academy 65-49 East Stroudsburg South d. Pocono Mountain East 39-34 Freedom d. Whitehall 55-39 Jim Thorpe d. Palisades 50-37 Lehigh Valley Academy d. New Hope-Solebury 76-51 Lewisburg d. North Schuylkill 64-52 Liberty d. Dieruff 54-39 Mahanoy Area d. Marian Catholic 51-50 Parkland d. Nazareth Area 48-44 Pocono Mountain West d. Pleasant Valley 51-39 Salisbury d. Lehighton 47-31 Schuylkill Haven d. Oley Valley 76-54 Schuylkill Valley d. Blue Mountain 54-49 Stroudsburg d. East Stroudsburg North 74-53 Tulpehocken d. Pine Grove Area 54-33 Weatherly d. Notre Dame Jr/Sr 53-51 Wilson Area d. Moravian Academy 71-39 William Allen d. Northampton",
-          "score": "44-37"
+          "teamB": "Central Catholic",
+          "score": "71-52"
+        },
+        {
+          "date": "12-19",
+          "result": "W",
+          "teamA": "Conwell Egan",
+          "teamB": "Executive Education Academy",
+          "score": "65-49"
+        },
+        {
+          "date": "12-19",
+          "result": "W",
+          "teamA": "Lehigh Valley Academy",
+          "teamB": "New Hope-Solebury",
+          "score": "76-51"
+        },
+        {
+          "date": "12-19",
+          "result": "W",
+          "teamA": "Salisbury",
+          "teamB": "Lehighton",
+          "score": "47-31"
+        },
+        {
+          "date": "12-19",
+          "result": "W",
+          "teamA": "Bethlehem Catholic",
+          "teamB": "Lehigh Valley Academy",
+          "score": "60-58"
+        },
+        {
+          "date": "12-19",
+          "result": "W",
+          "teamA": "Catasauqua",
+          "teamB": "Palmerton",
+          "score": "68-59"
         },
         {
           "date": "12-18",
           "result": "W",
-          "teamA": "Bethlehem Christian",
-          "teamB": "Calvary Baptist 52-28 Executive Education Academy d. Archbishop Carroll 61-57 Lehigh Valley Academy d. Lincoln Leadership Academy 77-48 Northwestern Lehigh d. Catasauqua 61-58 Plumstead Christian School d. Palisades 39-33 Southern Lehigh d. Palmerton",
-          "score": "79-50"
+          "teamA": "Executive Education Academy",
+          "teamB": "Archbishop Carroll",
+          "score": "61-57"
+        },
+        {
+          "date": "12-18",
+          "result": "W",
+          "teamA": "Lehigh Valley Academy",
+          "teamB": "Lincoln Leadership Academy",
+          "score": "77-48"
+        },
+        {
+          "date": "12-18",
+          "result": "W",
+          "teamA": "Bethlehem Catholic",
+          "teamB": "Lehigh Valley Academy",
+          "score": "60-58"
+        },
+        {
+          "date": "12-18",
+          "result": "W",
+          "teamA": "Catasauqua",
+          "teamB": "Palmerton",
+          "score": "68-59"
         },
         {
           "date": "12-17",
           "result": "W",
-          "teamA": "Bangor",
-          "teamB": "Palmerton Area 41-33 Bethlehem Catholic d. Nazareth Area 78-76 Bethlehem Christian d. Quakertown Christian 64-47 Blue Mountain d. Pine Grove Area 60-34 Catasauqua d. Saucon Valley 48-45 Easton Area d. Freedom 53-50 Emmaus d. East Stroudsburg South 55-37 Jim Thorpe d. Salisbury 47-45 Lehighton d. Pen Argyl 46-41 Liberty d. Northampton 45-40 Marian Catholic d. Williams Valley 59-20 Minersville d. Our Lady of Lourdes Regional 50-19 Nativity BVM d. Tri-Valley 54-51 North Schuylkill d. Shenandoah Valley 55-41 Northern Lehigh d. Wilson Area 68-62 Notre Dame Jr/Sr d. Innovative Arts Academy Charter 63-52 Pocono Mountain West d. William Allen 42-40 Pottsville d. Mahanoy Area 57-31 Schuylkill Haven d. Weatherly 78-38 Southern Lehigh d. Northwestern Lehigh 44-41 Stroudsburg d. Central Catholic 61-37 Whitehall d. Pleasant Valley",
-          "score": "50-35"
+          "teamA": "Jim Thorpe",
+          "teamB": "Salisbury",
+          "score": "47-45"
+        },
+        {
+          "date": "12-17",
+          "result": "W",
+          "teamA": "Stroudsburg",
+          "teamB": "Central Catholic",
+          "score": "61-37"
+        },
+        {
+          "date": "12-17",
+          "result": "W",
+          "teamA": "Bethlehem Catholic",
+          "teamB": "Lehigh Valley Academy",
+          "score": "60-58"
+        },
+        {
+          "date": "12-17",
+          "result": "W",
+          "teamA": "Catasauqua",
+          "teamB": "Palmerton",
+          "score": "68-59"
         }
       ],
       "upcomingGames": [
@@ -9500,19 +9633,6 @@
             "12-23",
             "William Allen",
             "Allentown Central Catholic",
-            ""
-          ]
-        },
-        {
-          "date": "12-23",
-          "teamA": "Marian Catholic",
-          "teamB": "Halifax",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Marian Catholic",
-            "Halifax",
             ""
           ]
         },
@@ -10439,13 +10559,13 @@
             "t": 0
           },
           {
-            "school": "Freedom",
+            "school": "East Stroudsburg North",
             "w": 3,
             "l": 3,
             "t": 0
           },
           {
-            "school": "East Stroudsburg North",
+            "school": "Freedom",
             "w": 3,
             "l": 3,
             "t": 0
@@ -10469,13 +10589,13 @@
             "t": 0
           },
           {
-            "school": "East Stroudsburg South",
+            "school": "Allentown Central Catholic",
             "w": 1,
             "l": 4,
             "t": 0
           },
           {
-            "school": "Allentown Central Catholic",
+            "school": "East Stroudsburg South",
             "w": 1,
             "l": 4,
             "t": 0
@@ -12031,37 +12151,93 @@
         {
           "date": "12-22",
           "result": "W",
-          "teamA": "Blue Mountain",
-          "teamB": "Panther Valley 49-26 Catasauqua d. Palmerton Area 38-32 Lehighton d. Palisades 43-29 Minersville d. Mahanoy Area 38-36 Nativity BVM d. Weatherly 36-25 North Schuylkill d. Pottsville 43-34 Northern Lehigh d. Salisbury 46-38 Northwestern Lehigh d. Saucon Valley 56-47 Notre Dame GP d. Southern Lehigh 39-34 Notre Dame Jr/Sr d. Salem Christian 45-43 Our Lady of Lourdes Regional d. Marian Catholic 52-35 Phillipsburg (NJ) d. Montgomery 39-28 Pittston Area d. Pocono Mountain West 62-19 Schuylkill Haven d. Tri-Valley 68-20 Shenandoah Valley d. Williams Valley 44-22 Tamaqua Area d. Pine Grove Area 47-30 Whitehall d. Liberty 61-38 Wilson Area d. Bangor",
-          "score": "41-13"
+          "teamA": "Northern Lehigh",
+          "teamB": "Salisbury",
+          "score": "46-38"
+        },
+        {
+          "date": "12-22",
+          "result": "W",
+          "teamA": "Notre Dame GP",
+          "teamB": "Southern Lehigh",
+          "score": "39-34"
+        },
+        {
+          "date": "12-22",
+          "result": "W",
+          "teamA": "Phillipsburg (NJ)",
+          "teamB": "Montgomery",
+          "score": "39-28"
         },
         {
           "date": "12-21",
           "result": "W",
           "teamA": "Central Catholic",
-          "teamB": "Saucon Valley 57-53 Lincoln Leadership Academy d. Stroudsburg 51-50 Northampton d. Freedom 54-43 Palmerton Area d. Lehigh Valley Academy 37-22 Pen Argyl d. Palisades 45-13 Southern Lehigh d. Pleasant Valley 56-23 Valley View d. Parkland",
-          "score": "39-37"
+          "teamB": "Saucon Valley",
+          "score": "57-53"
+        },
+        {
+          "date": "12-21",
+          "result": "W",
+          "teamA": "Lincoln Leadership Academy",
+          "teamB": "Stroudsburg",
+          "score": "51-50"
+        },
+        {
+          "date": "12-21",
+          "result": "W",
+          "teamA": "Palmerton",
+          "teamB": "Lehigh Valley Academy",
+          "score": "37-22"
         },
         {
           "date": "12-19",
           "result": "W",
-          "teamA": "East Stroudsburg North",
-          "teamB": "Stroudsburg 44-43 Hazleton Area d. Emmaus 105-86 Jim Thorpe d. Palisades 40-11 Liberty d. Dieruff 62-44 North Schuylkill d. Shamokin 57-47 Northampton d. William Allen 45-38 Parkland d. Nazareth Area 45-42 Pen Argyl d. Northern Lehigh 37-8 Phillipsburg (NJ) d. Warren Hills 50-32 Pine Grove Area d. Lehigh Valley Academy 57-36 Pocono Mountain East d. East Stroudsburg South 33-29 Pocono Mountain West d. Pleasant Valley 41-18 Salisbury d. Lehighton 39-37 Schuylkill Valley d. Blue Mountain 42-39 Shenandoah Valley d. Notre Dame Jr/Sr 82-12 Whitehall d. Freedom",
-          "score": "53-35"
+          "teamA": "Phillipsburg (NJ)",
+          "teamB": "Warren Hills",
+          "score": "50-32"
+        },
+        {
+          "date": "12-19",
+          "result": "W",
+          "teamA": "Pine Grove",
+          "teamB": "Lehigh Valley Academy",
+          "score": "57-36"
+        },
+        {
+          "date": "12-19",
+          "result": "W",
+          "teamA": "Salisbury",
+          "teamB": "Lehighton",
+          "score": "39-37"
         },
         {
           "date": "12-18",
           "result": "W",
-          "teamA": "Bethlehem Christian",
-          "teamB": "Calvary Baptist 52-16 Blue Mountain d. Pine Grove Area 49-35 Jim Thorpe d. Palisades 40-11 Marian Catholic d. Williams Valley 56-24 Minersville d. North Schuylkill 49-45 Northwestern Lehigh d. Catasauqua 68-41 Notre Dame GP d. Bangor 44-13 Our Lady of Lourdes Regional d. Shenandoah Valley 33-16 Parkland d. Pocono Mountain East 52-10 Pottsville d. Mahanoy Area 36-21 Schuylkill Haven d. Weatherly 55-17 Southern Lehigh d. Palmerton Area 37-27 Tri-Valley d. Nativity BVM",
-          "score": "51-31"
+          "teamA": "Notre Dame GP",
+          "teamB": "Bangor",
+          "score": "44-13"
         },
         {
           "date": "12-17",
           "result": "W",
-          "teamA": "Bethlehem Christian",
-          "teamB": "Quakertown Christian 45-17 Dieruff d. East Stroudsburg North 56-17 Easton Area d. Freedom 65-27 Emmaus d. East Stroudsburg South 74-24 Jim Thorpe d. Salisbury 36-28 Lincoln Leadership Academy d. Lehigh Valley Academy 41-36 Nazareth Area d. Bethlehem Catholic 65-54 Northampton d. Liberty 54-41 Northwestern Lehigh d. Southern Lehigh 45-33 Notre Dame GP d. Moravian Academy 34-31 Palmerton Area d. Bangor 29-24 Pen Argyl d. Lehighton 45-32 Saucon Valley d. Catasauqua 34-23 Whitehall d. Pleasant Valley 58-6 William Allen d. Pocono Mountain West 61-34 Wilson Area d. Northern Lehigh",
-          "score": "53-25"
+          "teamA": "Jim Thorpe",
+          "teamB": "Salisbury",
+          "score": "36-28"
+        },
+        {
+          "date": "12-17",
+          "result": "W",
+          "teamA": "Lincoln Leadership Academy",
+          "teamB": "Lehigh Valley Academy",
+          "score": "41-36"
+        },
+        {
+          "date": "12-17",
+          "result": "W",
+          "teamA": "Notre Dame GP",
+          "teamB": "Moravian Academy",
+          "score": "34-31"
         }
       ],
       "upcomingGames": [
