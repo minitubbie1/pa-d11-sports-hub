@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:23:49.469160+00:00",
+  "updatedAt": "2026-12-24T01:32:17.647174+00:00",
   "source": "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html",
   "sources": [
     "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html"
@@ -610,8 +610,7 @@
         ],
         "Independent": []
       },
-      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Field HockeyXIRanking.html",
-      "playerStats": []
+      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Field HockeyXIRanking.html"
     },
     "Football": {
       "asOf": "Football as of 2026-10-31 9:56 pm",
@@ -1322,8 +1321,7 @@
           }
         ]
       },
-      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/FootballXIRanking.html",
-      "playerStats": []
+      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/FootballXIRanking.html"
     },
     "Golf - Boys": {
       "asOf": "Golf - Boys as of 2026-09-23 9:25 pm",
@@ -2168,8 +2166,7 @@
           }
         ]
       },
-      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Golf - BoysXIRanking.html",
-      "playerStats": []
+      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Golf - BoysXIRanking.html"
     },
     "Soccer - Boys": {
       "asOf": "Soccer - Boys as of 2026-10-24 2:23 pm",
@@ -3125,8 +3122,7 @@
           }
         ]
       },
-      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Soccer - BoysXIRanking.html",
-      "playerStats": []
+      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Soccer - BoysXIRanking.html"
     },
     "Soccer - Girls": {
       "asOf": "Soccer - Girls as of 2026-10-24 2:27 pm",
@@ -4017,8 +4013,7 @@
         ],
         "Independent": []
       },
-      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Soccer - GirlsXIRanking.html",
-      "playerStats": []
+      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Soccer - GirlsXIRanking.html"
     },
     "Tennis - Girls": {
       "asOf": "Tennis - Girls as of 2026-10-06 10:23 pm",
@@ -4701,8 +4696,7 @@
           }
         ]
       },
-      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Tennis - GirlsXIRanking.html",
-      "playerStats": []
+      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Tennis - GirlsXIRanking.html"
     },
     "Volleyball - Girls": {
       "asOf": "Volleyball - Girls as of 2026-10-22 9:46 pm",
@@ -5838,11 +5832,10 @@
           }
         ]
       },
-      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Volleyball - GirlsXIRanking.html",
-      "playerStats": []
+      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Volleyball - GirlsXIRanking.html"
     },
     "Wrestling - Boys": {
-      "asOf": "Wrestling - Boys as of 2026-12-23 8:21 pm",
+      "asOf": "Wrestling - Boys as of 2026-12-23 8:31 pm",
       "eligibility": null,
       "classifications": {
         "2A": [
@@ -5878,9 +5871,9 @@
             "w": 7,
             "l": 1,
             "t": 0,
-            "rating": 0.686292,
+            "rating": 0.689945,
             "twp": 0.87037,
-            "owp": 0.421399,
+            "owp": 0.430308,
             "gamesScheduledLeft": "12(4)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -5913,6 +5906,19 @@
           },
           {
             "rank": 6,
+            "school": "Pen Argyl",
+            "w": 5,
+            "l": 2,
+            "t": 0,
+            "rating": 0.582574,
+            "twp": 0.71223,
+            "owp": 0.395996,
+            "gamesScheduledLeft": "17(10)",
+            "playoffCutoff": false,
+            "scheduleHref": "#"
+          },
+          {
+            "rank": 7,
             "school": "North Schuylkill",
             "w": 5,
             "l": 4,
@@ -5921,19 +5927,6 @@
             "twp": 0.553073,
             "owp": 0.572665,
             "gamesScheduledLeft": "18(9)",
-            "playoffCutoff": false,
-            "scheduleHref": "#"
-          },
-          {
-            "rank": 7,
-            "school": "Pen Argyl",
-            "w": 4,
-            "l": 2,
-            "t": 0,
-            "rating": 0.555498,
-            "twp": 0.666667,
-            "owp": 0.395522,
-            "gamesScheduledLeft": "17(11)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -6060,9 +6053,9 @@
             "w": 0,
             "l": 3,
             "t": 0,
-            "rating": 0.236423,
+            "rating": 0.247679,
             "twp": 0.0,
-            "owp": 0.576642,
+            "owp": 0.604096,
             "gamesScheduledLeft": "11(8)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6205,9 +6198,9 @@
             "w": 5,
             "l": 1,
             "t": 0,
-            "rating": 0.635705,
+            "rating": 0.641596,
             "twp": 0.825,
-            "owp": 0.363305,
+            "owp": 0.377672,
             "gamesScheduledLeft": "12(6)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6218,15 +6211,28 @@
             "w": 2,
             "l": 1,
             "t": 0,
-            "rating": 0.56655,
+            "rating": 0.596173,
             "twp": 0.688525,
-            "owp": 0.391026,
+            "owp": 0.463277,
             "gamesScheduledLeft": "9(6)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
           {
             "rank": 11,
+            "school": "Whitehall",
+            "w": 2,
+            "l": 1,
+            "t": 0,
+            "rating": 0.587801,
+            "twp": 0.688525,
+            "owp": 0.442857,
+            "gamesScheduledLeft": "9(6)",
+            "playoffCutoff": false,
+            "scheduleHref": "#"
+          },
+          {
+            "rank": 12,
             "school": "Notre Dame of Green Pond",
             "w": 2,
             "l": 1,
@@ -6239,7 +6245,7 @@
             "scheduleHref": "#"
           },
           {
-            "rank": 12,
+            "rank": 13,
             "school": "Pocono Mountain East",
             "w": 5,
             "l": 4,
@@ -6248,19 +6254,6 @@
             "twp": 0.559322,
             "owp": 0.50416,
             "gamesScheduledLeft": "20(11)",
-            "playoffCutoff": false,
-            "scheduleHref": "#"
-          },
-          {
-            "rank": 13,
-            "school": "Whitehall",
-            "w": 1,
-            "l": 1,
-            "t": 0,
-            "rating": 0.525,
-            "twp": 0.525,
-            "owp": 0.525,
-            "gamesScheduledLeft": "9(7)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -6283,9 +6276,9 @@
             "w": 2,
             "l": 4,
             "t": 0,
-            "rating": 0.428658,
+            "rating": 0.440881,
             "twp": 0.424242,
-            "owp": 0.435013,
+            "owp": 0.464824,
             "gamesScheduledLeft": "11(5)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6296,9 +6289,9 @@
             "w": 2,
             "l": 4,
             "t": 0,
-            "rating": 0.377777,
+            "rating": 0.382504,
             "twp": 0.333333,
-            "owp": 0.441731,
+            "owp": 0.453261,
             "gamesScheduledLeft": "11(5)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6335,9 +6328,9 @@
             "w": 1,
             "l": 8,
             "t": 0,
-            "rating": 0.323958,
+            "rating": 0.326486,
             "twp": 0.108571,
-            "owp": 0.633904,
+            "owp": 0.640071,
             "gamesScheduledLeft": "15(6)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6421,9 +6414,23 @@
         {
           "date": "12-23",
           "result": "W",
+          "teamA": "Pen Argyl",
+          "teamB": "Catasauqua",
+          "score": "49-24"
+        },
+        {
+          "date": "12-23",
+          "result": "W",
           "teamA": "Schuylkill Haven",
           "teamB": "Schuylkill Valley",
           "score": "24-22"
+        },
+        {
+          "date": "12-23",
+          "result": "W",
+          "teamA": "Whitehall",
+          "teamB": "William Allen",
+          "score": "65-7"
         },
         {
           "date": "12-22",
@@ -6791,6 +6798,12 @@
             "t": 0
           },
           {
+            "school": "Whitehall",
+            "w": 2,
+            "l": 1,
+            "t": 0
+          },
+          {
             "school": "Bethlehem Catholic",
             "w": 1,
             "l": 0,
@@ -6798,12 +6811,6 @@
           },
           {
             "school": "William Allen",
-            "w": 1,
-            "l": 1,
-            "t": 0
-          },
-          {
-            "school": "Whitehall",
             "w": 1,
             "l": 1,
             "t": 0
@@ -6933,15 +6940,15 @@
             "t": 0
           },
           {
-            "school": "Wilson",
+            "school": "Pen Argyl",
             "w": 2,
-            "l": 1,
+            "l": 0,
             "t": 0
           },
           {
-            "school": "Pen Argyl",
-            "w": 1,
-            "l": 0,
+            "school": "Wilson",
+            "w": 2,
+            "l": 1,
             "t": 0
           },
           {
@@ -6969,13 +6976,13 @@
             "t": 0
           },
           {
-            "school": "Jim Thorpe",
+            "school": "Southern Lehigh",
             "w": 0,
             "l": 1,
             "t": 0
           },
           {
-            "school": "Southern Lehigh",
+            "school": "Jim Thorpe",
             "w": 0,
             "l": 1,
             "t": 0
@@ -7008,8 +7015,7 @@
           }
         ]
       },
-      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Wrestling - BoysXIRanking.html",
-      "playerStats": []
+      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Wrestling - BoysXIRanking.html"
     },
     "Wrestling - Girls": {
       "asOf": "Wrestling - Girls as of 2026-12-23 8:17 pm",
@@ -7918,8 +7924,7 @@
           }
         ]
       },
-      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Wrestling - GirlsXIRanking.html",
-      "playerStats": []
+      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Wrestling - GirlsXIRanking.html"
     },
     "Basketball - Boys": {
       "asOf": "Basketball - Boys as of 2026-12-23 8:20 pm",
@@ -10645,8 +10650,7 @@
           }
         ]
       },
-      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Basketball - BoysXIRanking.html",
-      "playerStats": []
+      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Basketball - BoysXIRanking.html"
     },
     "Basketball - Girls": {
       "asOf": "Basketball - Girls as of 2026-12-23 8:23 pm",
@@ -12926,8 +12930,7 @@
           }
         ]
       },
-      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Basketball - GirlsXIRanking.html",
-      "playerStats": []
+      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Basketball - GirlsXIRanking.html"
     },
     "Baseball": {
       "asOf": "Baseball as of 2026-05-15 9:39 pm",
@@ -14034,8 +14037,7 @@
           }
         ]
       },
-      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/BaseballXIRanking.html",
-      "playerStats": []
+      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/BaseballXIRanking.html"
     },
     "Lacrosse - Boys": {
       "asOf": "Lacrosse - Boys as of 2026-05-12 5:12 pm",
@@ -14385,8 +14387,7 @@
           }
         ]
       },
-      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Lacrosse - BoysXIRanking.html",
-      "playerStats": []
+      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Lacrosse - BoysXIRanking.html"
     },
     "Lacrosse - Girls": {
       "asOf": "Lacrosse - Girls as of 2026-05-12 1:47 pm",
@@ -14751,8 +14752,7 @@
           }
         ]
       },
-      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Lacrosse - GirlsXIRanking.html",
-      "playerStats": []
+      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Lacrosse - GirlsXIRanking.html"
     },
     "Softball": {
       "asOf": "Softball as of 2026-05-14 9:58 pm",
@@ -15800,8 +15800,7 @@
           }
         ]
       },
-      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/SoftballXIRanking.html",
-      "playerStats": []
+      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/SoftballXIRanking.html"
     },
     "Tennis - Boys": {
       "asOf": "Tennis - Boys as of 2026-05-08 11:27 am",
@@ -16412,8 +16411,7 @@
           }
         ]
       },
-      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Tennis - BoysXIRanking.html",
-      "playerStats": []
+      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Tennis - BoysXIRanking.html"
     },
     "Volleyball - Boys": {
       "asOf": "Volleyball - Boys as of 2026-05-14 9:59 pm",
@@ -16767,8 +16765,7 @@
           }
         ]
       },
-      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Volleyball - BoysXIRanking.html",
-      "playerStats": []
+      "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Volleyball - BoysXIRanking.html"
     }
   }
 }
