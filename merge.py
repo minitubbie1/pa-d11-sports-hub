@@ -105,6 +105,11 @@ def parse_record(cells: list[str]) -> tuple[int, int, int] | None:
     return None
 
 
+def is_leaf_table(table) -> bool:
+    """Skip outer layout/wrapper tables that contain other <table> elements."""
+    return table.find("table") is None
+
+
 def parse_district11_html(html: str) -> dict:
     soup = BeautifulSoup(html, "lxml")
     full_text = clean_text(soup.get_text(" ", strip=True))
@@ -128,36 +133,43 @@ def parse_district11_html(html: str) -> dict:
         "Colonial League": [],
         "Independent": [],
     }
+    seen_recent = set()
+    seen_upcoming = set()
 
     for table in soup.find_all("table"):
+        if not is_leaf_table(table):
+            continue
+
         rows = table.find_all("tr")
         if len(rows) < 2:
             continue
 
+        first_row_txt = clean_text(rows[0].get_text(" ", strip=True)).lower()
         table_text = clean_text(table.get_text(" ", strip=True)).lower()
         ctx = find_context_label(table).lower()
 
-        # Classification / power ranking tables
-        if "rating" in table_text or "twp" in table_text or "owp" in table_text:
-            cls_match = re.search(r"\b([1-6]A)\b", ctx.upper())
+        # Classification / Power Ranking tables
+        if "rating" in table_text and ("twp" in table_text or "owp" in table_text):
+            cls_match = re.search(r"\b([1-6]A)\b", (first_row_txt + " " + ctx).upper())
             cls_key = cls_match.group(1) if cls_match else "Open"
             entries = []
             for tr in rows:
                 tds = [clean_text(td.get_text(" ", strip=True)) for td in tr.find_all(["td", "th"])]
-                if len(tds) < 4:
+                if len(tds) < 6:
                     continue
-                if not re.fullmatch(r"\d+", re.sub(r"\D", "", tds[0]) or ""):
+                if not re.fullmatch(r"\d{1,2}", tds[0]):
                     continue
-                rank = int(re.sub(r"\D", "", tds[0]))
+                rank = int(tds[0])
                 school = clean_school(tds[1])
-                if not school or school.lower() in ("school", "team"):
+                if not school or school.lower() in ("school", "team", "1a", "2a", "3a", "4a", "5a", "6a"):
                     continue
 
                 floats = []
                 for cell in tds[2:]:
-                    m = re.search(r"0?\.\d+", cell)
-                    if m:
-                        floats.append(float(m.group(0)))
+                    if re.fullmatch(r"(?:0|1)(?:\.\d+)?", cell):
+                        val = float(cell)
+                        if 0.0 <= val <= 1.0:
+                            floats.append(val)
 
                 rec = parse_record(tds[2:6]) or (0, 0, 0)
                 rating = floats[0] if len(floats) > 0 else 0.0
@@ -185,10 +197,10 @@ def parse_district11_html(html: str) -> dict:
                     "scheduleHref": link_tag["href"] if link_tag else None,
                 })
             if entries:
-                classifications.setdefault(cls_key, []).extend(entries)
+                classifications[cls_key] = entries
             continue
 
-        # Recent / upcoming games tables
+        # Recent / Upcoming games tables
         game_rows_found = 0
         for tr in rows:
             tds = [clean_text(td.get_text(" ", strip=True)) for td in tr.find_all("td")]
@@ -196,41 +208,50 @@ def parse_district11_html(html: str) -> dict:
                 continue
             if re.fullmatch(r"\d{2}-\d{2}", tds[0]):
                 if len(tds) >= 5 and tds[1].upper() in ("W", "L", "T"):
-                    recent_games.append({
-                        "date": tds[0],
-                        "result": tds[1].upper(),
-                        "teamA": clean_school(tds[2]),
-                        "teamB": clean_school(tds[3]),
-                        "score": tds[4],
-                    })
+                    key = (tds[0], tds[1].upper(), clean_school(tds[2]), clean_school(tds[3]), tds[4])
+                    if key not in seen_recent:
+                        seen_recent.add(key)
+                        recent_games.append({
+                            "date": tds[0],
+                            "result": tds[1].upper(),
+                            "teamA": clean_school(tds[2]),
+                            "teamB": clean_school(tds[3]),
+                            "score": tds[4],
+                        })
                     game_rows_found += 1
                 else:
-                    upcoming_games.append({"raw": tds[:4]})
+                    ukey = tuple(tds[:4])
+                    if ukey not in seen_upcoming:
+                        seen_upcoming.add(ukey)
+                        upcoming_games.append({"raw": tds[:4]})
                     game_rows_found += 1
         if game_rows_found:
             continue
 
         # League standings tables
         league_name = None
-        if "eastern pa" in ctx or "epc" in ctx:
+        label_check = (first_row_txt + " " + ctx).lower()
+        if "eastern pa" in label_check or "epc" in label_check:
             league_name = "Eastern Pa Conference"
-        elif "schuylkill" in ctx:
+        elif "schuylkill" in label_check:
             league_name = "Schuylkill League"
-        elif "colonial" in ctx:
+        elif "colonial" in label_check:
             league_name = "Colonial League"
-        elif "independent" in ctx:
+        elif "independent" in label_check:
             league_name = "Independent"
 
         if league_name:
+            seen_league = set()
             for tr in rows:
                 tds = [clean_text(td.get_text(" ", strip=True)) for td in tr.find_all("td")]
                 if len(tds) < 2:
                     continue
                 school = clean_school(tds[0])
-                if not school or school.lower() in ("school", "team"):
+                if not school or school.lower() in ("school", "team", league_name.lower()):
                     continue
                 rec = parse_record(tds[1:])
-                if rec:
+                if rec and school not in seen_league:
+                    seen_league.add(school)
                     leagues[league_name].append({
                         "school": school,
                         "w": rec[0],
