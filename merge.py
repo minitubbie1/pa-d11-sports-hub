@@ -270,10 +270,44 @@ def parse_district11_html(html: str) -> dict:
     }
 
 
+def orient_away_home(game: dict) -> dict:
+    """Normalize games to Away (teamA) @ Home (teamB) when orientation metadata exists."""
+    g = dict(game)
+    if g.get("awayTeam") and g.get("homeTeam"):
+        g["teamA"] = clean_school(g["awayTeam"])
+        g["teamB"] = clean_school(g["homeTeam"])
+        return g
+    if g.get("homeFirst") or g.get("swapSides"):
+        g["teamA"], g["teamB"] = clean_school(g.get("teamB", "")), clean_school(g.get("teamA", ""))
+        if g.get("result") in ("W", "L"):
+            g["result"] = "L" if g["result"] == "W" else "W"
+        m = re.match(r"^\s*(\d+)\s*[-–]\s*(\d+)\s*$", str(g.get("score", "")))
+        if m:
+            g["score"] = f"{m.group(2)}-{m.group(1)}"
+        if isinstance(g.get("periods"), list):
+            g["periods"] = [
+                [p[1], p[0]] if isinstance(p, list) and len(p) >= 2 else p
+                for p in g["periods"]
+            ]
+    return g
+
+
 def merge_manual_game(existing_game: dict, manual_game: dict) -> dict:
     """Reconcile manual/verified MaxPreps game metadata onto an existing feed entry."""
     merged = dict(existing_game)
-    for field in ("teamA", "teamB", "score", "result", "winner", "periods", "boxScoreUrl"):
+    for field in (
+        "teamA",
+        "teamB",
+        "awayTeam",
+        "homeTeam",
+        "homeFirst",
+        "swapSides",
+        "score",
+        "result",
+        "winner",
+        "periods",
+        "boxScoreUrl",
+    ):
         if manual_game.get(field) not in (None, ""):
             merged[field] = manual_game[field]
     if manual_game.get("media"):
@@ -342,6 +376,8 @@ def build_merged_payload() -> dict:
                 entry.setdefault("source", "maxpreps_manual")
                 index_by_key[k] = len(existing)
                 existing.append(entry)
+
+        existing = [orient_away_home(g) for g in existing]
 
         sport_media = media_links.get(sport_name, {})
         for g in existing:
