@@ -126,6 +126,26 @@ def clean_media_url(url: str | None) -> str:
     return cleaned
 
 
+def current_school_year_rank() -> int:
+    now = datetime.now(timezone.utc)
+    return (now.month + 12 if now.month < 8 else now.month) * 100 + now.day
+
+
+def date_mmdd_rank(date_str: str) -> int:
+    m = re.fullmatch(r"(\d{2})-(\d{2})", clean_text(date_str))
+    if not m:
+        return 0
+    mm, dd = int(m.group(1)), int(m.group(2))
+    return (mm + 12 if mm < 8 else mm) * 100 + dd
+
+
+def flip_score_str(score: str) -> str:
+    m = re.match(r"^\s*(\d+)\s*[-–]\s*(\d+)\s*$", str(score or ""))
+    if not m:
+        return str(score or "")
+    return f"{m.group(2)}-{m.group(1)}"
+
+
 def game_key(date: str, team_a: str, team_b: str) -> str:
     pair = sorted([clean_school(team_a).lower(), clean_school(team_b).lower()])
     return f"{clean_text(date)}|{pair[0]}|{pair[1]}"
@@ -419,7 +439,7 @@ def apply_home_away_map(game: dict, sport_home_map: dict) -> dict:
     return g
 
 
-def orient_away_home(game: dict) -> dict:
+def orient_away_home(game: dict, sport_name: str = "") -> dict:
     g = dict(game)
     if g.get("awayTeam") and g.get("homeTeam"):
         new_a = clean_school(g["awayTeam"])
@@ -429,18 +449,28 @@ def orient_away_home(game: dict) -> dict:
         g["teamA"] = new_a
         g["teamB"] = new_b
         return g
+
     if g.get("homeFirst") or g.get("swapSides"):
         g["teamA"], g["teamB"] = clean_school(g.get("teamB", "")), clean_school(g.get("teamA", ""))
         if g.get("result") in ("W", "L"):
             g["result"] = "L" if g["result"] == "W" else "W"
-        m = re.match(r"^\s*(\d+)\s*[-–]\s*(\d+)\s*$", str(g.get("score", "")))
-        if m:
-            g["score"] = f"{m.group(2)}-{m.group(1)}"
+        g["score"] = flip_score_str(g.get("score", ""))
         if isinstance(g.get("periods"), list):
             g["periods"] = [
                 [p[1], p[0]] if isinstance(p, list) and len(p) >= 2 else p
                 for p in g["periods"]
             ]
+        return g
+
+    m = re.match(r"^\s*(\d+)\s*[-–]\s*(\d+)\s*$", str(g.get("score", "")))
+    if m and not g.get("winner") and not g.get("periods"):
+        a_pts, b_pts = int(m.group(1)), int(m.group(2))
+        if a_pts != b_pts:
+            low_wins = bool(re.search(r"golf", sport_name or "", re.IGNORECASE))
+            a_is_higher = a_pts < b_pts if low_wins else a_pts > b_pts
+            res = str(g.get("result", "")).upper()
+            if (res == "L" and a_is_higher) or (res == "W" and not a_is_higher):
+                g["score"] = f"{b_pts}-{a_pts}"
     return g
 
 
@@ -508,7 +538,9 @@ def merge_upcoming_games(feed_upcoming: list, manual_upcoming: list) -> list:
         else:
             seen[k] = len(merged)
             merged.append(entry)
-    return merged
+
+    cutoff = current_school_year_rank()
+    return [g for g in merged if date_mmdd_rank(g.get("date", "")) >= cutoff]
 
 
 def normalize_d11sports_date(date_label: str) -> str:
@@ -543,130 +575,4 @@ def apply_d11sports_enrichment(sports_data: dict, limit_posts: int = 5) -> None:
     for sport_name, d11_games in by_sport.items():
         recent = sports_data[sport_name].setdefault("recentGames", [])
         date_keys = {
-            game_key(g.get("date", ""), g.get("teamA", ""), g.get("teamB", ""))
-            for g in recent
-            if g.get("teamA") and g.get("teamB")
-        }
-        pair_score_keys = {
-            pair_score_key(g.get("teamA", ""), g.get("teamB", ""), g.get("score", ""))
-            for g in recent
-            if g.get("teamA") and g.get("teamB") and g.get("score")
-        }
-        added = 0
-        for item in d11_games:
-            mmdd = normalize_d11sports_date(item.get("date", ""))
-            team_a = clean_school(item.get("teamA", ""))
-            team_b = clean_school(item.get("teamB", ""))
-            score = clean_text(item.get("score", ""))
-            candidate = {
-                "date": mmdd,
-                "result": item.get("result", "W"),
-                "teamA": team_a,
-                "teamB": team_b,
-                "score": score,
-            }
-            if is_corrupt_game_row(candidate):
-                continue
-
-            dk = game_key(mmdd, team_a, team_b)
-            psk = pair_score_key(team_a, team_b, score)
-            if dk not in date_keys and psk not in pair_score_keys:
-                date_keys.add(dk)
-                pair_score_keys.add(psk)
-                recent.append(candidate)
-                added += 1
-        print(f"[D11SPORTS] {sport_name}: added {added} missing finals (no external links attached)")
-
-
-def build_merged_payload() -> dict:
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-    existing_feed = load_json_if_exists(OUTPUT_FILE, {})
-    existing_sports = existing_feed.get("sports") if isinstance(existing_feed.get("sports"), dict) else {}
-
-    sports_data = {}
-    media_links = load_json_if_exists(MEDIA_FILE, {})
-    home_teams = load_json_if_exists(HOME_TEAMS_FILE, {})
-    upcoming_manual = load_json_if_exists(UPCOMING_MANUAL_FILE, {})
-
-    with requests.Session() as session:
-        for s in SPORT_LINKS:
-            sport_name = s["sport"]
-            try:
-                html = fetch_html(s["url"], session=session)
-                parsed = parse_district11_html(html, sport_name=sport_name)
-                parsed["sourceUrl"] = s["url"]
-                row_count = (
-                    sum(len(v) for v in parsed["classifications"].values())
-                    + len(parsed["recentGames"])
-                    + len(parsed["upcomingGames"])
-                    + sum(len(v) for v in parsed["leagues"].values())
-                )
-                if row_count == 0 and sport_name in existing_sports:
-                    print(f"[WARN] {sport_name}: 0 rows parsed; keeping previous snapshot")
-                    parsed = dict(existing_sports[sport_name])
-                    parsed["sourceUrl"] = s["url"]
-                sports_data[sport_name] = parsed
-                print(
-                    f"[OK] {sport_name}: {len(parsed.get('classifications', {}))} classes, "
-                    f"{len(parsed.get('recentGames', []))} recent games, "
-                    f"{len(parsed.get('upcomingGames', []))} upcoming games, "
-                    f"{sum(len(v) for v in parsed.get('leagues', {}).values())} league rows"
-                )
-            except Exception as exc:
-                if sport_name in existing_sports:
-                    print(f"[WARN] {sport_name} ({s['url']}): {exc}; keeping previous snapshot")
-                    sports_data[sport_name] = existing_sports[sport_name]
-                else:
-                    print(f"[WARN] {sport_name} ({s['url']}): {exc}")
-
-    if not sports_data:
-        raise RuntimeError("No sports were parsed or recovered; aborting write")
-
-    total_rows = sum(
-        sum(len(v) for v in s.get("classifications", {}).values())
-        + len(s.get("recentGames", []))
-        + len(s.get("upcomingGames", []))
-        + sum(len(v) for v in s.get("leagues", {}).values())
-        for s in sports_data.values()
-    )
-    if total_rows == 0:
-        raise RuntimeError("Parsed 0 rows across all sports; aborting write")
-
-    for sport_name, sport_obj in sports_data.items():
-        existing = list(sport_obj.get("recentGames", []))
-        sport_home_map = home_teams.get(sport_name, {})
-        existing = [orient_away_home(apply_home_away_map(g, sport_home_map)) for g in existing]
-        existing = [g for g in existing if not is_corrupt_game_row(g)]
-
-        sport_media = normalize_media_map(media_links.get(sport_name, {}))
-        for g in existing:
-            g["teamA"] = clean_school(g.get("teamA", ""))
-            g["teamB"] = clean_school(g.get("teamB", ""))
-            k = game_key(g.get("date", ""), g.get("teamA", ""), g.get("teamB", ""))
-            if k in sport_media:
-                g["media"] = dict(sport_media[k])
-            else:
-                g.pop("media", None)
-
-        sport_obj["recentGames"] = existing
-        sport_obj["upcomingGames"] = merge_upcoming_games(
-            sport_obj.get("upcomingGames", []),
-            upcoming_manual.get(sport_name, {}).get("games", []),
-        )
-
-    apply_d11sports_enrichment(sports_data, limit_posts=5)
-
-    return {
-        "updatedAt": datetime.now(timezone.utc).isoformat(),
-        "source": INDEX_URL,
-        "sources": [INDEX_URL],
-        "sports": sports_data,
-    }
-
-
-def main() -> None:
-    payload = build_merged_payload()
-    tmp_file = f"{OUTPUT_FILE}.tmp"
-    with open(tmp_file, "w", encoding="utf-8") as f:
-        json.dump(payload, f, indent=2)
-    os
+            game_key(g.get
