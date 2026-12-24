@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:49:59.075346+00:00",
+  "updatedAt": "2026-12-24T01:23:49.469160+00:00",
   "source": "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html",
   "sources": [
     "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html"
@@ -103,7 +103,7 @@
           },
           {
             "rank": 8,
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 4,
             "l": 13,
             "t": 1,
@@ -170,7 +170,7 @@
           },
           {
             "rank": 2,
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 14,
             "l": 4,
             "t": 0,
@@ -392,7 +392,7 @@
         {
           "date": "10-14",
           "result": "W",
-          "teamA": "Bangor Area",
+          "teamA": "Bangor",
           "teamB": "Pen Argyl",
           "score": "1-0"
         },
@@ -414,7 +414,7 @@
           "date": "10-14",
           "result": "L",
           "teamA": "Moravian Academy",
-          "teamB": "Wilson Area",
+          "teamB": "Wilson",
           "score": "4-0"
         },
         {
@@ -548,7 +548,7 @@
             "t": 1
           },
           {
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 12,
             "l": 3,
             "t": 0
@@ -590,7 +590,7 @@
             "t": 0
           },
           {
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 4,
             "l": 11,
             "t": 1
@@ -661,7 +661,7 @@
         "2A": [
           {
             "rank": 5,
-            "school": "Mahanoy Area",
+            "school": "Mahanoy",
             "w": 4,
             "l": 6,
             "t": 0,
@@ -702,7 +702,7 @@
         "3A": [
           {
             "rank": 9,
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 1,
             "l": 9,
             "t": 0,
@@ -730,7 +730,7 @@
         "4A": [
           {
             "rank": 9,
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 2,
             "l": 8,
             "t": 0,
@@ -814,7 +814,7 @@
         {
           "date": "10-31",
           "result": "W",
-          "teamA": "Bangor Area",
+          "teamA": "Bangor",
           "teamB": "Pen Argyl",
           "score": "34-7"
         },
@@ -836,7 +836,7 @@
           "date": "10-31",
           "result": "W",
           "teamA": "Notre Dame of Green Pond",
-          "teamB": "Wilson Area",
+          "teamB": "Wilson",
           "score": "49-7"
         },
         {
@@ -912,7 +912,7 @@
         {
           "date": "10-30",
           "result": "L",
-          "teamA": "Mahanoy Area",
+          "teamA": "Mahanoy",
           "teamB": "Shenandoah Valley",
           "score": "21-12"
         },
@@ -947,7 +947,7 @@
         {
           "date": "10-30",
           "result": "L",
-          "teamA": "Pine Grove Area",
+          "teamA": "Pine Grove",
           "teamB": "Tamaqua",
           "score": "35-7"
         },
@@ -1191,7 +1191,7 @@
             "t": 0
           },
           {
-            "school": "Mahanoy Area",
+            "school": "Mahanoy",
             "w": 3,
             "l": 6,
             "t": 0
@@ -1215,7 +1215,7 @@
             "t": 0
           },
           {
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 0,
             "l": 5,
             "t": 0
@@ -1283,7 +1283,7 @@
             "t": 0
           },
           {
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 3,
             "l": 5,
             "t": 0
@@ -1295,7 +1295,7 @@
             "t": 0
           },
           {
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 1,
             "l": 8,
             "t": 0
@@ -1410,7 +1410,7 @@
           },
           {
             "rank": 11,
-            "school": "Mahanoy Area",
+            "school": "Mahanoy",
             "w": 7,
             "l": 8,
             "t": 0,
@@ -1488,7 +1488,7 @@
           },
           {
             "rank": 17,
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 0,
             "l": 18,
             "t": 0,
@@ -1568,7 +1568,7 @@
           },
           {
             "rank": 9,
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 11,
             "l": 5,
             "t": 0,
@@ -1659,7 +1659,7 @@
           },
           {
             "rank": 16,
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 4,
             "l": 10,
             "t": 0,
@@ -1809,7 +1809,7 @@
         {
           "date": "09-16",
           "result": "L",
-          "teamA": "Bangor Area",
+          "teamA": "Bangor",
           "teamB": "Pocono Mountain East",
           "score": "450-400"
         },
@@ -1879,7 +1879,7 @@
         {
           "date": "09-16",
           "result": "L",
-          "teamA": "Pine Grove Area",
+          "teamA": "Pine Grove",
           "teamB": "Millersburg",
           "score": "372-373"
         },
@@ -1901,7 +1901,7 @@
           "date": "09-16",
           "result": "L",
           "teamA": "Saucon Valley",
-          "teamB": "Wilson Area",
+          "teamB": "Wilson",
           "score": "421-432"
         }
       ],
@@ -2037,7 +2037,7 @@
             "t": 0
           },
           {
-            "school": "Mahanoy Area",
+            "school": "Mahanoy",
             "w": 7,
             "l": 7,
             "t": 0
@@ -2073,7 +2073,7 @@
             "t": 0
           },
           {
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 0,
             "l": 14,
             "t": 0
@@ -2105,7 +2105,7 @@
             "t": 0
           },
           {
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 8,
             "l": 4,
             "t": 0
@@ -2135,7 +2135,7 @@
             "t": 0
           },
           {
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 3,
             "l": 9,
             "t": 0
@@ -2310,7 +2310,7 @@
           },
           {
             "rank": 2,
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 11,
             "l": 4,
             "t": 3,
@@ -2375,7 +2375,7 @@
           },
           {
             "rank": 7,
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 10,
             "l": 7,
             "t": 1,
@@ -2533,7 +2533,7 @@
           },
           {
             "rank": 4,
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 9,
             "l": 5,
             "t": 4,
@@ -2970,7 +2970,7 @@
             "t": 0
           },
           {
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 5,
             "l": 3,
             "t": 0
@@ -3056,7 +3056,7 @@
             "t": 2
           },
           {
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 7,
             "l": 7,
             "t": 1
@@ -3068,7 +3068,7 @@
             "t": 5
           },
           {
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 6,
             "l": 5,
             "t": 3
@@ -3293,7 +3293,7 @@
           },
           {
             "rank": 6,
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 11,
             "l": 5,
             "t": 2,
@@ -3306,7 +3306,7 @@
           },
           {
             "rank": 7,
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 8,
             "l": 6,
             "t": 3,
@@ -3464,7 +3464,7 @@
           },
           {
             "rank": 5,
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 6,
             "l": 6,
             "t": 6,
@@ -3881,7 +3881,7 @@
             "t": 0
           },
           {
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 6,
             "l": 5,
             "t": 1
@@ -3955,7 +3955,7 @@
             "t": 4
           },
           {
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 7,
             "l": 4,
             "t": 3
@@ -3979,7 +3979,7 @@
             "t": 1
           },
           {
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 5,
             "l": 5,
             "t": 4
@@ -4157,7 +4157,7 @@
           },
           {
             "rank": 11,
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 3,
             "l": 9,
             "t": 0,
@@ -4302,7 +4302,7 @@
           },
           {
             "rank": 8,
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 10,
             "l": 6,
             "t": 0,
@@ -4437,7 +4437,7 @@
           "date": "10-06",
           "result": "W",
           "teamA": "Notre Dame Jr/Sr",
-          "teamB": "Wilson Area",
+          "teamB": "Wilson",
           "score": "5-0"
         },
         {
@@ -4656,13 +4656,13 @@
             "t": 0
           },
           {
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 4,
             "l": 5,
             "t": 0
           },
           {
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 3,
             "l": 6,
             "t": 0
@@ -4897,7 +4897,7 @@
           },
           {
             "rank": 2,
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 14,
             "l": 6,
             "t": 0,
@@ -4910,7 +4910,7 @@
           },
           {
             "rank": 3,
-            "school": "Mahanoy Area",
+            "school": "Mahanoy",
             "w": 11,
             "l": 7,
             "t": 0,
@@ -5466,8 +5466,8 @@
         {
           "date": "10-15",
           "result": "W",
-          "teamA": "Mahanoy Area",
-          "teamB": "Pine Grove Area",
+          "teamA": "Mahanoy",
+          "teamB": "Pine Grove",
           "score": "3-1"
         },
         {
@@ -5671,7 +5671,7 @@
             "t": 0
           },
           {
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 8,
             "l": 4,
             "t": 0
@@ -5689,7 +5689,7 @@
             "t": 0
           },
           {
-            "school": "Mahanoy Area",
+            "school": "Mahanoy",
             "w": 6,
             "l": 7,
             "t": 0
@@ -5842,7 +5842,7 @@
       "playerStats": []
     },
     "Wrestling - Boys": {
-      "asOf": "Wrestling - Boys as of 2026-12-23 6:52 pm",
+      "asOf": "Wrestling - Boys as of 2026-12-23 8:21 pm",
       "eligibility": null,
       "classifications": {
         "2A": [
@@ -5878,22 +5878,22 @@
             "w": 7,
             "l": 1,
             "t": 0,
-            "rating": 0.682524,
+            "rating": 0.686292,
             "twp": 0.87037,
-            "owp": 0.412207,
+            "owp": 0.421399,
             "gamesScheduledLeft": "12(4)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
           {
             "rank": 4,
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 6,
             "l": 2,
             "t": 0,
-            "rating": 0.668994,
+            "rating": 0.671798,
             "twp": 0.75641,
-            "owp": 0.5432,
+            "owp": 0.550039,
             "gamesScheduledLeft": "17(9)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -5904,15 +5904,28 @@
             "w": 2,
             "l": 1,
             "t": 0,
-            "rating": 0.624883,
+            "rating": 0.611447,
             "twp": 0.677966,
-            "owp": 0.548495,
+            "owp": 0.515723,
             "gamesScheduledLeft": "7(4)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
           {
             "rank": 6,
+            "school": "North Schuylkill",
+            "w": 5,
+            "l": 4,
+            "t": 0,
+            "rating": 0.561106,
+            "twp": 0.553073,
+            "owp": 0.572665,
+            "gamesScheduledLeft": "18(9)",
+            "playoffCutoff": false,
+            "scheduleHref": "#"
+          },
+          {
+            "rank": 7,
             "school": "Pen Argyl",
             "w": 4,
             "l": 2,
@@ -5921,19 +5934,6 @@
             "twp": 0.666667,
             "owp": 0.395522,
             "gamesScheduledLeft": "17(11)",
-            "playoffCutoff": false,
-            "scheduleHref": "#"
-          },
-          {
-            "rank": 7,
-            "school": "North Schuylkill",
-            "w": 4,
-            "l": 4,
-            "t": 0,
-            "rating": 0.541,
-            "twp": 0.5,
-            "owp": 0.6,
-            "gamesScheduledLeft": "18(10)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -5952,7 +5952,7 @@
           },
           {
             "rank": 9,
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 2,
             "l": 4,
             "t": 0,
@@ -6017,13 +6017,13 @@
           },
           {
             "rank": 14,
-            "school": "Mahanoy Area",
+            "school": "Mahanoy",
             "w": 2,
             "l": 5,
             "t": 0,
-            "rating": 0.386533,
+            "rating": 0.392842,
             "twp": 0.277372,
-            "owp": 0.543618,
+            "owp": 0.559006,
             "gamesScheduledLeft": "15(8)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6031,13 +6031,13 @@
           {
             "rank": 15,
             "school": "Schuylkill Haven",
-            "w": 2,
+            "w": 3,
             "l": 6,
             "t": 0,
-            "rating": 0.360444,
-            "twp": 0.2375,
-            "owp": 0.537363,
-            "gamesScheduledLeft": "13(5)",
+            "rating": 0.390392,
+            "twp": 0.318436,
+            "owp": 0.493939,
+            "gamesScheduledLeft": "13(4)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -6098,13 +6098,13 @@
           {
             "rank": 1,
             "school": "Easton",
-            "w": 7,
+            "w": 8,
             "l": 0,
             "t": 0,
-            "rating": 0.904221,
+            "rating": 0.918287,
             "twp": 1.0,
-            "owp": 0.766393,
-            "gamesScheduledLeft": "15(8)",
+            "owp": 0.800699,
+            "gamesScheduledLeft": "15(7)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -6136,7 +6136,20 @@
           },
           {
             "rank": 4,
-            "school": "Bangor Area",
+            "school": "Parkland",
+            "w": 4,
+            "l": 1,
+            "t": 0,
+            "rating": 0.722342,
+            "twp": 0.815534,
+            "owp": 0.588235,
+            "gamesScheduledLeft": "17(12)",
+            "playoffCutoff": false,
+            "scheduleHref": "#"
+          },
+          {
+            "rank": 5,
+            "school": "Bangor",
             "w": 7,
             "l": 2,
             "t": 0,
@@ -6144,19 +6157,6 @@
             "twp": 0.780347,
             "owp": 0.629339,
             "gamesScheduledLeft": "12(3)",
-            "playoffCutoff": false,
-            "scheduleHref": "#"
-          },
-          {
-            "rank": 5,
-            "school": "Parkland",
-            "w": 4,
-            "l": 1,
-            "t": 0,
-            "rating": 0.713566,
-            "twp": 0.815534,
-            "owp": 0.566832,
-            "gamesScheduledLeft": "17(12)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -6192,9 +6192,9 @@
             "w": 5,
             "l": 2,
             "t": 0,
-            "rating": 0.640093,
+            "rating": 0.650114,
             "twp": 0.730496,
-            "owp": 0.51,
+            "owp": 0.534442,
             "gamesScheduledLeft": "13(6)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6309,9 +6309,9 @@
             "w": 2,
             "l": 7,
             "t": 0,
-            "rating": 0.349289,
+            "rating": 0.351637,
             "twp": 0.212291,
-            "owp": 0.546433,
+            "owp": 0.552159,
             "gamesScheduledLeft": "13(4)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6322,9 +6322,9 @@
             "w": 2,
             "l": 6,
             "t": 0,
-            "rating": 0.336877,
+            "rating": 0.333408,
             "twp": 0.253165,
-            "owp": 0.457341,
+            "owp": 0.44888,
             "gamesScheduledLeft": "14(6)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6400,6 +6400,13 @@
         {
           "date": "12-23",
           "result": "W",
+          "teamA": "Easton",
+          "teamB": "East Stroudsburg North",
+          "score": "67-3"
+        },
+        {
+          "date": "12-23",
+          "result": "W",
           "teamA": "Freedom",
           "teamB": "Pleasant Valley",
           "score": "57-12"
@@ -6407,9 +6414,16 @@
         {
           "date": "12-23",
           "result": "L",
-          "teamA": "Mahanoy Area",
+          "teamA": "Mahanoy",
           "teamB": "North Schuylkill",
           "score": "48-17"
+        },
+        {
+          "date": "12-23",
+          "result": "W",
+          "teamA": "Schuylkill Haven",
+          "teamB": "Schuylkill Valley",
+          "score": "24-22"
         },
         {
           "date": "12-22",
@@ -6443,7 +6457,7 @@
           "date": "12-21",
           "result": "L",
           "teamA": "North Schuylkill",
-          "teamB": "Pine Grove Area",
+          "teamB": "Pine Grove",
           "score": "35-33"
         },
         {
@@ -6457,7 +6471,7 @@
           "date": "12-18",
           "result": "L",
           "teamA": "Lehighton",
-          "teamB": "Wilson Area",
+          "teamB": "Wilson",
           "score": "32-30"
         },
         {
@@ -6470,7 +6484,7 @@
         {
           "date": "12-16",
           "result": "W",
-          "teamA": "Bangor Area",
+          "teamA": "Bangor",
           "teamB": "Catasauqua",
           "score": "64-6"
         },
@@ -6554,7 +6568,7 @@
         {
           "date": "12-16",
           "result": "W",
-          "teamA": "Pine Grove Area",
+          "teamA": "Pine Grove",
           "teamB": "Tri-Valley",
           "score": "45-15"
         },
@@ -6569,7 +6583,7 @@
           "date": "12-16",
           "result": "W",
           "teamA": "Saucon Valley",
-          "teamB": "Wilson Area",
+          "teamB": "Wilson",
           "score": "49-18"
         },
         {
@@ -6582,6 +6596,11 @@
       ],
       "upcomingGames": [
         {
+          "date": "12-23",
+          "teamA": "Bethlehem Catholic",
+          "teamB": "Nazareth",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Bethlehem Catholic",
@@ -6590,6 +6609,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Dieruff",
+          "teamB": "Pocono Mountain East",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Dieruff",
@@ -6598,6 +6622,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Easton",
+          "teamB": "East Stroudsburg North",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Easton",
@@ -6606,6 +6635,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Lehighton",
+          "teamB": "Salisbury Township",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Lehighton",
@@ -6614,6 +6648,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Liberty",
+          "teamB": "Northampton",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Liberty",
@@ -6622,14 +6661,11 @@
           ]
         },
         {
-          "raw": [
-            "12-23",
-            "Mahanoy Area",
-            "North Schuylkill",
-            ""
-          ]
-        },
-        {
+          "date": "12-23",
+          "teamA": "Notre Dame of Green Pond",
+          "teamB": "Jim Thorpe",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Notre Dame of Green Pond",
@@ -6638,6 +6674,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Pen Argyl",
+          "teamB": "Catasauqua",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Pen Argyl",
@@ -6646,6 +6687,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Pocono Mountain West",
+          "teamB": "Parkland",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Pocono Mountain West",
@@ -6654,6 +6700,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Saucon Valley",
+          "teamB": "Northern Lehigh",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Saucon Valley",
@@ -6662,6 +6713,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Stroudsburg",
+          "teamB": "Emmaus",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Stroudsburg",
@@ -6670,6 +6726,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Whitehall",
+          "teamB": "William Allen",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Whitehall",
@@ -6678,14 +6739,11 @@
           ]
         },
         {
-          "raw": [
-            "12-23",
-            "Schuylkill Haven",
-            "Schuylkill Valley",
-            ""
-          ]
-        },
-        {
+          "date": "12-28",
+          "teamA": "Jim Thrope Chistmas Tournament",
+          "teamB": "Pocono Mountain East",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Jim Thrope Chistmas Tournament",
@@ -6721,14 +6779,14 @@
             "t": 0
           },
           {
-            "school": "East Stroudsburg North",
+            "school": "Easton",
             "w": 2,
             "l": 0,
             "t": 0
           },
           {
-            "school": "Easton",
-            "w": 1,
+            "school": "East Stroudsburg North",
+            "w": 2,
             "l": 0,
             "t": 0
           },
@@ -6801,7 +6859,7 @@
             "t": 0
           },
           {
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 1,
             "l": 0,
             "t": 0
@@ -6819,13 +6877,19 @@
             "t": 0
           },
           {
+            "school": "North Schuylkill",
+            "w": 1,
+            "l": 2,
+            "t": 0
+          },
+          {
             "school": "Tri-Valley",
             "w": 0,
             "l": 1,
             "t": 0
           },
           {
-            "school": "Mahanoy Area",
+            "school": "Mahanoy",
             "w": 0,
             "l": 1,
             "t": 0
@@ -6847,17 +6911,11 @@
             "w": 0,
             "l": 2,
             "t": 0
-          },
-          {
-            "school": "North Schuylkill",
-            "w": 0,
-            "l": 2,
-            "t": 0
           }
         ],
         "Colonial League": [
           {
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 4,
             "l": 0,
             "t": 0
@@ -6875,7 +6933,7 @@
             "t": 0
           },
           {
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 2,
             "l": 1,
             "t": 0
@@ -6911,13 +6969,13 @@
             "t": 0
           },
           {
-            "school": "Southern Lehigh",
+            "school": "Jim Thorpe",
             "w": 0,
             "l": 1,
             "t": 0
           },
           {
-            "school": "Jim Thorpe",
+            "school": "Southern Lehigh",
             "w": 0,
             "l": 1,
             "t": 0
@@ -6954,7 +7012,7 @@
       "playerStats": []
     },
     "Wrestling - Girls": {
-      "asOf": "Wrestling - Girls as of 2026-12-23 7:33 pm",
+      "asOf": "Wrestling - Girls as of 2026-12-23 8:17 pm",
       "eligibility": null,
       "classifications": {
         "4A": [
@@ -6977,16 +7035,16 @@
             "w": 11,
             "l": 2,
             "t": 0,
-            "rating": 0.71629,
+            "rating": 0.718533,
             "twp": 0.846154,
-            "owp": 0.529412,
+            "owp": 0.534884,
             "gamesScheduledLeft": "18(5)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
           {
             "rank": 3,
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 7,
             "l": 1,
             "t": 0,
@@ -7051,7 +7109,7 @@
           },
           {
             "rank": 8,
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 2,
             "l": 1,
             "t": 0,
@@ -7064,6 +7122,19 @@
           },
           {
             "rank": 9,
+            "school": "Northern Lehigh",
+            "w": 4,
+            "l": 3,
+            "t": 0,
+            "rating": 0.587143,
+            "twp": 0.571429,
+            "owp": 0.609756,
+            "gamesScheduledLeft": "8(1)",
+            "playoffCutoff": false,
+            "scheduleHref": "#"
+          },
+          {
+            "rank": 10,
             "school": "Liberty",
             "w": 4,
             "l": 4,
@@ -7076,7 +7147,7 @@
             "scheduleHref": "#"
           },
           {
-            "rank": 10,
+            "rank": 11,
             "school": "Pocono Mountain West",
             "w": 7,
             "l": 5,
@@ -7089,27 +7160,14 @@
             "scheduleHref": "#"
           },
           {
-            "rank": 11,
-            "school": "Northern Lehigh",
-            "w": 3,
-            "l": 3,
-            "t": 0,
-            "rating": 0.556944,
-            "twp": 0.5,
-            "owp": 0.638889,
-            "gamesScheduledLeft": "8(2)",
-            "playoffCutoff": false,
-            "scheduleHref": "#"
-          },
-          {
             "rank": 12,
             "school": "East Stroudsburg South",
             "w": 4,
             "l": 3,
             "t": 0,
-            "rating": 0.537375,
+            "rating": 0.542143,
             "twp": 0.571429,
-            "owp": 0.488372,
+            "owp": 0.5,
             "gamesScheduledLeft": "14(7)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -7120,9 +7178,9 @@
             "w": 4,
             "l": 2,
             "t": 0,
-            "rating": 0.53,
+            "rating": 0.538817,
             "twp": 0.666667,
-            "owp": 0.333333,
+            "owp": 0.354839,
             "gamesScheduledLeft": "10(4)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -7237,16 +7295,16 @@
             "w": 3,
             "l": 5,
             "t": 0,
-            "rating": 0.394219,
+            "rating": 0.397865,
             "twp": 0.375,
-            "owp": 0.421875,
+            "owp": 0.430769,
             "gamesScheduledLeft": "14(6)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
           {
             "rank": 23,
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 1,
             "l": 4,
             "t": 0,
@@ -7391,6 +7449,13 @@
       },
       "recentGames": [
         {
+          "date": "12-23",
+          "result": "W",
+          "teamA": "Northern Lehigh",
+          "teamB": "Saucon Valley",
+          "score": "48-27"
+        },
+        {
           "date": "12-22",
           "result": "L",
           "teamA": "Dieruff",
@@ -7422,55 +7487,55 @@
           "date": "12-21",
           "result": "L",
           "teamA": "North Schuylkill",
-          "teamB": "Pine Grove Area",
+          "teamB": "Pine Grove",
           "score": "51-20"
         },
         {
           "date": "12-20",
           "result": "W",
-          "teamA": "Pine Grove Area",
-          "teamB": "Donegal",
-          "score": "60-18"
-        },
-        {
-          "date": "12-20",
-          "result": "W",
-          "teamA": "Pine Grove Area",
-          "teamB": "Curwensville",
-          "score": "36-35"
-        },
-        {
-          "date": "12-20",
-          "result": "W",
-          "teamA": "Pine Grove Area",
+          "teamA": "Pine Grove",
           "teamB": "Hempfield (3)",
           "score": "48-30"
         },
         {
           "date": "12-20",
           "result": "W",
-          "teamA": "Pine Grove Area",
-          "teamB": "York Suburban",
-          "score": "54-23"
+          "teamA": "Pine Grove",
+          "teamB": "Donegal",
+          "score": "60-18"
         },
         {
           "date": "12-20",
           "result": "W",
-          "teamA": "Pine Grove Area",
+          "teamA": "Pine Grove",
+          "teamB": "Curwensville",
+          "score": "36-35"
+        },
+        {
+          "date": "12-20",
+          "result": "W",
+          "teamA": "Pine Grove",
           "teamB": "Northeastern",
           "score": "45-30"
         },
         {
           "date": "12-20",
+          "result": "W",
+          "teamA": "Pine Grove",
+          "teamB": "York Suburban",
+          "score": "54-23"
+        },
+        {
+          "date": "12-20",
           "result": "L",
-          "teamA": "Pine Grove Area",
+          "teamA": "Pine Grove",
           "teamB": "York County School of Technology",
           "score": "48-24"
         },
         {
           "date": "12-16",
           "result": "L",
-          "teamA": "Bangor Area",
+          "teamA": "Bangor",
           "teamB": "Catasauqua",
           "score": "42-27"
         },
@@ -7527,7 +7592,7 @@
           "date": "12-16",
           "result": "L",
           "teamA": "Saucon Valley",
-          "teamB": "Wilson Area",
+          "teamB": "Wilson",
           "score": "36-30"
         },
         {
@@ -7540,6 +7605,11 @@
       ],
       "upcomingGames": [
         {
+          "date": "12-23",
+          "teamA": "Easton",
+          "teamB": "East Stroudsburg North",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Easton",
@@ -7548,6 +7618,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Emmaus",
+          "teamB": "Stroudsburg",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Emmaus",
@@ -7556,6 +7631,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Northampton",
+          "teamB": "Liberty",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Northampton",
@@ -7564,6 +7644,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Palmerton",
+          "teamB": "Southern Lehigh",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Palmerton",
@@ -7572,6 +7657,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Panther Valley",
+          "teamB": "Southern Lehigh",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Panther Valley",
@@ -7580,6 +7670,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Parkland",
+          "teamB": "Pocono Mountain West",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Parkland",
@@ -7588,14 +7683,11 @@
           ]
         },
         {
-          "raw": [
-            "12-23",
-            "Saucon Valley",
-            "Northern Lehigh",
-            ""
-          ]
-        },
-        {
+          "date": "12-23",
+          "teamA": "Whitehall",
+          "teamB": "William Allen",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Whitehall",
@@ -7604,10 +7696,28 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Palmerton",
+          "teamB": "Panther Valley",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Palmerton",
             "Panther Valley",
+            ""
+          ]
+        },
+        {
+          "date": "12-23",
+          "teamA": "Saucon Valley",
+          "teamB": "Northern Lehigh",
+          "venue": "",
+          "time": "",
+          "raw": [
+            "12-23",
+            "Saucon Valley",
+            "Northern Lehigh",
             ""
           ]
         }
@@ -7675,13 +7785,13 @@
             "t": 0
           },
           {
-            "school": "Stroudsburg",
+            "school": "Pleasant Valley",
             "w": 1,
             "l": 4,
             "t": 0
           },
           {
-            "school": "Pleasant Valley",
+            "school": "Stroudsburg",
             "w": 1,
             "l": 4,
             "t": 0
@@ -7719,7 +7829,7 @@
         ],
         "Schuylkill League": [
           {
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 1,
             "l": 0,
             "t": 0
@@ -7745,13 +7855,19 @@
             "t": 0
           },
           {
-            "school": "Bangor Area",
+            "school": "Northern Lehigh",
             "w": 2,
             "l": 1,
             "t": 0
           },
           {
-            "school": "Wilson Area",
+            "school": "Bangor",
+            "w": 2,
+            "l": 1,
+            "t": 0
+          },
+          {
+            "school": "Wilson",
             "w": 1,
             "l": 1,
             "t": 0
@@ -7769,25 +7885,19 @@
             "t": 0
           },
           {
-            "school": "Northern Lehigh",
-            "w": 1,
-            "l": 1,
-            "t": 0
-          },
-          {
             "school": "Palisades",
             "w": 0,
             "l": 1,
             "t": 0
           },
           {
-            "school": "Jim Thorpe",
+            "school": "Palmerton",
             "w": 0,
             "l": 2,
             "t": 0
           },
           {
-            "school": "Palmerton",
+            "school": "Jim Thorpe",
             "w": 0,
             "l": 2,
             "t": 0
@@ -7812,7 +7922,7 @@
       "playerStats": []
     },
     "Basketball - Boys": {
-      "asOf": "Basketball - Boys as of 2026-12-23 7:17 pm",
+      "asOf": "Basketball - Boys as of 2026-12-23 8:20 pm",
       "eligibility": null,
       "classifications": {
         "1A": [
@@ -7900,9 +8010,9 @@
             "w": 2,
             "l": 5,
             "t": 0,
-            "rating": 0.295094,
+            "rating": 0.294828,
             "twp": 0.22695,
-            "owp": 0.393154,
+            "owp": 0.392507,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -7941,9 +8051,9 @@
             "w": 5,
             "l": 3,
             "t": 0,
-            "rating": 0.525606,
+            "rating": 0.521592,
             "twp": 0.585526,
-            "owp": 0.43938,
+            "owp": 0.42959,
             "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -7967,28 +8077,15 @@
             "w": 4,
             "l": 3,
             "t": 0,
-            "rating": 0.465049,
+            "rating": 0.461004,
             "twp": 0.520325,
-            "owp": 0.385504,
+            "owp": 0.37564,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
           {
             "rank": 4,
-            "school": "Williams Valley",
-            "w": 2,
-            "l": 2,
-            "t": 0,
-            "rating": 0.385048,
-            "twp": 0.425,
-            "owp": 0.327556,
-            "gamesScheduledLeft": "20(16)",
-            "playoffCutoff": false,
-            "scheduleHref": "#"
-          },
-          {
-            "rank": 5,
             "school": "Innovative Arts Academy Charter",
             "w": 2,
             "l": 2,
@@ -7997,6 +8094,19 @@
             "twp": 0.375,
             "owp": 0.393548,
             "gamesScheduledLeft": "20(16)-PP=2",
+            "playoffCutoff": false,
+            "scheduleHref": "#"
+          },
+          {
+            "rank": 5,
+            "school": "Williams Valley",
+            "w": 2,
+            "l": 2,
+            "t": 0,
+            "rating": 0.379471,
+            "twp": 0.425,
+            "owp": 0.313953,
+            "gamesScheduledLeft": "20(16)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -8112,22 +8222,22 @@
             "w": 3,
             "l": 4,
             "t": 0,
-            "rating": 0.438997,
+            "rating": 0.431788,
             "twp": 0.422222,
-            "owp": 0.463136,
+            "owp": 0.445554,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
           {
             "rank": 8,
-            "school": "Mahanoy Area",
+            "school": "Mahanoy",
             "w": 2,
             "l": 6,
             "t": 0,
-            "rating": 0.410486,
+            "rating": 0.401321,
             "twp": 0.22973,
-            "owp": 0.670599,
+            "owp": 0.648246,
             "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8160,7 +8270,7 @@
           },
           {
             "rank": 11,
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 1,
             "l": 6,
             "t": 0,
@@ -8240,7 +8350,7 @@
           },
           {
             "rank": 6,
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 5,
             "l": 4,
             "t": 0,
@@ -8266,19 +8376,6 @@
           },
           {
             "rank": 8,
-            "school": "North Schuylkill",
-            "w": 2,
-            "l": 4,
-            "t": 0,
-            "rating": 0.456494,
-            "twp": 0.339286,
-            "owp": 0.62516,
-            "gamesScheduledLeft": "22(16)",
-            "playoffCutoff": false,
-            "scheduleHref": "#"
-          },
-          {
-            "rank": 9,
             "school": "Allentown Central Catholic",
             "w": 2,
             "l": 6,
@@ -8287,6 +8384,19 @@
             "twp": 0.319444,
             "owp": 0.625822,
             "gamesScheduledLeft": "22(14)",
+            "playoffCutoff": false,
+            "scheduleHref": "#"
+          },
+          {
+            "rank": 9,
+            "school": "North Schuylkill",
+            "w": 2,
+            "l": 5,
+            "t": 0,
+            "rating": 0.4358,
+            "twp": 0.285714,
+            "owp": 0.651777,
+            "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -8346,19 +8456,6 @@
           },
           {
             "rank": 3,
-            "school": "Pottsville",
-            "w": 5,
-            "l": 1,
-            "t": 0,
-            "rating": 0.681936,
-            "twp": 0.872881,
-            "owp": 0.407162,
-            "gamesScheduledLeft": "21(15)",
-            "playoffCutoff": false,
-            "scheduleHref": "#"
-          },
-          {
-            "rank": 4,
             "school": "Blue Mountain",
             "w": 5,
             "l": 2,
@@ -8367,6 +8464,19 @@
             "twp": 0.741007,
             "owp": 0.454927,
             "gamesScheduledLeft": "22(15)",
+            "playoffCutoff": false,
+            "scheduleHref": "#"
+          },
+          {
+            "rank": 4,
+            "school": "Pottsville",
+            "w": 5,
+            "l": 2,
+            "t": 0,
+            "rating": 0.595495,
+            "twp": 0.762963,
+            "owp": 0.354503,
+            "gamesScheduledLeft": "21(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -8385,7 +8495,7 @@
           },
           {
             "rank": 6,
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 2,
             "l": 6,
             "t": 0,
@@ -8402,9 +8512,9 @@
             "w": 0,
             "l": 5,
             "t": 0,
-            "rating": 0.276523,
+            "rating": 0.280501,
             "twp": 0.0,
-            "owp": 0.674447,
+            "owp": 0.684148,
             "gamesScheduledLeft": "22(17)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8479,13 +8589,13 @@
           {
             "rank": 6,
             "school": "Easton",
-            "w": 6,
+            "w": 7,
             "l": 1,
             "t": 0,
-            "rating": 0.68732,
-            "twp": 0.904459,
-            "owp": 0.374853,
-            "gamesScheduledLeft": "22(15)",
+            "rating": 0.685633,
+            "twp": 0.917582,
+            "owp": 0.351852,
+            "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -8508,9 +8618,9 @@
             "w": 4,
             "l": 3,
             "t": 0,
-            "rating": 0.63257,
+            "rating": 0.637017,
             "twp": 0.685315,
-            "owp": 0.55667,
+            "owp": 0.567515,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8521,9 +8631,9 @@
             "w": 3,
             "l": 4,
             "t": 0,
-            "rating": 0.61068,
+            "rating": 0.613245,
             "twp": 0.539568,
-            "owp": 0.713012,
+            "owp": 0.719268,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8534,9 +8644,9 @@
             "w": 4,
             "l": 5,
             "t": 0,
-            "rating": 0.597271,
+            "rating": 0.599833,
             "twp": 0.566474,
-            "owp": 0.64159,
+            "owp": 0.647838,
             "gamesScheduledLeft": "22(13)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8573,9 +8683,9 @@
             "w": 1,
             "l": 9,
             "t": 0,
-            "rating": 0.373461,
+            "rating": 0.375445,
             "twp": 0.140244,
-            "owp": 0.709066,
+            "owp": 0.713906,
             "gamesScheduledLeft": "22(12)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8586,9 +8696,9 @@
             "w": 1,
             "l": 8,
             "t": 0,
-            "rating": 0.372131,
+            "rating": 0.374544,
             "twp": 0.16129,
-            "owp": 0.675536,
+            "owp": 0.681422,
             "gamesScheduledLeft": "22(13)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8598,16 +8708,37 @@
       "recentGames": [
         {
           "date": "12-23",
+          "result": "W",
+          "teamA": "Easton",
+          "teamB": "Quakertown Community",
+          "score": "61-44"
+        },
+        {
+          "date": "12-23",
+          "result": "L",
+          "teamA": "North Schuylkill",
+          "teamB": "Berks Catholic",
+          "score": "56-37"
+        },
+        {
+          "date": "12-23",
           "result": "L",
           "teamA": "Pocono Mountain East",
           "teamB": "Delaware Valley",
           "score": "58-49"
         },
         {
+          "date": "12-23",
+          "result": "L",
+          "teamA": "Pottsville",
+          "teamB": "Shamokin",
+          "score": "56-52"
+        },
+        {
           "date": "12-22",
           "result": "L",
-          "teamA": "Bangor Area",
-          "teamB": "Wilson Area",
+          "teamA": "Bangor",
+          "teamB": "Wilson",
           "score": "37-30"
         },
         {
@@ -8750,7 +8881,7 @@
         {
           "date": "12-21",
           "result": "L",
-          "teamA": "Mahanoy Area",
+          "teamA": "Mahanoy",
           "teamB": "Shenandoah Valley",
           "score": "59-47"
         },
@@ -8792,7 +8923,7 @@
         {
           "date": "12-21",
           "result": "L",
-          "teamA": "Pine Grove Area",
+          "teamA": "Pine Grove",
           "teamB": "Tamaqua",
           "score": "69-56"
         },
@@ -8890,7 +9021,7 @@
         {
           "date": "12-19",
           "result": "W",
-          "teamA": "Mahanoy Area",
+          "teamA": "Mahanoy",
           "teamB": "Marian Catholic",
           "score": "51-50"
         },
@@ -8905,7 +9036,7 @@
           "date": "12-19",
           "result": "L",
           "teamA": "Moravian Academy",
-          "teamB": "Wilson Area",
+          "teamB": "Wilson",
           "score": "71-39"
         },
         {
@@ -8939,7 +9070,7 @@
         {
           "date": "12-19",
           "result": "L",
-          "teamA": "Pine Grove Area",
+          "teamA": "Pine Grove",
           "teamB": "Tulpehocken",
           "score": "54-33"
         },
@@ -8967,7 +9098,7 @@
         {
           "date": "12-18",
           "result": "L",
-          "teamA": "Bangor Area",
+          "teamA": "Bangor",
           "teamB": "Notre Dame of Green Pond",
           "score": "43-27"
         },
@@ -9037,7 +9168,7 @@
         {
           "date": "12-17",
           "result": "W",
-          "teamA": "Bangor Area",
+          "teamA": "Bangor",
           "teamB": "Palmerton",
           "score": "41-33"
         },
@@ -9059,7 +9190,7 @@
           "date": "12-17",
           "result": "W",
           "teamA": "Blue Mountain",
-          "teamB": "Pine Grove Area",
+          "teamB": "Pine Grove",
           "score": "60-34"
         },
         {
@@ -9114,7 +9245,7 @@
         {
           "date": "12-17",
           "result": "L",
-          "teamA": "Mahanoy Area",
+          "teamA": "Mahanoy",
           "teamB": "Pottsville",
           "score": "57-31"
         },
@@ -9150,7 +9281,7 @@
           "date": "12-17",
           "result": "W",
           "teamA": "Northern Lehigh",
-          "teamB": "Wilson Area",
+          "teamB": "Wilson",
           "score": "68-62"
         },
         {
@@ -9205,6 +9336,11 @@
       ],
       "upcomingGames": [
         {
+          "date": "12-23",
+          "teamA": "Nativity BVM",
+          "teamB": "Tamaqua",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Nativity BVM",
@@ -9213,6 +9349,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Panther Valley",
+          "teamB": "Shenandoah Valley",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Panther Valley",
@@ -9221,6 +9362,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Pine Grove",
+          "teamB": "Tri-Valley",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Pine Grove Area",
@@ -9229,6 +9375,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Pleasant Valley",
+          "teamB": "Lehighton",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Pleasant Valley",
@@ -9237,14 +9388,11 @@
           ]
         },
         {
-          "raw": [
-            "12-23",
-            "Quakertown Community",
-            "Easton",
-            ""
-          ]
-        },
-        {
+          "date": "12-23",
+          "teamA": "Scranton Preparatory School",
+          "teamB": "Executive Education Academy Charter School",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Scranton Preparatory School",
@@ -9253,6 +9401,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "William Allen",
+          "teamB": "Allentown Central Catholic",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "William Allen",
@@ -9261,6 +9414,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Williams Valley",
+          "teamB": "Mahanoy",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Williams Valley",
@@ -9269,6 +9427,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Marian Catholic",
+          "teamB": "Halifax",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Marian Catholic",
@@ -9277,14 +9440,11 @@
           ]
         },
         {
-          "raw": [
-            "12-23",
-            "North Schuylkill",
-            "Berks Catholic",
-            ""
-          ]
-        },
-        {
+          "date": "12-23",
+          "teamA": "Northwestern Lehigh",
+          "teamB": "Kutztown",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Northwestern Lehigh",
@@ -9293,14 +9453,11 @@
           ]
         },
         {
-          "raw": [
-            "12-23",
-            "Pottsville",
-            "Shamokin",
-            ""
-          ]
-        },
-        {
+          "date": "12-26",
+          "teamA": "Marian Catholic",
+          "teamB": "MMI Preparatory School",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-26",
             "Marian Catholic",
@@ -9309,6 +9466,11 @@
           ]
         },
         {
+          "date": "12-26",
+          "teamA": "Jim Thorpe",
+          "teamB": "Panther Valley",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-26",
             "Jim Thorpe",
@@ -9317,6 +9479,11 @@
           ]
         },
         {
+          "date": "12-27",
+          "teamA": "Marian Catholic",
+          "teamB": "Christmas Tournament",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-27",
             "Marian Catholic",
@@ -9325,6 +9492,11 @@
           ]
         },
         {
+          "date": "12-27",
+          "teamA": "Marian Catholic",
+          "teamB": "Panther Valley",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-27",
             "Marian Catholic",
@@ -9333,6 +9505,11 @@
           ]
         },
         {
+          "date": "12-27",
+          "teamA": "Marian Christmas Tourament",
+          "teamB": "Jim Thorpe",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-27",
             "Marian Christmas Tourament",
@@ -9341,6 +9518,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Allentown Central Catholic",
+          "teamB": "Notre Dame of Green Pond",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Allentown Central Catholic",
@@ -9349,6 +9531,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Bethlehem Christian",
+          "teamB": "Pleasant Valley",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Bethlehem Christian",
@@ -9357,6 +9544,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Delaware Valley",
+          "teamB": "East Stroudsburg South",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Delaware Valley",
@@ -9365,6 +9557,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Eastern Lebanon County",
+          "teamB": "Minersville",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Eastern Lebanon County",
@@ -9373,6 +9570,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Hamburg",
+          "teamB": "Schuylkill Haven",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Hamburg",
@@ -9381,6 +9583,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Lancaster Country Day School",
+          "teamB": "Nativity BVM",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Lancaster Country Day School",
@@ -9389,6 +9596,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Pen Argyl",
+          "teamB": "Pocono Mountain East",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Pen Argyl",
@@ -9397,6 +9609,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Pine Grove",
+          "teamB": "Salem Christian",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Pine Grove Area",
@@ -9405,14 +9622,11 @@
           ]
         },
         {
-          "raw": [
-            "12-28",
-            "Pottsville",
-            "Dieruff",
-            ""
-          ]
-        },
-        {
+          "date": "12-28",
+          "teamA": "Pottsville",
+          "teamB": "Northwestern Lehigh",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Pottsville",
@@ -9421,6 +9635,24 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Pottsville",
+          "teamB": "Dieruff",
+          "venue": "",
+          "time": "",
+          "raw": [
+            "12-28",
+            "Pottsville",
+            "Dieruff",
+            ""
+          ]
+        },
+        {
+          "date": "12-28",
+          "teamA": "Upper Dauphin",
+          "teamB": "Williams Valley",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Upper Dauphin",
@@ -9429,6 +9661,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Easton",
+          "teamB": "Phillipsburg (NJ)",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Easton",
@@ -9437,6 +9674,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Executive Education Academy Charter School",
+          "teamB": "Hazleton",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Executive Education Academy Charter School",
@@ -9445,6 +9687,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Northern Lehigh",
+          "teamB": "Catasauqua",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Northern Lehigh",
@@ -9453,6 +9700,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Salisbury Township",
+          "teamB": "Kutztown",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Salisbury Township",
@@ -9461,6 +9713,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Tri-Valley",
+          "teamB": "Millersburg",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Tri-Valley",
@@ -9469,6 +9726,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Abington Senior",
+          "teamB": "Parkland",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-28",
             "Abington Senior",
@@ -9477,6 +9739,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Dieruff",
+          "teamB": "Southern Lehigh",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-28",
             "Dieruff",
@@ -9485,6 +9752,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "East Stroudsburg North",
+          "teamB": "Freedom",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-28",
             "East Stroudsburg - North",
@@ -9493,6 +9765,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Immaculata (NJ)",
+          "teamB": "Emmaus",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-28",
             "Immaculata (NJ)",
@@ -9501,6 +9778,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Slatington Rotary Tournament",
+          "teamB": "Catasauqua",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-28",
             "Slatington Rotary Tournament",
@@ -9509,6 +9791,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Dallas",
+          "teamB": "Stroudsburg",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Dallas",
@@ -9517,6 +9804,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Delaware Valley",
+          "teamB": "East Stroudsburg South",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Delaware Valley",
@@ -9525,6 +9817,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Easton",
+          "teamB": "Emmaus",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Easton",
@@ -9533,6 +9830,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Kutztown",
+          "teamB": "Innovative Arts Academy Charter",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Kutztown",
@@ -9541,6 +9843,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Minersville",
+          "teamB": "Salem Christian",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Minersville",
@@ -9549,6 +9856,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Northampton",
+          "teamB": "Bethlehem Catholic",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Northampton",
@@ -9557,6 +9869,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Northern Lebanon",
+          "teamB": "Nativity BVM",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Northern Lebanon",
@@ -9565,6 +9882,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Pen Argyl",
+          "teamB": "Pocono Mountain East",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Pen Argyl",
@@ -9573,6 +9895,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Pine Grove",
+          "teamB": "Minersville",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Pine Grove Area",
@@ -9581,6 +9908,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Pottsville",
+          "teamB": "Dieruff",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Pottsville",
@@ -9589,6 +9921,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Reading",
+          "teamB": "Executive Education Academy Charter School",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Reading",
@@ -9597,6 +9934,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "TBD",
+          "teamB": "Pleasant Valley",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "TBD",
@@ -9605,6 +9947,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Tri-Valley",
+          "teamB": "Williams Valley",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Tri-Valley",
@@ -9613,6 +9960,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Universal Audenried Charter",
+          "teamB": "Notre Dame of Green Pond",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Universal Audenried Charter",
@@ -9621,6 +9973,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Wilkes-Barre",
+          "teamB": "Pocono Mountain West",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Wilkes-Barre",
@@ -9629,6 +9986,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "William Allen",
+          "teamB": "Liberty",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "William Allen",
@@ -9637,6 +9999,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Wilson",
+          "teamB": "Notre Dame Jr/Sr",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Wilson Area (11)",
@@ -9645,6 +10012,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Blue Mountain",
+          "teamB": "Wyomissing",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Blue Mountain",
@@ -9653,6 +10025,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Northern Lehigh",
+          "teamB": "Slatington Rotary Christmas Tournament",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Northern Lehigh",
@@ -9661,6 +10038,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Pine Grove",
+          "teamB": "Cardinal Classic",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Pine Grove Area",
@@ -9669,6 +10051,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Tri-Valley",
+          "teamB": "Upper Dauphin",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Tri-Valley",
@@ -9677,6 +10064,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Whitehall",
+          "teamB": "Delaware County Christian School",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Whitehall",
@@ -9685,6 +10077,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "2026 Holiday Hoops Classic",
+          "teamB": "East Stroudsburg North",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-29",
             "2026 Holiday Hoops Classic",
@@ -9693,6 +10090,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Dieruff",
+          "teamB": "Northwestern Lehigh",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-29",
             "Dieruff",
@@ -9701,6 +10103,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Northern Lehigh Rotary Tournament",
+          "teamB": "Bethlehem Christian",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-29",
             "Northern Lehigh Rotary Tournament",
@@ -9709,6 +10116,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Octorara",
+          "teamB": "Lehigh Valley Academy Regional Charter School",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-29",
             "Octorara",
@@ -9717,6 +10129,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Pennridge",
+          "teamB": "Nazareth",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-29",
             "Pennridge",
@@ -9725,6 +10142,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Pottsville",
+          "teamB": "Southern Lehigh",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-29",
             "Pottsville",
@@ -9733,6 +10155,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Slatington Rotary Tournament",
+          "teamB": "Catasauqua",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-29",
             "Slatington Rotary Tournament",
@@ -9741,6 +10168,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "TBD",
+          "teamB": "Freedom",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-29",
             "TBD",
@@ -9749,6 +10181,11 @@
           ]
         },
         {
+          "date": "12-30",
+          "teamA": "62 Annual Tiger Classic Tournament",
+          "teamB": "Lehigh Valley Academy Regional Charter School",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-30",
             "62 Annual Tiger Classic Tournament",
@@ -9757,6 +10194,11 @@
           ]
         },
         {
+          "date": "12-30",
+          "teamA": "Northeast",
+          "teamB": "Innovative Arts Academy Charter",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-30",
             "Northeast",
@@ -9765,6 +10207,11 @@
           ]
         },
         {
+          "date": "12-30",
+          "teamA": "Shenandoah Valley",
+          "teamB": "Schuylkill Haven",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-30",
             "Shenandoah Valley",
@@ -9773,6 +10220,11 @@
           ]
         },
         {
+          "date": "12-30",
+          "teamA": "North Schuylkill",
+          "teamB": "Schuylkill Valley",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-30",
             "North Schuylkill",
@@ -9781,6 +10233,11 @@
           ]
         },
         {
+          "date": "12-30",
+          "teamA": "Salisbury Township",
+          "teamB": "Hamburg",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-30",
             "Salisbury Township",
@@ -9789,6 +10246,11 @@
           ]
         },
         {
+          "date": "12-30",
+          "teamA": "Whitehall",
+          "teamB": "Zephyr Classic",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-30",
             "Whitehall",
@@ -9797,6 +10259,11 @@
           ]
         },
         {
+          "date": "12-30",
+          "teamA": "William Allen",
+          "teamB": "William Allen Holiday Classic",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-30",
             "William Allen",
@@ -9805,6 +10272,11 @@
           ]
         },
         {
+          "date": "12-30",
+          "teamA": "TBD",
+          "teamB": "Liberty",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-30",
             "TBD",
@@ -9813,6 +10285,11 @@
           ]
         },
         {
+          "date": "12-30",
+          "teamA": "Upper Darby",
+          "teamB": "Parkland",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-30",
             "Upper Darby",
@@ -9821,6 +10298,11 @@
           ]
         },
         {
+          "date": "12-30",
+          "teamA": "Zephyr Holiday Classic",
+          "teamB": "Nazareth",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-30",
             "Zephyr Holiday Classic",
@@ -9832,13 +10314,13 @@
       "leagues": {
         "Eastern Pa Conference": [
           {
-            "school": "Parkland",
+            "school": "Pocono Mountain West",
             "w": 6,
             "l": 0,
             "t": 0
           },
           {
-            "school": "Pocono Mountain West",
+            "school": "Parkland",
             "w": 6,
             "l": 0,
             "t": 0
@@ -9880,13 +10362,13 @@
             "t": 0
           },
           {
-            "school": "Freedom",
+            "school": "East Stroudsburg North",
             "w": 3,
             "l": 3,
             "t": 0
           },
           {
-            "school": "East Stroudsburg North",
+            "school": "Freedom",
             "w": 3,
             "l": 3,
             "t": 0
@@ -9984,6 +10466,12 @@
             "t": 0
           },
           {
+            "school": "Nativity BVM",
+            "w": 1,
+            "l": 2,
+            "t": 0
+          },
+          {
             "school": "Weatherly",
             "w": 1,
             "l": 2,
@@ -10002,19 +10490,13 @@
             "t": 0
           },
           {
-            "school": "Nativity BVM",
-            "w": 1,
-            "l": 2,
-            "t": 0
-          },
-          {
             "school": "Shenandoah Valley",
             "w": 1,
             "l": 3,
             "t": 0
           },
           {
-            "school": "Mahanoy Area",
+            "school": "Mahanoy",
             "w": 1,
             "l": 4,
             "t": 0
@@ -10026,7 +10508,7 @@
             "t": 0
           },
           {
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 0,
             "l": 3,
             "t": 0
@@ -10058,7 +10540,7 @@
             "t": 0
           },
           {
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 4,
             "l": 4,
             "t": 0
@@ -10106,7 +10588,7 @@
             "t": 0
           },
           {
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 2,
             "l": 5,
             "t": 0
@@ -10167,7 +10649,7 @@
       "playerStats": []
     },
     "Basketball - Girls": {
-      "asOf": "Basketball - Girls as of 2026-12-23 7:40 pm",
+      "asOf": "Basketball - Girls as of 2026-12-23 8:23 pm",
       "eligibility": null,
       "classifications": {
         "1A": [
@@ -10363,16 +10845,16 @@
             "w": 8,
             "l": 1,
             "t": 0,
-            "rating": 0.646002,
+            "rating": 0.651449,
             "twp": 0.892655,
-            "owp": 0.291062,
+            "owp": 0.304348,
             "gamesScheduledLeft": "22(13)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
           {
             "rank": 2,
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 4,
             "l": 3,
             "t": 0,
@@ -10411,7 +10893,7 @@
           },
           {
             "rank": 5,
-            "school": "Mahanoy Area",
+            "school": "Mahanoy",
             "w": 2,
             "l": 5,
             "t": 0,
@@ -10454,9 +10936,9 @@
             "w": 3,
             "l": 6,
             "t": 0,
-            "rating": 0.387052,
+            "rating": 0.391014,
             "twp": 0.355932,
-            "owp": 0.431834,
+            "owp": 0.441497,
             "gamesScheduledLeft": "22(13)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -10467,9 +10949,9 @@
             "w": 0,
             "l": 7,
             "t": 0,
-            "rating": 0.236931,
+            "rating": 0.240829,
             "twp": 0.0,
-            "owp": 0.57788,
+            "owp": 0.587387,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -10521,9 +11003,9 @@
             "w": 7,
             "l": 0,
             "t": 0,
-            "rating": 0.752161,
+            "rating": 0.757596,
             "twp": 1.0,
-            "owp": 0.395516,
+            "owp": 0.408772,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -10573,9 +11055,9 @@
             "w": 5,
             "l": 2,
             "t": 0,
-            "rating": 0.654456,
+            "rating": 0.658688,
             "twp": 0.730496,
-            "owp": 0.545032,
+            "owp": 0.555354,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -10608,13 +11090,13 @@
           },
           {
             "rank": 9,
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 6,
             "l": 2,
             "t": 0,
-            "rating": 0.584397,
+            "rating": 0.589881,
             "twp": 0.76,
-            "owp": 0.331699,
+            "owp": 0.345076,
             "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -10622,13 +11104,13 @@
           {
             "rank": 10,
             "school": "Lehighton",
-            "w": 3,
+            "w": 4,
             "l": 6,
             "t": 0,
-            "rating": 0.44408,
-            "twp": 0.34104,
-            "owp": 0.592357,
-            "gamesScheduledLeft": "22(13)",
+            "rating": 0.480694,
+            "twp": 0.424242,
+            "owp": 0.56193,
+            "gamesScheduledLeft": "22(12)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -10638,9 +11120,9 @@
             "w": 3,
             "l": 4,
             "t": 0,
-            "rating": 0.417978,
+            "rating": 0.423345,
             "twp": 0.42069,
-            "owp": 0.414077,
+            "owp": 0.427167,
             "gamesScheduledLeft": "21(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -10740,7 +11222,7 @@
           },
           {
             "rank": 7,
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 0,
             "l": 8,
             "t": 0,
@@ -10948,6 +11430,13 @@
         {
           "date": "12-23",
           "result": "W",
+          "teamA": "Lehighton",
+          "teamB": "East Stroudsburg South",
+          "score": "42-37"
+        },
+        {
+          "date": "12-23",
+          "result": "W",
           "teamA": "Minersville",
           "teamB": "Panther Valley",
           "score": "59-32"
@@ -10955,8 +11444,8 @@
         {
           "date": "12-22",
           "result": "L",
-          "teamA": "Bangor Area",
-          "teamB": "Wilson Area",
+          "teamA": "Bangor",
+          "teamB": "Wilson",
           "score": "41-13"
         },
         {
@@ -10997,7 +11486,7 @@
         {
           "date": "12-22",
           "result": "L",
-          "teamA": "Mahanoy Area",
+          "teamA": "Mahanoy",
           "teamB": "Minersville",
           "score": "38-36"
         },
@@ -11053,7 +11542,7 @@
         {
           "date": "12-22",
           "result": "L",
-          "teamA": "Pine Grove Area",
+          "teamA": "Pine Grove",
           "teamB": "Tamaqua",
           "score": "47-30"
         },
@@ -11061,7 +11550,7 @@
           "date": "12-22",
           "result": "L",
           "teamA": "Pocono Mountain West",
-          "teamB": "Pittston Area",
+          "teamB": "Pittston",
           "score": "62-19"
         },
         {
@@ -11173,7 +11662,7 @@
           "date": "12-19",
           "result": "L",
           "teamA": "Lehigh Valley Academy Regional Charter School",
-          "teamB": "Pine Grove Area",
+          "teamB": "Pine Grove",
           "score": "57-36"
         },
         {
@@ -11235,7 +11724,7 @@
         {
           "date": "12-18",
           "result": "L",
-          "teamA": "Bangor Area",
+          "teamA": "Bangor",
           "teamB": "Notre Dame of Green Pond",
           "score": "44-13"
         },
@@ -11250,7 +11739,7 @@
           "date": "12-18",
           "result": "W",
           "teamA": "Blue Mountain",
-          "teamB": "Pine Grove Area",
+          "teamB": "Pine Grove",
           "score": "49-35"
         },
         {
@@ -11277,7 +11766,7 @@
         {
           "date": "12-18",
           "result": "L",
-          "teamA": "Mahanoy Area",
+          "teamA": "Mahanoy",
           "teamB": "Pottsville",
           "score": "36-21"
         },
@@ -11333,7 +11822,7 @@
         {
           "date": "12-17",
           "result": "L",
-          "teamA": "Bangor Area",
+          "teamA": "Bangor",
           "teamB": "Palmerton",
           "score": "29-24"
         },
@@ -11418,7 +11907,7 @@
           "date": "12-17",
           "result": "L",
           "teamA": "Northern Lehigh",
-          "teamB": "Wilson Area",
+          "teamB": "Wilson",
           "score": "53-25"
         },
         {
@@ -11466,6 +11955,11 @@
       ],
       "upcomingGames": [
         {
+          "date": "12-23",
+          "teamA": "Allentown Central Catholic",
+          "teamB": "William Allen",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Allentown Central Catholic",
@@ -11474,6 +11968,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Catasauqua",
+          "teamB": "Executive Education Academy Charter School",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Catasauqua",
@@ -11482,14 +11981,11 @@
           ]
         },
         {
-          "raw": [
-            "12-23",
-            "East Stroudsburg - South",
-            "Lehighton",
-            ""
-          ]
-        },
-        {
+          "date": "12-23",
+          "teamA": "Minersville",
+          "teamB": "Panther Valley",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Minersville",
@@ -11498,6 +11994,11 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "Tamaqua",
+          "teamB": "Pocono Mountain East",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-23",
             "Tamaqua",
@@ -11506,6 +12007,24 @@
           ]
         },
         {
+          "date": "12-23",
+          "teamA": "East Stroudsburg South",
+          "teamB": "Lehighton",
+          "venue": "",
+          "time": "",
+          "raw": [
+            "12-23",
+            "East Stroudsburg - South",
+            "Lehighton",
+            ""
+          ]
+        },
+        {
+          "date": "12-28",
+          "teamA": "Allentown Central Catholic",
+          "teamB": "Notre Dame of Green Pond",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Allentown Central Catholic",
@@ -11514,6 +12033,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Cardinal OHara",
+          "teamB": "Executive Education Academy Charter School",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Cardinal OHara",
@@ -11522,6 +12046,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Eastern Lebanon County",
+          "teamB": "Northwestern Lehigh",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Eastern Lebanon County",
@@ -11530,6 +12059,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Easton",
+          "teamB": "Emmaus",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Easton",
@@ -11538,6 +12072,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Kutztown",
+          "teamB": "Salisbury Township",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Kutztown",
@@ -11546,6 +12085,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Marian Catholic",
+          "teamB": "Northern Lehigh",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Marian Catholic",
@@ -11554,6 +12098,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Northampton",
+          "teamB": "Parkland",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Northampton",
@@ -11562,6 +12111,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Pen Argyl Holiday Tournament",
+          "teamB": "Pocono Mountain East",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Pen Argyl Holiday Tournament",
@@ -11570,6 +12124,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Pleasant Valley",
+          "teamB": "Panther Valley",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Pleasant Valley",
@@ -11578,6 +12137,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Pottsville",
+          "teamB": "Jim Thorpe",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Pottsville",
@@ -11586,6 +12150,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Whitehall",
+          "teamB": "Stroudsburg",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Whitehall",
@@ -11594,6 +12163,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Williamsport",
+          "teamB": "East Stroudsburg South",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Williamsport",
@@ -11602,6 +12176,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Pine Grove",
+          "teamB": "Shenandoah Valley",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Pine Grove Area",
@@ -11610,6 +12189,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Schuylkill Haven",
+          "teamB": "Hamburg",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Schuylkill Haven",
@@ -11618,6 +12202,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Tri-Valley",
+          "teamB": "Millersburg",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-28",
             "Tri-Valley",
@@ -11626,6 +12215,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Phillipsburg (NJ)",
+          "teamB": "Wilson",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-28",
             "Phillipsburg (NJ)",
@@ -11634,6 +12228,11 @@
           ]
         },
         {
+          "date": "12-28",
+          "teamA": "Upper Dauphin",
+          "teamB": "Williams Valley",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-28",
             "Upper Dauphin",
@@ -11642,6 +12241,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Abington Heights",
+          "teamB": "Liberty",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Abington Heights",
@@ -11650,6 +12254,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Bethlehem Catholic",
+          "teamB": "Northampton",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Bethlehem Catholic",
@@ -11658,6 +12267,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Hempfield (3)",
+          "teamB": "North Schuylkill",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Hempfield (3)",
@@ -11666,6 +12280,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Pen Argyl Holiday Tournament",
+          "teamB": "Pocono Mountain East",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Pen Argyl Holiday Tournament",
@@ -11674,6 +12293,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Pine Grove",
+          "teamB": "Northwestern Lehigh",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Pine Grove Area",
@@ -11682,6 +12306,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Pocono Mountain West",
+          "teamB": "Dieruff",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Pocono Mountain West",
@@ -11690,6 +12319,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Pottsville",
+          "teamB": "East Stroudsburg South",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Pottsville",
@@ -11698,6 +12332,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "TBD",
+          "teamB": "Notre Dame of Green Pond",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "TBD",
@@ -11706,6 +12345,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Tri-Valley",
+          "teamB": "Williams Valley",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Tri-Valley",
@@ -11714,6 +12358,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "William Allen",
+          "teamB": "Lehigh Valley Academy Regional Charter School",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "William Allen",
@@ -11722,6 +12371,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Wyomissing",
+          "teamB": "Blue Mountain",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Wyomissing",
@@ -11730,6 +12384,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Allentown Central Catholic",
+          "teamB": "TBD",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Allentown Central Catholic",
@@ -11738,6 +12397,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Easton",
+          "teamB": "Phillipsburg (NJ)",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Easton",
@@ -11746,6 +12410,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Notre Dame Jr/Sr",
+          "teamB": "MMI Preparatory School",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Notre Dame Jr/Sr",
@@ -11754,6 +12423,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Pine Grove",
+          "teamB": "Cardinal Classic",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Pine Grove Area",
@@ -11762,6 +12436,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Tri-Valley",
+          "teamB": "Upper Dauphin",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-29",
             "Tri-Valley",
@@ -11770,6 +12449,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Cardinal Classic",
+          "teamB": "Shenandoah Valley",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-29",
             "Cardinal Classic",
@@ -11778,6 +12462,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Emmaus",
+          "teamB": "Wilson",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-29",
             "Emmaus",
@@ -11786,6 +12475,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Germantown Academy",
+          "teamB": "Executive Education Academy Charter School",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-29",
             "Germantown Academy",
@@ -11794,6 +12488,11 @@
           ]
         },
         {
+          "date": "12-29",
+          "teamA": "Nazareth",
+          "teamB": "Palmerton",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-29",
             "Nazareth",
@@ -11802,6 +12501,11 @@
           ]
         },
         {
+          "date": "12-30",
+          "teamA": "Mahanoy",
+          "teamB": "Marian Catholic",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-30",
             "Mahanoy Area",
@@ -11810,6 +12514,11 @@
           ]
         },
         {
+          "date": "12-30",
+          "teamA": "Pocono Mountain West",
+          "teamB": "Palmerton",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-30",
             "Pocono Mountain West",
@@ -11818,6 +12527,11 @@
           ]
         },
         {
+          "date": "12-30",
+          "teamA": "State College Tournament",
+          "teamB": "North Schuylkill",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-30",
             "State College Tournament",
@@ -11826,6 +12540,11 @@
           ]
         },
         {
+          "date": "12-30",
+          "teamA": "Liberty",
+          "teamB": "Gwynedd Mercy Academy HS",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-30",
             "Liberty",
@@ -11834,6 +12553,11 @@
           ]
         },
         {
+          "date": "12-30",
+          "teamA": "Pocono Mountain West",
+          "teamB": "(Stacy Perryman Holiday Tournament)",
+          "venue": "",
+          "time": "",
           "raw": [
             "12-30",
             "Pocono Mountain West",
@@ -11842,6 +12566,11 @@
           ]
         },
         {
+          "date": "12-30",
+          "teamA": "( PM WEST Holiday Tournament)",
+          "teamB": "Dieruff",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-30",
             "( PM WEST Holiday Tournament)",
@@ -11850,6 +12579,11 @@
           ]
         },
         {
+          "date": "12-30",
+          "teamA": "Stacy Perryman Holiday Tournament",
+          "teamB": "Nazareth",
+          "venue": "N",
+          "time": "",
           "raw": [
             "12-30",
             "Stacy Perryman Holiday Tournament",
@@ -11915,13 +12649,13 @@
             "t": 0
           },
           {
-            "school": "Pleasant Valley",
+            "school": "Stroudsburg",
             "w": 2,
             "l": 3,
             "t": 0
           },
           {
-            "school": "Stroudsburg",
+            "school": "Pleasant Valley",
             "w": 2,
             "l": 3,
             "t": 0
@@ -12025,7 +12759,7 @@
             "t": 0
           },
           {
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 1,
             "l": 2,
             "t": 0
@@ -12034,12 +12768,6 @@
             "school": "Nativity BVM",
             "w": 1,
             "l": 2,
-            "t": 0
-          },
-          {
-            "school": "Weatherly",
-            "w": 0,
-            "l": 3,
             "t": 0
           },
           {
@@ -12055,7 +12783,13 @@
             "t": 0
           },
           {
-            "school": "Mahanoy Area",
+            "school": "Weatherly",
+            "w": 0,
+            "l": 3,
+            "t": 0
+          },
+          {
+            "school": "Mahanoy",
             "w": 0,
             "l": 4,
             "t": 0
@@ -12087,7 +12821,7 @@
             "t": 0
           },
           {
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 5,
             "l": 2,
             "t": 0
@@ -12147,7 +12881,7 @@
             "t": 0
           },
           {
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 0,
             "l": 7,
             "t": 0
@@ -12373,7 +13107,7 @@
           },
           {
             "rank": 8,
-            "school": "Mahanoy Area",
+            "school": "Mahanoy",
             "w": 4,
             "l": 15,
             "t": 0,
@@ -12453,7 +13187,7 @@
           },
           {
             "rank": 6,
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 7,
             "l": 13,
             "t": 0,
@@ -12572,7 +13306,7 @@
           },
           {
             "rank": 6,
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 9,
             "l": 11,
             "t": 0,
@@ -12665,7 +13399,7 @@
           },
           {
             "rank": 6,
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 11,
             "l": 9,
             "t": 0,
@@ -12916,7 +13650,7 @@
         {
           "date": "05-11",
           "result": "W",
-          "teamA": "Mahanoy Area",
+          "teamA": "Mahanoy",
           "teamB": "Notre Dame Jr/Sr",
           "score": "11-1"
         },
@@ -13151,7 +13885,7 @@
             "t": 0
           },
           {
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 5,
             "l": 7,
             "t": 0
@@ -13169,7 +13903,7 @@
             "t": 0
           },
           {
-            "school": "Mahanoy Area",
+            "school": "Mahanoy",
             "w": 2,
             "l": 12,
             "t": 0
@@ -13213,7 +13947,7 @@
             "t": 0
           },
           {
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 10,
             "l": 8,
             "t": 0
@@ -13243,7 +13977,7 @@
             "t": 0
           },
           {
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 7,
             "l": 11,
             "t": 0
@@ -14159,7 +14893,7 @@
           },
           {
             "rank": 4,
-            "school": "Mahanoy Area",
+            "school": "Mahanoy",
             "w": 8,
             "l": 12,
             "t": 0,
@@ -14397,7 +15131,7 @@
           },
           {
             "rank": 13,
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 4,
             "l": 16,
             "t": 0,
@@ -14425,7 +15159,7 @@
           },
           {
             "rank": 2,
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 13,
             "l": 7,
             "t": 0,
@@ -14729,7 +15463,7 @@
         {
           "date": "05-07",
           "result": "L",
-          "teamA": "Mahanoy Area",
+          "teamA": "Mahanoy",
           "teamB": "Southern Columbia",
           "score": "11-3"
         },
@@ -14744,14 +15478,14 @@
           "date": "05-07",
           "result": "W",
           "teamA": "North Schuylkill",
-          "teamB": "Danville Area",
+          "teamB": "Danville",
           "score": "4-2"
         },
         {
           "date": "05-07",
           "result": "L",
           "teamA": "Notre Dame Jr/Sr",
-          "teamB": "Wilson Area",
+          "teamB": "Wilson",
           "score": "16-1"
         }
       ],
@@ -14893,7 +15627,7 @@
             "t": 0
           },
           {
-            "school": "Pine Grove Area",
+            "school": "Pine Grove",
             "w": 10,
             "l": 2,
             "t": 0
@@ -14935,7 +15669,7 @@
             "t": 0
           },
           {
-            "school": "Mahanoy Area",
+            "school": "Mahanoy",
             "w": 2,
             "l": 10,
             "t": 0
@@ -14985,7 +15719,7 @@
             "t": 0
           },
           {
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 10,
             "l": 6,
             "t": 0
@@ -15033,7 +15767,7 @@
             "t": 0
           },
           {
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 1,
             "l": 15,
             "t": 0
@@ -15219,7 +15953,7 @@
           },
           {
             "rank": 12,
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 4,
             "l": 12,
             "t": 0,
@@ -15245,7 +15979,7 @@
           },
           {
             "rank": 14,
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 2,
             "l": 11,
             "t": 0,
@@ -15633,13 +16367,13 @@
             "t": 0
           },
           {
-            "school": "Bangor Area",
+            "school": "Bangor",
             "w": 3,
             "l": 8,
             "t": 0
           },
           {
-            "school": "Wilson Area",
+            "school": "Wilson",
             "w": 2,
             "l": 9,
             "t": 0
