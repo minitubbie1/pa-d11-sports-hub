@@ -11,6 +11,7 @@ OUTPUT_DIR = os.environ.get("OUTPUT_DIR", "data")
 OUTPUT_FILE = os.path.join(OUTPUT_DIR, "d11_data.json")
 MEDIA_FILE = os.path.join(OUTPUT_DIR, "media_links.json")
 MAXPREPS_MANUAL_FILE = os.path.join(OUTPUT_DIR, "maxpreps_manual.json")
+HOME_TEAMS_FILE = os.path.join(OUTPUT_DIR, "home_teams.json")
 
 INDEX_URL = "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html"
 
@@ -18,7 +19,9 @@ HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
         "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-    )
+    ),
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
 }
 
 SPORT_LINKS = [
@@ -51,10 +54,12 @@ def make_soup(html: str) -> BeautifulSoup:
     return BeautifulSoup(html, "html.parser")
 
 
-def fetch_html(url: str) -> str:
+def fetch_html(url: str, session: requests.Session | None = None) -> str:
     safe_url = quote(url, safe=":/?&=%#")
-    resp = requests.get(safe_url, headers=HEADERS, timeout=25)
-    resp.raise_for_status()
+    client = session or requests
+    resp = client.get(safe_url, headers=HEADERS, timeout=25)
+    if resp.status_code >= 400:
+        raise RuntimeError(f"HTTP {resp.status_code} for {safe_url}")
     return resp.text
 
 
@@ -115,7 +120,6 @@ def parse_record(cells: list[str]) -> tuple[int, int, int] | None:
 
 
 def is_leaf_table(table) -> bool:
-    """Skip outer layout/wrapper tables that contain other <table> elements."""
     return table.find("table") is None
 
 
@@ -160,7 +164,6 @@ def parse_district11_html(html: str, sport_name: str = "") -> dict:
         ctx = find_context_label(table).lower()
         header_ctx = (first_row_txt + " " + ctx).lower()
 
-        # Classification / Power Ranking tables
         has_ranking_headers = (
             ("rating" in table_text or "rating" in header_ctx)
             and ("twp" in table_text or "owp" in table_text or "twp" in header_ctx or "owp" in header_ctx)
@@ -171,43 +174,31 @@ def parse_district11_html(html: str, sport_name: str = "") -> dict:
             entries = []
             for tr in rows:
                 tds = [clean_text(td.get_text(" ", strip=True)) for td in tr.find_all(["td", "th"])]
-                if len(tds) < 6:
-                    continue
-                if not re.fullmatch(r"\d{1,2}", tds[0]):
+                if len(tds) < 6 or not re.fullmatch(r"\d{1,2}", tds[0]):
                     continue
                 rank = int(tds[0])
                 school = clean_school(tds[1])
                 if not school or school.lower() in ("school", "team", "1a", "2a", "3a", "4a", "5a", "6a"):
                     continue
 
-                floats = []
-                for cell in tds[2:]:
-                    if re.fullmatch(r"(?:0|1)\.\d+", cell):
-                        val = float(cell)
-                        if 0.0 <= val <= 1.0:
-                            floats.append(val)
-
+                floats = [
+                    float(cell)
+                    for cell in tds[2:]
+                    if re.fullmatch(r"(?:0|1)\.\d+", cell) and 0.0 <= float(cell) <= 1.0
+                ]
                 rec = parse_record(tds[2:6]) or (0, 0, 0)
-                rating = floats[0] if len(floats) > 0 else 0.0
-                twp = floats[1] if len(floats) > 1 else 0.0
-                owp = floats[2] if len(floats) > 2 else 0.0
-
-                games_left = ""
-                for cell in tds[2:]:
-                    if re.search(r"\d+\(\d+\)", cell):
-                        games_left = cell
-                        break
-
+                games_left = next((c for c in tds[2:] if re.search(r"\d+\(\d+\)", c)), "")
                 link_tag = tr.find("a", href=True)
+
                 entries.append({
                     "rank": rank,
                     "school": school,
                     "w": rec[0],
                     "l": rec[1],
                     "t": rec[2],
-                    "rating": rating,
-                    "twp": twp,
-                    "owp": owp,
+                    "rating": floats[0] if len(floats) > 0 else 0.0,
+                    "twp": floats[1] if len(floats) > 1 else 0.0,
+                    "owp": floats[2] if len(floats) > 2 else 0.0,
                     "gamesScheduledLeft": games_left,
                     "playoffCutoff": False,
                     "scheduleHref": link_tag["href"] if link_tag else None,
@@ -216,35 +207,32 @@ def parse_district11_html(html: str, sport_name: str = "") -> dict:
                 classifications[cls_key] = entries
             continue
 
-        # Recent / Upcoming games tables
         game_rows_found = 0
         for tr in rows:
             tds = [clean_text(td.get_text(" ", strip=True)) for td in tr.find_all("td")]
-            if len(tds) < 3:
+            if len(tds) < 3 or not re.fullmatch(r"\d{2}-\d{2}", tds[0]):
                 continue
-            if re.fullmatch(r"\d{2}-\d{2}", tds[0]):
-                if len(tds) >= 5 and tds[1].upper() in ("W", "L", "T"):
-                    key = (tds[0], tds[1].upper(), clean_school(tds[2]), clean_school(tds[3]), tds[4])
-                    if key not in seen_recent:
-                        seen_recent.add(key)
-                        recent_games.append({
-                            "date": tds[0],
-                            "result": tds[1].upper(),
-                            "teamA": clean_school(tds[2]),
-                            "teamB": clean_school(tds[3]),
-                            "score": tds[4],
-                        })
-                    game_rows_found += 1
-                else:
-                    ukey = tuple(tds[:4])
-                    if ukey not in seen_upcoming:
-                        seen_upcoming.add(ukey)
-                        upcoming_games.append({"raw": tds[:4]})
-                    game_rows_found += 1
+            if len(tds) >= 5 and tds[1].upper() in ("W", "L", "T"):
+                key = (tds[0], tds[1].upper(), clean_school(tds[2]), clean_school(tds[3]), tds[4])
+                if key not in seen_recent:
+                    seen_recent.add(key)
+                    recent_games.append({
+                        "date": tds[0],
+                        "result": tds[1].upper(),
+                        "teamA": clean_school(tds[2]),
+                        "teamB": clean_school(tds[3]),
+                        "score": tds[4],
+                    })
+                game_rows_found += 1
+            else:
+                ukey = tuple(tds[:4])
+                if ukey not in seen_upcoming:
+                    seen_upcoming.add(ukey)
+                    upcoming_games.append({"raw": tds[:4]})
+                game_rows_found += 1
         if game_rows_found:
             continue
 
-        # League standings tables
         league_name = None
         if "eastern pa" in header_ctx or "epc" in header_ctx:
             league_name = "Eastern Pa Conference"
@@ -280,10 +268,9 @@ def parse_district11_html(html: str, sport_name: str = "") -> dict:
         + sum(len(v) for v in leagues.values())
     )
     if parsed_rows == 0:
-        preview = clean_text(full_text)[:300]
         print(
             f"[DIAG] {sport_name}: tables={len(all_tables)}, text_len={len(full_text)}, "
-            f"preview={preview!r}"
+            f"preview={full_text[:300]!r}"
         )
 
     return {
@@ -296,8 +283,29 @@ def parse_district11_html(html: str, sport_name: str = "") -> dict:
     }
 
 
+def apply_home_away_map(game: dict, sport_home_map: dict) -> dict:
+    g = dict(game)
+    if g.get("awayTeam") and g.get("homeTeam"):
+        return g
+    a = clean_school(g.get("teamA", "")).lower()
+    b = clean_school(g.get("teamB", "")).lower()
+    date = clean_text(g.get("date", ""))
+    for item in sport_home_map.get("games", []):
+        if clean_text(item.get("date", "")) != date:
+            continue
+        away_raw = item.get("away", "")
+        home_raw = item.get("home", "")
+        pair = {clean_school(away_raw).lower(), clean_school(home_raw).lower()}
+        if {a, b} == pair and len(pair) == 2:
+            g["awayTeam"] = clean_school(away_raw)
+            g["homeTeam"] = clean_school(home_raw)
+            if item.get("winner"):
+                g["winner"] = item["winner"]
+            return g
+    return g
+
+
 def orient_away_home(game: dict) -> dict:
-    """Normalize games to Away (teamA) @ Home (teamB) when orientation metadata exists."""
     g = dict(game)
     if g.get("awayTeam") and g.get("homeTeam"):
         g["teamA"] = clean_school(g["awayTeam"])
@@ -319,20 +327,10 @@ def orient_away_home(game: dict) -> dict:
 
 
 def merge_manual_game(existing_game: dict, manual_game: dict) -> dict:
-    """Reconcile manual/verified MaxPreps game metadata onto an existing feed entry."""
     merged = dict(existing_game)
     for field in (
-        "teamA",
-        "teamB",
-        "awayTeam",
-        "homeTeam",
-        "homeFirst",
-        "swapSides",
-        "score",
-        "result",
-        "winner",
-        "periods",
-        "boxScoreUrl",
+        "teamA", "teamB", "awayTeam", "homeTeam", "homeFirst",
+        "swapSides", "score", "result", "winner", "periods", "boxScoreUrl",
     ):
         if manual_game.get(field) not in (None, ""):
             merged[field] = manual_game[field]
@@ -352,39 +350,39 @@ def build_merged_payload() -> dict:
     sports_data = {}
     media_links = load_json_if_exists(MEDIA_FILE, {})
     maxpreps_manual = load_json_if_exists(MAXPREPS_MANUAL_FILE, {})
+    home_teams = load_json_if_exists(HOME_TEAMS_FILE, {})
 
-    for s in SPORT_LINKS:
-        sport_name = s["sport"]
-        try:
-            html = fetch_html(s["url"])
-            parsed = parse_district11_html(html, sport_name=sport_name)
-            parsed["sourceUrl"] = s["url"]
-            row_count = (
-                sum(len(v) for v in parsed["classifications"].values())
-                + len(parsed["recentGames"])
-                + sum(len(v) for v in parsed["leagues"].values())
-            )
-            if row_count == 0 and sport_name in existing_sports:
-                print(f"[WARN] {sport_name}: 0 rows parsed; keeping previous snapshot")
-                parsed = dict(existing_sports[sport_name])
+    with requests.Session() as session:
+        for s in SPORT_LINKS:
+            sport_name = s["sport"]
+            try:
+                html = fetch_html(s["url"], session=session)
+                parsed = parse_district11_html(html, sport_name=sport_name)
                 parsed["sourceUrl"] = s["url"]
-            sports_data[sport_name] = parsed
-            print(
-                f"[OK] {sport_name}: {len(parsed.get('classifications', {}))} classes, "
-                f"{len(parsed.get('recentGames', []))} recent games, "
-                f"{sum(len(v) for v in parsed.get('leagues', {}).values())} league rows"
-            )
-        except Exception as exc:
-            if sport_name in existing_sports:
-                print(f"[WARN] {sport_name} ({s['url']}): {exc}; keeping previous snapshot")
-                sports_data[sport_name] = existing_sports[sport_name]
-            else:
-                print(f"[WARN] {sport_name} ({s['url']}): {exc}")
+                row_count = (
+                    sum(len(v) for v in parsed["classifications"].values())
+                    + len(parsed["recentGames"])
+                    + sum(len(v) for v in parsed["leagues"].values())
+                )
+                if row_count == 0 and sport_name in existing_sports:
+                    print(f"[WARN] {sport_name}: 0 rows parsed; keeping previous snapshot")
+                    parsed = dict(existing_sports[sport_name])
+                    parsed["sourceUrl"] = s["url"]
+                sports_data[sport_name] = parsed
+                print(
+                    f"[OK] {sport_name}: {len(parsed.get('classifications', {}))} classes, "
+                    f"{len(parsed.get('recentGames', []))} recent games, "
+                    f"{sum(len(v) for v in parsed.get('leagues', {}).values())} league rows"
+                )
+            except Exception as exc:
+                if sport_name in existing_sports:
+                    print(f"[WARN] {sport_name} ({s['url']}): {exc}; keeping previous snapshot")
+                    sports_data[sport_name] = existing_sports[sport_name]
+                else:
+                    print(f"[WARN] {sport_name} ({s['url']}): {exc}")
 
     if not sports_data:
-        raise RuntimeError(
-            "No sports were parsed from GIMP Software; aborting write to protect existing d11_data.json"
-        )
+        raise RuntimeError("No sports were parsed or recovered; aborting write")
 
     total_rows = sum(
         sum(len(v) for v in s.get("classifications", {}).values())
@@ -393,9 +391,7 @@ def build_merged_payload() -> dict:
         for s in sports_data.values()
     )
     if total_rows == 0:
-        raise RuntimeError(
-            "Parsed 0 rows across all sports; aborting write to protect existing d11_data.json"
-        )
+        raise RuntimeError("Parsed 0 rows across all sports; aborting write")
 
     for sport_name, sport_obj in sports_data.items():
         existing = list(sport_obj.get("recentGames", []))
@@ -419,7 +415,8 @@ def build_merged_payload() -> dict:
                 index_by_key[k] = len(existing)
                 existing.append(entry)
 
-        existing = [orient_away_home(g) for g in existing]
+        sport_home_map = home_teams.get(sport_name, {})
+        existing = [orient_away_home(apply_home_away_map(g, sport_home_map)) for g in existing]
 
         sport_media = media_links.get(sport_name, {})
         for g in existing:
