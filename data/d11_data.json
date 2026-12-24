@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:04:52.043710+00:00",
+  "updatedAt": "2026-12-24T00:08:51.451418+00:00",
   "source": "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html",
   "sources": [
     "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html"
@@ -9194,6 +9194,15 @@
           "teamA": "Whitehall",
           "teamB": "Pleasant Valley",
           "score": "50-35"
+        },
+        {
+          "date": "12-23",
+          "result": "W",
+          "teamA": "Emmaus",
+          "teamB": "Parkland",
+          "score": "64-58",
+          "source": "maxpreps_manual",
+          "boxScoreUrl": "https://www.maxpreps.com/"
         }
       ],
       "upcomingGames": [
@@ -10157,7 +10166,18 @@
         ]
       },
       "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Basketball - BoysXIRanking.html",
-      "playerStats": []
+      "playerStats": [
+        {
+          "date": "12-23",
+          "team": "Emmaus",
+          "opponent": "Parkland",
+          "player": "Player Name",
+          "pts": 18,
+          "reb": 6,
+          "ast": 4,
+          "source": "maxpreps_manual"
+        }
+      ]
     },
     "Basketball - Girls": {
       "asOf": "Basketball - Girls as of 2026-12-23 6:55 pm",
