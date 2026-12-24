@@ -42,6 +42,15 @@ SPORT_LINKS = [
 ]
 
 
+def make_soup(html: str) -> BeautifulSoup:
+    for parser in ("lxml", "html.parser"):
+        try:
+            return BeautifulSoup(html, parser)
+        except Exception:
+            continue
+    return BeautifulSoup(html, "html.parser")
+
+
 def fetch_html(url: str) -> str:
     safe_url = quote(url, safe=":/?&=%#")
     resp = requests.get(safe_url, headers=HEADERS, timeout=25)
@@ -110,8 +119,8 @@ def is_leaf_table(table) -> bool:
     return table.find("table") is None
 
 
-def parse_district11_html(html: str) -> dict:
-    soup = BeautifulSoup(html, "lxml")
+def parse_district11_html(html: str, sport_name: str = "") -> dict:
+    soup = make_soup(html)
     full_text = clean_text(soup.get_text(" ", strip=True))
 
     as_of_match = re.search(
@@ -136,7 +145,9 @@ def parse_district11_html(html: str) -> dict:
     seen_recent = set()
     seen_upcoming = set()
 
-    for table in soup.find_all("table"):
+    all_tables = soup.find_all("table")
+
+    for table in all_tables:
         if not is_leaf_table(table):
             continue
 
@@ -147,9 +158,14 @@ def parse_district11_html(html: str) -> dict:
         first_row_txt = clean_text(rows[0].get_text(" ", strip=True)).lower()
         table_text = clean_text(table.get_text(" ", strip=True)).lower()
         ctx = find_context_label(table).lower()
+        header_ctx = (first_row_txt + " " + ctx).lower()
 
         # Classification / Power Ranking tables
-        if "rating" in table_text and ("twp" in table_text or "owp" in table_text):
+        has_ranking_headers = (
+            ("rating" in table_text or "rating" in header_ctx)
+            and ("twp" in table_text or "owp" in table_text or "twp" in header_ctx or "owp" in header_ctx)
+        )
+        if has_ranking_headers:
             cls_match = re.search(r"\b([1-6]A)\b", (first_row_txt + " " + ctx).upper())
             cls_key = cls_match.group(1) if cls_match else "Open"
             entries = []
@@ -164,7 +180,6 @@ def parse_district11_html(html: str) -> dict:
                 if not school or school.lower() in ("school", "team", "1a", "2a", "3a", "4a", "5a", "6a"):
                     continue
 
-                # Require decimal digits so integer W/L/T counts are not misread as ratings
                 floats = []
                 for cell in tds[2:]:
                     if re.fullmatch(r"(?:0|1)\.\d+", cell):
@@ -231,14 +246,13 @@ def parse_district11_html(html: str) -> dict:
 
         # League standings tables
         league_name = None
-        label_check = (first_row_txt + " " + ctx).lower()
-        if "eastern pa" in label_check or "epc" in label_check:
+        if "eastern pa" in header_ctx or "epc" in header_ctx:
             league_name = "Eastern Pa Conference"
-        elif "schuylkill" in label_check:
+        elif "schuylkill" in header_ctx:
             league_name = "Schuylkill League"
-        elif "colonial" in label_check:
+        elif "colonial" in header_ctx:
             league_name = "Colonial League"
-        elif "independent" in label_check:
+        elif "independent" in header_ctx:
             league_name = "Independent"
 
         if league_name:
@@ -259,6 +273,18 @@ def parse_district11_html(html: str) -> dict:
                         "l": rec[1],
                         "t": rec[2],
                     })
+
+    parsed_rows = (
+        sum(len(v) for v in classifications.values())
+        + len(recent_games)
+        + sum(len(v) for v in leagues.values())
+    )
+    if parsed_rows == 0:
+        preview = clean_text(full_text)[:300]
+        print(
+            f"[DIAG] {sport_name}: tables={len(all_tables)}, text_len={len(full_text)}, "
+            f"preview={preview!r}"
+        )
 
     return {
         "asOf": as_of,
@@ -320,21 +346,40 @@ def merge_manual_game(existing_game: dict, manual_game: dict) -> dict:
 
 def build_merged_payload() -> dict:
     os.makedirs(OUTPUT_DIR, exist_ok=True)
+    existing_feed = load_json_if_exists(OUTPUT_FILE, {})
+    existing_sports = existing_feed.get("sports") if isinstance(existing_feed.get("sports"), dict) else {}
+
     sports_data = {}
+    media_links = load_json_if_exists(MEDIA_FILE, {})
+    maxpreps_manual = load_json_if_exists(MAXPREPS_MANUAL_FILE, {})
 
     for s in SPORT_LINKS:
+        sport_name = s["sport"]
         try:
             html = fetch_html(s["url"])
-            parsed = parse_district11_html(html)
+            parsed = parse_district11_html(html, sport_name=sport_name)
             parsed["sourceUrl"] = s["url"]
-            sports_data[s["sport"]] = parsed
+            row_count = (
+                sum(len(v) for v in parsed["classifications"].values())
+                + len(parsed["recentGames"])
+                + sum(len(v) for v in parsed["leagues"].values())
+            )
+            if row_count == 0 and sport_name in existing_sports:
+                print(f"[WARN] {sport_name}: 0 rows parsed; keeping previous snapshot")
+                parsed = dict(existing_sports[sport_name])
+                parsed["sourceUrl"] = s["url"]
+            sports_data[sport_name] = parsed
             print(
-                f"[OK] {s['sport']}: {len(parsed['classifications'])} classes, "
-                f"{len(parsed['recentGames'])} recent games, "
-                f"{sum(len(v) for v in parsed['leagues'].values())} league rows"
+                f"[OK] {sport_name}: {len(parsed.get('classifications', {}))} classes, "
+                f"{len(parsed.get('recentGames', []))} recent games, "
+                f"{sum(len(v) for v in parsed.get('leagues', {}).values())} league rows"
             )
         except Exception as exc:
-            print(f"[WARN] {s['sport']} ({s['url']}): {exc}")
+            if sport_name in existing_sports:
+                print(f"[WARN] {sport_name} ({s['url']}): {exc}; keeping previous snapshot")
+                sports_data[sport_name] = existing_sports[sport_name]
+            else:
+                print(f"[WARN] {sport_name} ({s['url']}): {exc}")
 
     if not sports_data:
         raise RuntimeError(
@@ -351,9 +396,6 @@ def build_merged_payload() -> dict:
         raise RuntimeError(
             "Parsed 0 rows across all sports; aborting write to protect existing d11_data.json"
         )
-
-    media_links = load_json_if_exists(MEDIA_FILE, {})
-    maxpreps_manual = load_json_if_exists(MAXPREPS_MANUAL_FILE, {})
 
     for sport_name, sport_obj in sports_data.items():
         existing = list(sport_obj.get("recentGames", []))
