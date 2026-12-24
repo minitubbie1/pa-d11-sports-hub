@@ -62,8 +62,8 @@ def clean_school(name: str) -> str:
 
 
 def game_key(date: str, team_a: str, team_b: str) -> str:
-    pair = sorted([team_a.strip().lower(), team_b.strip().lower()])
-    return f"{date}|{pair[0]}|{pair[1]}"
+    pair = sorted([clean_school(team_a).lower(), clean_school(team_b).lower()])
+    return f"{clean_text(date)}|{pair[0]}|{pair[1]}"
 
 
 def load_json_if_exists(path: str, default: dict) -> dict:
@@ -270,6 +270,20 @@ def parse_district11_html(html: str) -> dict:
     }
 
 
+def merge_manual_game(existing_game: dict, manual_game: dict) -> dict:
+    """Reconcile manual/verified MaxPreps game metadata onto an existing feed entry."""
+    merged = dict(existing_game)
+    for field in ("teamA", "teamB", "score", "result", "winner", "periods", "boxScoreUrl"):
+        if manual_game.get(field) not in (None, ""):
+            merged[field] = manual_game[field]
+    if manual_game.get("media"):
+        merged_media = dict(merged.get("media") or {})
+        merged_media.update(manual_game["media"])
+        merged["media"] = merged_media
+    merged["source"] = manual_game.get("source", "maxpreps_manual")
+    return merged
+
+
 def build_merged_payload() -> dict:
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     sports_data = {}
@@ -309,28 +323,33 @@ def build_merged_payload() -> dict:
 
     for sport_name, sport_obj in sports_data.items():
         existing = list(sport_obj.get("recentGames", []))
-        seen = {
-            game_key(g.get("date", ""), g.get("teamA", ""), g.get("teamB", ""))
-            for g in existing
+        index_by_key = {
+            game_key(g.get("date", ""), g.get("teamA", ""), g.get("teamB", "")): idx
+            for idx, g in enumerate(existing)
             if g.get("teamA") and g.get("teamB")
         }
 
         mp_sport = maxpreps_manual.get(sport_name, {})
         for g in mp_sport.get("games", []):
-            if not (g.get("teamA") and g.get("teamB")):
+            if not (g.get("date") and g.get("teamA") and g.get("teamB")):
                 continue
-            k = game_key(g.get("date", ""), g["teamA"], g["teamB"])
-            if k not in seen:
+            k = game_key(g["date"], g["teamA"], g["teamB"])
+            if k in index_by_key:
+                idx = index_by_key[k]
+                existing[idx] = merge_manual_game(existing[idx], g)
+            else:
                 entry = dict(g)
                 entry.setdefault("source", "maxpreps_manual")
+                index_by_key[k] = len(existing)
                 existing.append(entry)
-                seen.add(k)
 
         sport_media = media_links.get(sport_name, {})
         for g in existing:
             k = game_key(g.get("date", ""), g.get("teamA", ""), g.get("teamB", ""))
             if k in sport_media:
-                g["media"] = sport_media[k]
+                merged_media = dict(g.get("media") or {})
+                merged_media.update(sport_media[k])
+                g["media"] = merged_media
 
         sport_obj["recentGames"] = existing
         sport_obj["playerStats"] = mp_sport.get("playerStats", [])
