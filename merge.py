@@ -70,6 +70,16 @@ D11SPORTS_SPORT_MAP = {
     "tennis (g)": "Tennis - Girls",
 }
 
+SCHOOL_ALIASES = {
+    "central catholic": "Allentown Central Catholic",
+    "salisbury": "Salisbury Township",
+    "notre dame gp": "Notre Dame of Green Pond",
+    "lehigh valley academy": "Lehigh Valley Academy Regional Charter School",
+    "lincoln leadership academy": "Lincoln Leadership Academy Charter School",
+    "quakertown": "Quakertown Community",
+    "warren hills": "Warren Hills (NJ)",
+}
+
 
 def make_soup(html: str) -> BeautifulSoup:
     for parser in ("lxml", "html.parser"):
@@ -95,11 +105,14 @@ def clean_text(val: str) -> str:
 
 def clean_school(name: str) -> str:
     name = clean_text(name)
+    name = re.sub(r"^(?:OT|2OT|3OT)\s+", "", name, flags=re.IGNORECASE)
+    name = re.sub(r"^.*?\s+\d{2,3}\s+(?=[A-Z])", "", name)
     name = re.sub(r"\s*\(11\)\s*", "", name)
     name = re.sub(r"\s+Area(?:\s+School\s+District)?$", "", name, flags=re.IGNORECASE)
     name = name.replace("East Stroudsburg - South", "East Stroudsburg South")
     name = name.replace("East Stroudsburg - North", "East Stroudsburg North")
-    return " ".join(name.split()).strip()
+    name = " ".join(name.split()).strip()
+    return SCHOOL_ALIASES.get(name.lower(), name)
 
 
 def clean_media_url(url: str | None) -> str:
@@ -116,6 +129,29 @@ def clean_media_url(url: str | None) -> str:
 def game_key(date: str, team_a: str, team_b: str) -> str:
     pair = sorted([clean_school(team_a).lower(), clean_school(team_b).lower()])
     return f"{clean_text(date)}|{pair[0]}|{pair[1]}"
+
+
+def pair_score_key(team_a: str, team_b: str, score: str) -> str:
+    pair = sorted([clean_school(team_a).lower(), clean_school(team_b).lower()])
+    norm_score = re.sub(r"\s+", "", clean_text(score))
+    return f"{pair[0]}|{pair[1]}|{norm_score}"
+
+
+def is_corrupt_game_row(game: dict) -> bool:
+    team_a = clean_school(str(game.get("teamA", "")))
+    team_b = clean_school(str(game.get("teamB", "")))
+    score = clean_text(str(game.get("score", "")))
+    if not team_a or not team_b or not score:
+        return True
+    if team_a.lower() == team_b.lower():
+        return True
+    if len(team_a) > 65 or len(team_b) > 65:
+        return True
+    if re.search(r"\bd\.\s", team_a, re.IGNORECASE) or re.search(r"\bd\.\s", team_b, re.IGNORECASE):
+        return True
+    if re.search(r"\d+\s*[-–]\s*\d+", team_a) or re.search(r"\d+\s*[-–]\s*\d+", team_b):
+        return True
+    return False
 
 
 def load_json_if_exists(path: str, default: dict) -> dict:
@@ -506,10 +542,15 @@ def apply_d11sports_enrichment(sports_data: dict, limit_posts: int = 5) -> None:
 
     for sport_name, d11_games in by_sport.items():
         recent = sports_data[sport_name].setdefault("recentGames", [])
-        idx_map = {
-            game_key(g.get("date", ""), g.get("teamA", ""), g.get("teamB", "")): i
-            for i, g in enumerate(recent)
+        date_keys = {
+            game_key(g.get("date", ""), g.get("teamA", ""), g.get("teamB", ""))
+            for g in recent
             if g.get("teamA") and g.get("teamB")
+        }
+        pair_score_keys = {
+            pair_score_key(g.get("teamA", ""), g.get("teamB", ""), g.get("score", ""))
+            for g in recent
+            if g.get("teamA") and g.get("teamB") and g.get("score")
         }
         added = 0
         for item in d11_games:
@@ -517,19 +558,22 @@ def apply_d11sports_enrichment(sports_data: dict, limit_posts: int = 5) -> None:
             team_a = clean_school(item.get("teamA", ""))
             team_b = clean_school(item.get("teamB", ""))
             score = clean_text(item.get("score", ""))
-            if not (mmdd and team_a and team_b and score):
+            candidate = {
+                "date": mmdd,
+                "result": item.get("result", "W"),
+                "teamA": team_a,
+                "teamB": team_b,
+                "score": score,
+            }
+            if is_corrupt_game_row(candidate):
                 continue
 
-            k = game_key(mmdd, team_a, team_b)
-            if k not in idx_map:
-                idx_map[k] = len(recent)
-                recent.append({
-                    "date": mmdd,
-                    "result": item.get("result", "W"),
-                    "teamA": team_a,
-                    "teamB": team_b,
-                    "score": score,
-                })
+            dk = game_key(mmdd, team_a, team_b)
+            psk = pair_score_key(team_a, team_b, score)
+            if dk not in date_keys and psk not in pair_score_keys:
+                date_keys.add(dk)
+                pair_score_keys.add(psk)
+                recent.append(candidate)
                 added += 1
         print(f"[D11SPORTS] {sport_name}: added {added} missing finals (no external links attached)")
 
@@ -592,9 +636,12 @@ def build_merged_payload() -> dict:
         existing = list(sport_obj.get("recentGames", []))
         sport_home_map = home_teams.get(sport_name, {})
         existing = [orient_away_home(apply_home_away_map(g, sport_home_map)) for g in existing]
+        existing = [g for g in existing if not is_corrupt_game_row(g)]
 
         sport_media = normalize_media_map(media_links.get(sport_name, {}))
         for g in existing:
+            g["teamA"] = clean_school(g.get("teamA", ""))
+            g["teamB"] = clean_school(g.get("teamB", ""))
             k = game_key(g.get("date", ""), g.get("teamA", ""), g.get("teamB", ""))
             if k in sport_media:
                 g["media"] = dict(sport_media[k])
@@ -622,9 +669,4 @@ def main() -> None:
     tmp_file = f"{OUTPUT_FILE}.tmp"
     with open(tmp_file, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2)
-    os.replace(tmp_file, OUTPUT_FILE)
-    print(f"[DONE] Merged feed written to {OUTPUT_FILE} ({len(payload['sports'])} sports)")
-
-
-if __name__ == "__main__":
-    main()
+    os
