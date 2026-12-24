@@ -164,6 +164,7 @@ def parse_district11_html(html: str) -> dict:
                 if not school or school.lower() in ("school", "team", "1a", "2a", "3a", "4a", "5a", "6a"):
                     continue
 
+                # Require decimal digits so integer W/L/T counts are not misread as ratings
                 floats = []
                 for cell in tds[2:]:
                     if re.fullmatch(r"(?:0|1)\.\d+", cell):
