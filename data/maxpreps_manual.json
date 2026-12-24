@@ -1,0 +1,39 @@
+{
+  "Basketball - Boys": {
+    "games": [
+      {
+        "date": "12-23",
+        "result": "W",
+        "teamA": "Emmaus",
+        "teamB": "Parkland",
+        "score": "64-58",
+        "source": "maxpreps_manual",
+        "boxScoreUrl": "https://www.maxpreps.com/"
+      }
+    ],
+    "playerStats": [
+      {
+        "date": "12-23",
+        "team": "Emmaus",
+        "opponent": "Parkland",
+        "player": "Player Name",
+        "pts": 18,
+        "reb": 6,
+        "ast": 4,
+        "source": "maxpreps_manual"
+      }
+    ]
+  },
+  "Basketball - Girls": {
+    "games": [],
+    "playerStats": []
+  },
+  "Wrestling - Boys": {
+    "games": [],
+    "playerStats": []
+  },
+  "Wrestling - Girls": {
+    "games": [],
+    "playerStats": []
+  }
+}
