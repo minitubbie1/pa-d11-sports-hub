@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:22:45.981229+00:00",
+  "updatedAt": "2026-12-24T11:48:00.009960+00:00",
   "source": "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html",
   "sources": [
     "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html"
@@ -5835,7 +5835,7 @@
       "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Volleyball - GirlsXIRanking.html"
     },
     "Wrestling - Boys": {
-      "asOf": "Wrestling - Boys as of 2026-12-23 11:00 pm",
+      "asOf": "Wrestling - Boys as of 2026-12-24 6:40 am",
       "eligibility": null,
       "classifications": {
         "2A": [
@@ -5858,9 +5858,9 @@
             "w": 3,
             "l": 0,
             "t": 0,
-            "rating": 0.707552,
+            "rating": 0.699511,
             "twp": 1.0,
-            "owp": 0.286713,
+            "owp": 0.267101,
             "gamesScheduledLeft": "8(5)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -5884,9 +5884,9 @@
             "w": 6,
             "l": 2,
             "t": 0,
-            "rating": 0.668127,
+            "rating": 0.667955,
             "twp": 0.75641,
-            "owp": 0.541085,
+            "owp": 0.540666,
             "gamesScheduledLeft": "17(9)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -5936,9 +5936,9 @@
             "w": 6,
             "l": 3,
             "t": 0,
-            "rating": 0.545856,
+            "rating": 0.542963,
             "twp": 0.666667,
-            "owp": 0.372007,
+            "owp": 0.36495,
             "gamesScheduledLeft": "18(9)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -5949,9 +5949,9 @@
             "w": 2,
             "l": 4,
             "t": 0,
-            "rating": 0.483044,
+            "rating": 0.470567,
             "twp": 0.333333,
-            "owp": 0.698482,
+            "owp": 0.66805,
             "gamesScheduledLeft": "9(3)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6014,9 +6014,9 @@
             "w": 2,
             "l": 5,
             "t": 0,
-            "rating": 0.392364,
+            "rating": 0.395569,
             "twp": 0.277372,
-            "owp": 0.557841,
+            "owp": 0.565657,
             "gamesScheduledLeft": "15(8)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6027,9 +6027,9 @@
             "w": 3,
             "l": 6,
             "t": 0,
-            "rating": 0.382528,
+            "rating": 0.386641,
             "twp": 0.318436,
-            "owp": 0.474757,
+            "owp": 0.484791,
             "gamesScheduledLeft": "13(4)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6066,9 +6066,9 @@
             "w": 0,
             "l": 7,
             "t": 0,
-            "rating": 0.180431,
+            "rating": 0.184858,
             "twp": 0.0,
-            "owp": 0.440075,
+            "owp": 0.450872,
             "gamesScheduledLeft": "18(11)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6094,9 +6094,9 @@
             "w": 8,
             "l": 0,
             "t": 0,
-            "rating": 0.918287,
+            "rating": 0.923876,
             "twp": 1.0,
-            "owp": 0.800699,
+            "owp": 0.814332,
             "gamesScheduledLeft": "15(7)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6146,9 +6146,9 @@
             "w": 7,
             "l": 2,
             "t": 0,
-            "rating": 0.721925,
+            "rating": 0.72526,
             "twp": 0.780347,
-            "owp": 0.637856,
+            "owp": 0.645989,
             "gamesScheduledLeft": "12(3)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6159,9 +6159,9 @@
             "w": 5,
             "l": 1,
             "t": 0,
-            "rating": 0.712252,
+            "rating": 0.704188,
             "twp": 0.846774,
-            "owp": 0.518672,
+            "owp": 0.499002,
             "gamesScheduledLeft": "17(11)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6198,9 +6198,9 @@
             "w": 5,
             "l": 1,
             "t": 0,
-            "rating": 0.637828,
+            "rating": 0.637653,
             "twp": 0.825,
-            "owp": 0.368482,
+            "owp": 0.368056,
             "gamesScheduledLeft": "12(6)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6237,9 +6237,9 @@
             "w": 2,
             "l": 2,
             "t": 0,
-            "rating": 0.569364,
+            "rating": 0.551621,
             "twp": 0.525,
-            "owp": 0.633205,
+            "owp": 0.589928,
             "gamesScheduledLeft": "9(5)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6250,9 +6250,9 @@
             "w": 5,
             "l": 4,
             "t": 0,
-            "rating": 0.540196,
+            "rating": 0.536981,
             "twp": 0.559322,
-            "owp": 0.512674,
+            "owp": 0.504831,
             "gamesScheduledLeft": "20(11)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6328,9 +6328,9 @@
             "w": 1,
             "l": 8,
             "t": 0,
-            "rating": 0.326486,
+            "rating": 0.329183,
             "twp": 0.108571,
-            "owp": 0.640071,
+            "owp": 0.646649,
             "gamesScheduledLeft": "15(6)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6365,12 +6365,12 @@
             "rank": 22,
             "school": "Pocono Mountain West",
             "w": 0,
-            "l": 3,
+            "l": 4,
             "t": 0,
-            "rating": 0.263973,
+            "rating": 0.282331,
             "twp": 0.0,
-            "owp": 0.643836,
-            "gamesScheduledLeft": "16(13)",
+            "owp": 0.688612,
+            "gamesScheduledLeft": "16(12)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -6378,12 +6378,12 @@
             "rank": 23,
             "school": "Salisbury Township",
             "w": 0,
-            "l": 2,
+            "l": 3,
             "t": 0,
-            "rating": 0.22676,
+            "rating": 0.249916,
             "twp": 0.0,
-            "owp": 0.553073,
-            "gamesScheduledLeft": "13(11)",
+            "owp": 0.609551,
+            "gamesScheduledLeft": "13(10)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           }
@@ -6524,116 +6524,18 @@
           "score": "59-18"
         },
         {
-          "date": "12-16",
+          "date": "12-23",
           "result": "W",
-          "teamA": "Bangor",
-          "teamB": "Catasauqua",
-          "score": "64-6"
-        },
-        {
-          "date": "12-16",
-          "result": "L",
-          "teamA": "Dieruff",
-          "teamB": "Emmaus",
-          "score": "56-15"
-        },
-        {
-          "date": "12-16",
-          "result": "W",
-          "teamA": "East Stroudsburg South",
-          "teamB": "William Allen",
-          "score": "48-24"
-        },
-        {
-          "date": "12-16",
-          "result": "W",
-          "teamA": "Easton",
-          "teamB": "Stroudsburg",
-          "score": "59-9"
-        },
-        {
-          "date": "12-16",
-          "result": "W",
-          "teamA": "Executive Education Academy Charter School",
-          "teamB": "Panther Valley",
-          "score": "36-36"
-        },
-        {
-          "date": "12-16",
-          "result": "L",
-          "teamA": "Freedom",
-          "teamB": "Whitehall",
-          "score": "53-12"
-        },
-        {
-          "date": "12-16",
-          "result": "W",
-          "teamA": "Liberty",
+          "teamA": "Bethlehem Catholic",
           "teamB": "Nazareth",
-          "score": "45-23"
+          "score": "60-4"
         },
         {
-          "date": "12-16",
+          "date": "12-23",
           "result": "W",
-          "teamA": "Northampton",
-          "teamB": "Pocono Mountain West",
-          "score": "57-9"
-        },
-        {
-          "date": "12-16",
-          "result": "L",
-          "teamA": "Northern Lehigh",
-          "teamB": "Palmerton",
-          "score": "40-27"
-        },
-        {
-          "date": "12-16",
-          "result": "W",
-          "teamA": "Northwestern Lehigh",
-          "teamB": "Salisbury Township",
-          "score": "46-18"
-        },
-        {
-          "date": "12-16",
-          "result": "W",
-          "teamA": "Notre Dame of Green Pond",
-          "teamB": "Palisades",
-          "score": "60-0"
-        },
-        {
-          "date": "12-16",
-          "result": "W",
-          "teamA": "Parkland",
-          "teamB": "Pleasant Valley",
-          "score": "71-0"
-        },
-        {
-          "date": "12-16",
-          "result": "W",
-          "teamA": "Pine Grove",
-          "teamB": "Tri-Valley",
-          "score": "45-15"
-        },
-        {
-          "date": "12-16",
-          "result": "W",
-          "teamA": "Pottsville",
-          "teamB": "Tamaqua",
-          "score": "48-24"
-        },
-        {
-          "date": "12-16",
-          "result": "W",
-          "teamA": "Saucon Valley",
-          "teamB": "Wilson",
-          "score": "49-18"
-        },
-        {
-          "date": "12-16",
-          "result": "L",
-          "teamA": "Schuylkill Haven",
-          "teamB": "Wyomissing",
-          "score": "51-15"
+          "teamA": "Lehighton",
+          "teamB": "Salisbury",
+          "score": "44-21"
         },
         {
           "date": "12-21",
@@ -6692,19 +6594,6 @@
         },
         {
           "date": "12-23",
-          "teamA": "Lehighton",
-          "teamB": "Salisbury Township",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Lehighton",
-            "Salisbury Township",
-            ""
-          ]
-        },
-        {
-          "date": "12-23",
           "teamA": "Notre Dame of Green Pond",
           "teamB": "Jim Thorpe",
           "venue": "",
@@ -6757,19 +6646,6 @@
         },
         {
           "date": "12-23",
-          "teamA": "Pocono Mountain West",
-          "teamB": "Parkland",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Pocono Mountain West",
-            "Parkland",
-            ""
-          ]
-        },
-        {
-          "date": "12-23",
           "teamA": "Stroudsburg",
           "teamB": "Emmaus",
           "venue": "",
@@ -6798,13 +6674,13 @@
       "leagues": {
         "Eastern Pa Conference": [
           {
-            "school": "Liberty",
+            "school": "Emmaus",
             "w": 3,
             "l": 0,
             "t": 0
           },
           {
-            "school": "Emmaus",
+            "school": "Liberty",
             "w": 3,
             "l": 0,
             "t": 0
@@ -6828,13 +6704,13 @@
             "t": 0
           },
           {
-            "school": "Northampton",
+            "school": "Whitehall",
             "w": 2,
             "l": 1,
             "t": 0
           },
           {
-            "school": "Whitehall",
+            "school": "Northampton",
             "w": 2,
             "l": 1,
             "t": 0
@@ -6926,12 +6802,6 @@
             "t": 0
           },
           {
-            "school": "Tri-Valley",
-            "w": 0,
-            "l": 1,
-            "t": 0
-          },
-          {
             "school": "Mahanoy",
             "w": 0,
             "l": 1,
@@ -6939,6 +6809,12 @@
           },
           {
             "school": "Blue Mountain",
+            "w": 0,
+            "l": 1,
+            "t": 0
+          },
+          {
+            "school": "Tri-Valley",
             "w": 0,
             "l": 1,
             "t": 0
@@ -6970,6 +6846,12 @@
             "t": 0
           },
           {
+            "school": "Notre Dame of Green Pond",
+            "w": 2,
+            "l": 0,
+            "t": 0
+          },
+          {
             "school": "Saucon Valley",
             "w": 2,
             "l": 0,
@@ -6977,12 +6859,6 @@
           },
           {
             "school": "Pen Argyl",
-            "w": 2,
-            "l": 0,
-            "t": 0
-          },
-          {
-            "school": "Notre Dame of Green Pond",
             "w": 2,
             "l": 0,
             "t": 0
@@ -7012,31 +6888,31 @@
             "t": 0
           },
           {
-            "school": "Southern Lehigh",
-            "w": 0,
-            "l": 1,
-            "t": 0
-          },
-          {
             "school": "Jim Thorpe",
             "w": 0,
             "l": 1,
             "t": 0
           },
           {
-            "school": "Salisbury Township",
+            "school": "Southern Lehigh",
             "w": 0,
-            "l": 2,
+            "l": 1,
             "t": 0
           },
           {
-            "school": "Palisades",
+            "school": "Northern Lehigh",
             "w": 0,
             "l": 3,
             "t": 0
           },
           {
-            "school": "Northern Lehigh",
+            "school": "Salisbury Township",
+            "w": 0,
+            "l": 3,
+            "t": 0
+          },
+          {
+            "school": "Palisades",
             "w": 0,
             "l": 3,
             "t": 0
@@ -7643,6 +7519,20 @@
           "teamA": "Whitehall",
           "teamB": "Freedom",
           "score": "39-28"
+        },
+        {
+          "date": "12-23",
+          "result": "W",
+          "teamA": "Emmaus",
+          "teamB": "Stroudsburg",
+          "score": "47-29"
+        },
+        {
+          "date": "12-23",
+          "result": "W",
+          "teamA": "Pocono Mountain East",
+          "teamB": "Dieruff",
+          "score": "44-24"
         }
       ],
       "upcomingGames": [
@@ -9431,6 +9321,27 @@
           "score": "50-35"
         },
         {
+          "date": "12-23",
+          "result": "W",
+          "teamA": "Easton",
+          "teamB": "Quakertown",
+          "score": "61-44"
+        },
+        {
+          "date": "12-23",
+          "result": "W",
+          "teamA": "William Allen",
+          "teamB": "Central Catholic",
+          "score": "42-40"
+        },
+        {
+          "date": "12-23",
+          "result": "W",
+          "teamA": "Bethlehem Catholic",
+          "teamB": "Lehigh Valley Academy",
+          "score": "60-58"
+        },
+        {
           "date": "12-22",
           "result": "W",
           "teamA": "Bethlehem Catholic",
@@ -9454,9 +9365,9 @@
         {
           "date": "12-22",
           "result": "W",
-          "teamA": "Blue Mountain",
-          "teamB": "Panther Valley",
-          "score": "58-49"
+          "teamA": "Berks Catholic",
+          "teamB": "North Schuylkill",
+          "score": "56-37"
         },
         {
           "date": "12-21",
@@ -9464,6 +9375,13 @@
           "teamA": "OT Freedom",
           "teamB": "Northampton",
           "score": "55-51"
+        },
+        {
+          "date": "12-21",
+          "result": "W",
+          "teamA": "Berks Catholic",
+          "teamB": "North Schuylkill",
+          "score": "56-37"
         },
         {
           "date": "12-21",
@@ -9482,6 +9400,13 @@
         {
           "date": "12-19",
           "result": "W",
+          "teamA": "Berks Catholic",
+          "teamB": "North Schuylkill",
+          "score": "56-37"
+        },
+        {
+          "date": "12-19",
+          "result": "W",
           "teamA": "Bethlehem Catholic",
           "teamB": "Lehigh Valley Academy",
           "score": "60-58"
@@ -9496,19 +9421,12 @@
         {
           "date": "12-18",
           "result": "W",
-          "teamA": "Bethlehem Catholic",
-          "teamB": "Lehigh Valley Academy",
-          "score": "60-58"
+          "teamA": "Berks Catholic",
+          "teamB": "North Schuylkill",
+          "score": "56-37"
         },
         {
-          "date": "12-17",
-          "result": "W",
-          "teamA": "Stroudsburg",
-          "teamB": "Central Catholic",
-          "score": "61-37"
-        },
-        {
-          "date": "12-17",
+          "date": "12-18",
           "result": "W",
           "teamA": "Bethlehem Catholic",
           "teamB": "Lehigh Valley Academy",
@@ -12068,6 +11986,13 @@
           "score": "34-29"
         },
         {
+          "date": "12-23",
+          "result": "W",
+          "teamA": "Central Catholic",
+          "teamB": "William Allen",
+          "score": "55-28"
+        },
+        {
           "date": "12-22",
           "result": "W",
           "teamA": "Northern Lehigh",
@@ -12108,13 +12033,6 @@
           "teamA": "Notre Dame GP",
           "teamB": "Bangor",
           "score": "44-13"
-        },
-        {
-          "date": "12-17",
-          "result": "W",
-          "teamA": "Jim Thorpe",
-          "teamB": "Salisbury",
-          "score": "36-28"
         }
       ],
       "upcomingGames": [
