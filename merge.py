@@ -10,7 +10,6 @@ from bs4 import BeautifulSoup
 OUTPUT_DIR = os.environ.get("OUTPUT_DIR", "data")
 OUTPUT_FILE = os.path.join(OUTPUT_DIR, "d11_data.json")
 MEDIA_FILE = os.path.join(OUTPUT_DIR, "media_links.json")
-MAXPREPS_MANUAL_FILE = os.path.join(OUTPUT_DIR, "maxpreps_manual.json")
 HOME_TEAMS_FILE = os.path.join(OUTPUT_DIR, "home_teams.json")
 UPCOMING_MANUAL_FILE = os.path.join(OUTPUT_DIR, "upcoming_manual.json")
 
@@ -372,22 +371,6 @@ def orient_away_home(game: dict) -> dict:
     return g
 
 
-def merge_manual_game(existing_game: dict, manual_game: dict) -> dict:
-    merged = dict(existing_game)
-    for field in (
-        "teamA", "teamB", "awayTeam", "homeTeam", "homeFirst",
-        "swapSides", "score", "result", "winner", "periods", "boxScoreUrl",
-    ):
-        if manual_game.get(field) not in (None, ""):
-            merged[field] = manual_game[field]
-    if manual_game.get("media"):
-        merged_media = dict(merged.get("media") or {})
-        merged_media.update(manual_game["media"])
-        merged["media"] = merged_media
-    merged["source"] = manual_game.get("source", "maxpreps_manual")
-    return merged
-
-
 def normalize_media_map(sport_media: dict) -> dict:
     normalized = {}
     for raw_key, links in (sport_media or {}).items():
@@ -420,7 +403,11 @@ def merge_upcoming_games(feed_upcoming: list, manual_upcoming: list) -> list:
         entry["date"] = clean_text(entry.get("date", ""))
         entry["time"] = clean_text(entry.get("time", ""))
         entry["venue"] = clean_text(entry.get("venue", ""))
-        k = game_key(entry["date"], entry["teamA"], entry["teamB"]) if (entry["teamA"] and entry["teamB"]) else f"{entry['date']}|{entry['time']}"
+        k = (
+            game_key(entry["date"], entry["teamA"], entry["teamB"])
+            if (entry["teamA"] and entry["teamB"])
+            else f"{entry['date']}|{entry['time']}"
+        )
         if k not in seen:
             seen[k] = len(merged)
             merged.append(entry)
@@ -435,7 +422,11 @@ def merge_upcoming_games(feed_upcoming: list, manual_upcoming: list) -> list:
         entry["time"] = clean_text(entry.get("time", ""))
         entry["venue"] = clean_text(entry.get("venue", ""))
         entry.setdefault("source", "manual")
-        k = game_key(entry["date"], entry["teamA"], entry["teamB"]) if (entry["teamA"] and entry["teamB"]) else f"{entry['date']}|{entry['time']}"
+        k = (
+            game_key(entry["date"], entry["teamA"], entry["teamB"])
+            if (entry["teamA"] and entry["teamB"])
+            else f"{entry['date']}|{entry['time']}"
+        )
         if k in seen:
             idx = seen[k]
             existing_entry = dict(merged[idx])
@@ -454,7 +445,6 @@ def build_merged_payload() -> dict:
 
     sports_data = {}
     media_links = load_json_if_exists(MEDIA_FILE, {})
-    maxpreps_manual = load_json_if_exists(MAXPREPS_MANUAL_FILE, {})
     home_teams = load_json_if_exists(HOME_TEAMS_FILE, {})
     upcoming_manual = load_json_if_exists(UPCOMING_MANUAL_FILE, {})
 
@@ -504,26 +494,6 @@ def build_merged_payload() -> dict:
 
     for sport_name, sport_obj in sports_data.items():
         existing = list(sport_obj.get("recentGames", []))
-        index_by_key = {
-            game_key(g.get("date", ""), g.get("teamA", ""), g.get("teamB", "")): idx
-            for idx, g in enumerate(existing)
-            if g.get("teamA") and g.get("teamB")
-        }
-
-        mp_sport = maxpreps_manual.get(sport_name, {})
-        for g in mp_sport.get("games", []):
-            if not (g.get("date") and g.get("teamA") and g.get("teamB")):
-                continue
-            k = game_key(g["date"], g["teamA"], g["teamB"])
-            if k in index_by_key:
-                idx = index_by_key[k]
-                existing[idx] = merge_manual_game(existing[idx], g)
-            else:
-                entry = dict(g)
-                entry.setdefault("source", "maxpreps_manual")
-                index_by_key[k] = len(existing)
-                existing.append(entry)
-
         sport_home_map = home_teams.get(sport_name, {})
         existing = [orient_away_home(apply_home_away_map(g, sport_home_map)) for g in existing]
 
@@ -540,7 +510,6 @@ def build_merged_payload() -> dict:
             sport_obj.get("upcomingGames", []),
             upcoming_manual.get(sport_name, {}).get("games", []),
         )
-        sport_obj["playerStats"] = mp_sport.get("playerStats", [])
 
     return {
         "updatedAt": datetime.now(timezone.utc).isoformat(),
