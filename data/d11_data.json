@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:02:47.786097+00:00",
+  "updatedAt": "2026-12-24T04:22:45.981229+00:00",
   "source": "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html",
   "sources": [
     "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html"
@@ -5835,7 +5835,7 @@
       "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Volleyball - GirlsXIRanking.html"
     },
     "Wrestling - Boys": {
-      "asOf": "Wrestling - Boys as of 2026-12-23 8:33 pm",
+      "asOf": "Wrestling - Boys as of 2026-12-23 11:00 pm",
       "eligibility": null,
       "classifications": {
         "2A": [
@@ -5884,9 +5884,9 @@
             "w": 6,
             "l": 2,
             "t": 0,
-            "rating": 0.671798,
+            "rating": 0.668127,
             "twp": 0.75641,
-            "owp": 0.550039,
+            "owp": 0.541085,
             "gamesScheduledLeft": "17(9)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -5933,13 +5933,13 @@
           {
             "rank": 8,
             "school": "Lehighton",
-            "w": 5,
+            "w": 6,
             "l": 3,
             "t": 0,
-            "rating": 0.525518,
-            "twp": 0.621795,
-            "owp": 0.386973,
-            "gamesScheduledLeft": "18(10)",
+            "rating": 0.545856,
+            "twp": 0.666667,
+            "owp": 0.372007,
+            "gamesScheduledLeft": "18(9)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -5949,9 +5949,9 @@
             "w": 2,
             "l": 4,
             "t": 0,
-            "rating": 0.477144,
+            "rating": 0.483044,
             "twp": 0.333333,
-            "owp": 0.684091,
+            "owp": 0.698482,
             "gamesScheduledLeft": "9(3)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -5988,9 +5988,9 @@
             "w": 3,
             "l": 6,
             "t": 0,
-            "rating": 0.43124,
+            "rating": 0.434423,
             "twp": 0.344262,
-            "owp": 0.556404,
+            "owp": 0.564167,
             "gamesScheduledLeft": "12(3)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6014,9 +6014,9 @@
             "w": 2,
             "l": 5,
             "t": 0,
-            "rating": 0.392842,
+            "rating": 0.392364,
             "twp": 0.277372,
-            "owp": 0.559006,
+            "owp": 0.557841,
             "gamesScheduledLeft": "15(8)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6027,9 +6027,9 @@
             "w": 3,
             "l": 6,
             "t": 0,
-            "rating": 0.390392,
+            "rating": 0.382528,
             "twp": 0.318436,
-            "owp": 0.493939,
+            "owp": 0.474757,
             "gamesScheduledLeft": "13(4)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6066,9 +6066,9 @@
             "w": 0,
             "l": 7,
             "t": 0,
-            "rating": 0.179076,
+            "rating": 0.180431,
             "twp": 0.0,
-            "owp": 0.43677,
+            "owp": 0.440075,
             "gamesScheduledLeft": "18(11)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6116,6 +6116,19 @@
           },
           {
             "rank": 3,
+            "school": "Liberty",
+            "w": 3,
+            "l": 0,
+            "t": 0,
+            "rating": 0.732189,
+            "twp": 1.0,
+            "owp": 0.346801,
+            "gamesScheduledLeft": "12(9)",
+            "playoffCutoff": false,
+            "scheduleHref": "#"
+          },
+          {
+            "rank": 4,
             "school": "East Stroudsburg North",
             "w": 2,
             "l": 0,
@@ -6128,54 +6141,41 @@
             "scheduleHref": "#"
           },
           {
-            "rank": 4,
-            "school": "Parkland",
-            "w": 4,
-            "l": 1,
-            "t": 0,
-            "rating": 0.722342,
-            "twp": 0.815534,
-            "owp": 0.588235,
-            "gamesScheduledLeft": "17(12)",
-            "playoffCutoff": false,
-            "scheduleHref": "#"
-          },
-          {
             "rank": 5,
             "school": "Bangor",
             "w": 7,
             "l": 2,
             "t": 0,
-            "rating": 0.718434,
+            "rating": 0.721925,
             "twp": 0.780347,
-            "owp": 0.629339,
+            "owp": 0.637856,
             "gamesScheduledLeft": "12(3)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
           {
             "rank": 6,
-            "school": "Liberty",
-            "w": 2,
-            "l": 0,
+            "school": "Parkland",
+            "w": 5,
+            "l": 1,
             "t": 0,
-            "rating": 0.705253,
-            "twp": 1.0,
-            "owp": 0.281106,
-            "gamesScheduledLeft": "12(10)",
+            "rating": 0.712252,
+            "twp": 0.846774,
+            "owp": 0.518672,
+            "gamesScheduledLeft": "17(11)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
           {
             "rank": 7,
             "school": "Emmaus",
-            "w": 6,
+            "w": 7,
             "l": 2,
             "t": 0,
-            "rating": 0.680007,
-            "twp": 0.765432,
-            "owp": 0.557078,
-            "gamesScheduledLeft": "18(10)",
+            "rating": 0.701376,
+            "twp": 0.79235,
+            "owp": 0.570463,
+            "gamesScheduledLeft": "18(9)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -6198,22 +6198,22 @@
             "w": 5,
             "l": 1,
             "t": 0,
-            "rating": 0.641596,
+            "rating": 0.637828,
             "twp": 0.825,
-            "owp": 0.377672,
+            "owp": 0.368482,
             "gamesScheduledLeft": "12(6)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
           {
             "rank": 10,
-            "school": "Northampton",
+            "school": "Whitehall",
             "w": 2,
             "l": 1,
             "t": 0,
-            "rating": 0.617505,
+            "rating": 0.576263,
             "twp": 0.688525,
-            "owp": 0.515306,
+            "owp": 0.414716,
             "gamesScheduledLeft": "9(6)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6224,23 +6224,23 @@
             "w": 3,
             "l": 1,
             "t": 0,
-            "rating": 0.588989,
+            "rating": 0.575432,
             "twp": 0.75641,
-            "owp": 0.348066,
+            "owp": 0.315,
             "gamesScheduledLeft": "9(5)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
           {
             "rank": 12,
-            "school": "Whitehall",
+            "school": "Northampton",
             "w": 2,
-            "l": 1,
+            "l": 2,
             "t": 0,
-            "rating": 0.587801,
-            "twp": 0.688525,
-            "owp": 0.442857,
-            "gamesScheduledLeft": "9(6)",
+            "rating": 0.569364,
+            "twp": 0.525,
+            "owp": 0.633205,
+            "gamesScheduledLeft": "9(5)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -6250,9 +6250,9 @@
             "w": 5,
             "l": 4,
             "t": 0,
-            "rating": 0.536705,
+            "rating": 0.540196,
             "twp": 0.559322,
-            "owp": 0.50416,
+            "owp": 0.512674,
             "gamesScheduledLeft": "20(11)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6263,9 +6263,9 @@
             "w": 1,
             "l": 2,
             "t": 0,
-            "rating": 0.443315,
+            "rating": 0.461683,
             "twp": 0.355932,
-            "owp": 0.569061,
+            "owp": 0.613861,
             "gamesScheduledLeft": "13(10)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6315,9 +6315,9 @@
             "w": 2,
             "l": 6,
             "t": 0,
-            "rating": 0.333408,
+            "rating": 0.337936,
             "twp": 0.253165,
-            "owp": 0.44888,
+            "owp": 0.459924,
             "gamesScheduledLeft": "14(6)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6337,6 +6337,19 @@
           },
           {
             "rank": 20,
+            "school": "Dieruff",
+            "w": 0,
+            "l": 1,
+            "t": 0,
+            "rating": 0.324863,
+            "twp": 0.0,
+            "owp": 0.79235,
+            "gamesScheduledLeft": "11(10)",
+            "playoffCutoff": false,
+            "scheduleHref": "#"
+          },
+          {
+            "rank": 21,
             "school": "Southern Lehigh",
             "w": 0,
             "l": 1,
@@ -6349,27 +6362,14 @@
             "scheduleHref": "#"
           },
           {
-            "rank": 21,
-            "school": "Dieruff",
-            "w": 0,
-            "l": 1,
-            "t": 0,
-            "rating": 0.313827,
-            "twp": 0.0,
-            "owp": 0.765432,
-            "gamesScheduledLeft": "11(10)",
-            "playoffCutoff": false,
-            "scheduleHref": "#"
-          },
-          {
             "rank": 22,
             "school": "Pocono Mountain West",
             "w": 0,
             "l": 3,
             "t": 0,
-            "rating": 0.268869,
+            "rating": 0.263973,
             "twp": 0.0,
-            "owp": 0.655779,
+            "owp": 0.643836,
             "gamesScheduledLeft": "16(13)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -6400,9 +6400,30 @@
         {
           "date": "12-23",
           "result": "W",
+          "teamA": "Emmaus",
+          "teamB": "Stroudsburg",
+          "score": "33-32"
+        },
+        {
+          "date": "12-23",
+          "result": "W",
           "teamA": "Freedom",
           "teamB": "Pleasant Valley",
           "score": "57-12"
+        },
+        {
+          "date": "12-23",
+          "result": "W",
+          "teamA": "Lehighton",
+          "teamB": "Salisbury Township",
+          "score": "44-21"
+        },
+        {
+          "date": "12-23",
+          "result": "W",
+          "teamA": "Liberty",
+          "teamB": "Northampton",
+          "score": "45-18"
         },
         {
           "date": "12-23",
@@ -6417,6 +6438,13 @@
           "teamA": "Notre Dame of Green Pond",
           "teamB": "Jim Thorpe",
           "score": "61-3"
+        },
+        {
+          "date": "12-23",
+          "result": "W",
+          "teamA": "Parkland",
+          "teamB": "Pocono Mountain West",
+          "score": "49-19"
         },
         {
           "date": "12-23",
@@ -6677,19 +6705,6 @@
         },
         {
           "date": "12-23",
-          "teamA": "Liberty",
-          "teamB": "Northampton",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Liberty",
-            "Northampton",
-            ""
-          ]
-        },
-        {
-          "date": "12-23",
           "teamA": "Notre Dame of Green Pond",
           "teamB": "Jim Thorpe",
           "venue": "",
@@ -6716,19 +6731,6 @@
         },
         {
           "date": "12-23",
-          "teamA": "Pocono Mountain West",
-          "teamB": "Parkland",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Pocono Mountain West",
-            "Parkland",
-            ""
-          ]
-        },
-        {
-          "date": "12-23",
           "teamA": "Saucon Valley",
           "teamB": "Northern Lehigh",
           "venue": "",
@@ -6742,19 +6744,6 @@
         },
         {
           "date": "12-23",
-          "teamA": "Stroudsburg",
-          "teamB": "Emmaus",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Stroudsburg",
-            "Emmaus",
-            ""
-          ]
-        },
-        {
-          "date": "12-23",
           "teamA": "Whitehall",
           "teamB": "William Allen",
           "venue": "",
@@ -6763,6 +6752,32 @@
             "12-23",
             "Whitehall",
             "William Allen",
+            ""
+          ]
+        },
+        {
+          "date": "12-23",
+          "teamA": "Pocono Mountain West",
+          "teamB": "Parkland",
+          "venue": "",
+          "time": "",
+          "raw": [
+            "12-23",
+            "Pocono Mountain West",
+            "Parkland",
+            ""
+          ]
+        },
+        {
+          "date": "12-23",
+          "teamA": "Stroudsburg",
+          "teamB": "Emmaus",
+          "venue": "",
+          "time": "",
+          "raw": [
+            "12-23",
+            "Stroudsburg",
+            "Emmaus",
             ""
           ]
         },
@@ -6783,27 +6798,21 @@
       "leagues": {
         "Eastern Pa Conference": [
           {
-            "school": "Stroudsburg",
-            "w": 3,
-            "l": 1,
-            "t": 0
-          },
-          {
-            "school": "Northampton",
-            "w": 2,
-            "l": 0,
-            "t": 0
-          },
-          {
             "school": "Liberty",
-            "w": 2,
+            "w": 3,
             "l": 0,
             "t": 0
           },
           {
             "school": "Emmaus",
-            "w": 2,
+            "w": 3,
             "l": 0,
+            "t": 0
+          },
+          {
+            "school": "Stroudsburg",
+            "w": 3,
+            "l": 1,
             "t": 0
           },
           {
@@ -6816,6 +6825,12 @@
             "school": "East Stroudsburg North",
             "w": 2,
             "l": 0,
+            "t": 0
+          },
+          {
+            "school": "Northampton",
+            "w": 2,
+            "l": 1,
             "t": 0
           },
           {
@@ -6979,6 +6994,12 @@
             "t": 0
           },
           {
+            "school": "Lehighton",
+            "w": 2,
+            "l": 2,
+            "t": 0
+          },
+          {
             "school": "Catasauqua",
             "w": 1,
             "l": 1,
@@ -6991,19 +7012,13 @@
             "t": 0
           },
           {
-            "school": "Lehighton",
-            "w": 1,
-            "l": 2,
-            "t": 0
-          },
-          {
-            "school": "Jim Thorpe",
+            "school": "Southern Lehigh",
             "w": 0,
             "l": 1,
             "t": 0
           },
           {
-            "school": "Southern Lehigh",
+            "school": "Jim Thorpe",
             "w": 0,
             "l": 1,
             "t": 0
@@ -7948,7 +7963,7 @@
       "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Wrestling - GirlsXIRanking.html"
     },
     "Basketball - Boys": {
-      "asOf": "Basketball - Boys as of 2026-12-23 9:03 pm",
+      "asOf": "Basketball - Boys as of 2026-12-23 10:46 pm",
       "eligibility": null,
       "classifications": {
         "1A": [
@@ -7958,9 +7973,9 @@
             "w": 4,
             "l": 2,
             "t": 0,
-            "rating": 0.642086,
+            "rating": 0.635408,
             "twp": 0.7,
-            "owp": 0.558747,
+            "owp": 0.542459,
             "gamesScheduledLeft": "22(16)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -7984,9 +7999,9 @@
             "w": 4,
             "l": 3,
             "t": 0,
-            "rating": 0.49555,
+            "rating": 0.499939,
             "twp": 0.504065,
-            "owp": 0.483296,
+            "owp": 0.494002,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -7997,9 +8012,9 @@
             "w": 3,
             "l": 3,
             "t": 0,
-            "rating": 0.457583,
+            "rating": 0.463885,
             "twp": 0.441667,
-            "owp": 0.480488,
+            "owp": 0.495858,
             "gamesScheduledLeft": "22(16)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8077,9 +8092,9 @@
             "w": 5,
             "l": 3,
             "t": 0,
-            "rating": 0.518402,
+            "rating": 0.523308,
             "twp": 0.585526,
-            "owp": 0.421809,
+            "owp": 0.433775,
             "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8090,9 +8105,9 @@
             "w": 3,
             "l": 3,
             "t": 0,
-            "rating": 0.489609,
+            "rating": 0.483331,
             "twp": 0.458333,
-            "owp": 0.534615,
+            "owp": 0.519303,
             "gamesScheduledLeft": "22(16)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8103,9 +8118,9 @@
             "w": 4,
             "l": 4,
             "t": 0,
-            "rating": 0.434959,
+            "rating": 0.438776,
             "twp": 0.438356,
-            "owp": 0.43007,
+            "owp": 0.439381,
             "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8142,9 +8157,9 @@
             "w": 2,
             "l": 3,
             "t": 0,
-            "rating": 0.323171,
+            "rating": 0.319647,
             "twp": 0.336634,
-            "owp": 0.303797,
+            "owp": 0.295203,
             "gamesScheduledLeft": "20(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8183,28 +8198,15 @@
             "w": 7,
             "l": 0,
             "t": 0,
-            "rating": 0.741325,
+            "rating": 0.738056,
             "twp": 1.0,
-            "owp": 0.369085,
+            "owp": 0.361111,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
           {
             "rank": 3,
-            "school": "Executive Education Academy Charter School",
-            "w": 6,
-            "l": 1,
-            "t": 0,
-            "rating": 0.67669,
-            "twp": 0.868966,
-            "owp": 0.4,
-            "gamesScheduledLeft": "21(14)",
-            "playoffCutoff": false,
-            "scheduleHref": "#"
-          },
-          {
-            "rank": 4,
             "school": "Catasauqua",
             "w": 4,
             "l": 2,
@@ -8217,14 +8219,27 @@
             "scheduleHref": "#"
           },
           {
+            "rank": 4,
+            "school": "Executive Education Academy Charter School",
+            "w": 6,
+            "l": 2,
+            "t": 0,
+            "rating": 0.616741,
+            "twp": 0.768293,
+            "owp": 0.398655,
+            "gamesScheduledLeft": "21(13)",
+            "playoffCutoff": false,
+            "scheduleHref": "#"
+          },
+          {
             "rank": 5,
             "school": "Tamaqua",
             "w": 4,
             "l": 3,
             "t": 0,
-            "rating": 0.525353,
+            "rating": 0.525691,
             "twp": 0.589147,
-            "owp": 0.433551,
+            "owp": 0.434375,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8261,9 +8276,9 @@
             "w": 3,
             "l": 4,
             "t": 0,
-            "rating": 0.431465,
+            "rating": 0.428535,
             "twp": 0.422222,
-            "owp": 0.444765,
+            "owp": 0.437618,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8274,9 +8289,9 @@
             "w": 3,
             "l": 4,
             "t": 0,
-            "rating": 0.391419,
+            "rating": 0.38893,
             "twp": 0.413534,
-            "owp": 0.359596,
+            "owp": 0.353525,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8287,9 +8302,9 @@
             "w": 2,
             "l": 6,
             "t": 0,
-            "rating": 0.371436,
+            "rating": 0.36827,
             "twp": 0.246914,
-            "owp": 0.550628,
+            "owp": 0.542904,
             "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8298,12 +8313,12 @@
             "rank": 11,
             "school": "Pine Grove",
             "w": 1,
-            "l": 6,
+            "l": 7,
             "t": 0,
-            "rating": 0.27578,
-            "twp": 0.134752,
-            "owp": 0.478723,
-            "gamesScheduledLeft": "22(15)",
+            "rating": 0.267464,
+            "twp": 0.115854,
+            "owp": 0.485635,
+            "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           }
@@ -8328,9 +8343,9 @@
             "w": 5,
             "l": 1,
             "t": 0,
-            "rating": 0.676512,
+            "rating": 0.67301,
             "twp": 0.827869,
-            "owp": 0.458705,
+            "owp": 0.450164,
             "gamesScheduledLeft": "22(16)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8341,9 +8356,9 @@
             "w": 6,
             "l": 1,
             "t": 0,
-            "rating": 0.672012,
+            "rating": 0.669296,
             "twp": 0.859259,
-            "owp": 0.402559,
+            "owp": 0.395934,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8380,9 +8395,9 @@
             "w": 5,
             "l": 4,
             "t": 0,
-            "rating": 0.514002,
+            "rating": 0.511621,
             "twp": 0.57377,
-            "owp": 0.427994,
+            "owp": 0.422187,
             "gamesScheduledLeft": "22(13)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8432,9 +8447,9 @@
             "w": 3,
             "l": 5,
             "t": 0,
-            "rating": 0.399709,
+            "rating": 0.39713,
             "twp": 0.38,
-            "owp": 0.42807,
+            "owp": 0.42178,
             "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8443,12 +8458,12 @@
             "rank": 11,
             "school": "Lehighton",
             "w": 1,
-            "l": 7,
+            "l": 8,
             "t": 0,
-            "rating": 0.287868,
-            "twp": 0.123377,
-            "owp": 0.524576,
-            "gamesScheduledLeft": "22(14)",
+            "rating": 0.267457,
+            "twp": 0.111111,
+            "owp": 0.492442,
+            "gamesScheduledLeft": "22(13)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           }
@@ -8470,13 +8485,13 @@
           {
             "rank": 2,
             "school": "Panther Valley",
-            "w": 5,
+            "w": 6,
             "l": 1,
             "t": 0,
-            "rating": 0.687093,
-            "twp": 0.842593,
-            "owp": 0.463325,
-            "gamesScheduledLeft": "22(16)",
+            "rating": 0.694179,
+            "twp": 0.866142,
+            "owp": 0.446721,
+            "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -8486,9 +8501,9 @@
             "w": 5,
             "l": 2,
             "t": 0,
-            "rating": 0.627627,
+            "rating": 0.623919,
             "twp": 0.741007,
-            "owp": 0.46447,
+            "owp": 0.455426,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8499,9 +8514,9 @@
             "w": 5,
             "l": 2,
             "t": 0,
-            "rating": 0.60059,
+            "rating": 0.601499,
             "twp": 0.762963,
-            "owp": 0.366931,
+            "owp": 0.369149,
             "gamesScheduledLeft": "21(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8575,19 +8590,6 @@
           },
           {
             "rank": 3,
-            "school": "Liberty",
-            "w": 6,
-            "l": 1,
-            "t": 0,
-            "rating": 0.743666,
-            "twp": 0.903226,
-            "owp": 0.514056,
-            "gamesScheduledLeft": "22(15)",
-            "playoffCutoff": false,
-            "scheduleHref": "#"
-          },
-          {
-            "rank": 4,
             "school": "Stroudsburg",
             "w": 6,
             "l": 1,
@@ -8595,6 +8597,19 @@
             "rating": 0.742126,
             "twp": 0.90566,
             "owp": 0.506796,
+            "gamesScheduledLeft": "22(15)",
+            "playoffCutoff": false,
+            "scheduleHref": "#"
+          },
+          {
+            "rank": 4,
+            "school": "Liberty",
+            "w": 6,
+            "l": 1,
+            "t": 0,
+            "rating": 0.740539,
+            "twp": 0.903226,
+            "owp": 0.506429,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -8741,6 +8756,20 @@
         },
         {
           "date": "12-23",
+          "result": "L",
+          "teamA": "Executive Education Academy Charter School",
+          "teamB": "Scranton Preparatory School",
+          "score": "72-54"
+        },
+        {
+          "date": "12-23",
+          "result": "L",
+          "teamA": "Lehighton",
+          "teamB": "Pleasant Valley",
+          "score": "56-53"
+        },
+        {
+          "date": "12-23",
           "result": "W",
           "teamA": "Mahanoy",
           "teamB": "Williams Valley",
@@ -8769,6 +8798,20 @@
         },
         {
           "date": "12-23",
+          "result": "W",
+          "teamA": "Panther Valley",
+          "teamB": "Shenandoah Valley",
+          "score": "81-49"
+        },
+        {
+          "date": "12-23",
+          "result": "L",
+          "teamA": "Pine Grove",
+          "teamB": "Tri-Valley",
+          "score": "62-48"
+        },
+        {
+          "date": "12-23",
           "result": "L",
           "teamA": "Pocono Mountain East",
           "teamB": "Delaware Valley",
@@ -8780,13 +8823,6 @@
           "teamA": "Pottsville",
           "teamB": "Shamokin",
           "score": "56-52"
-        },
-        {
-          "date": "12-23",
-          "result": "W",
-          "teamA": "Tri-Valley",
-          "teamB": "Pine Grove",
-          "score": "62-48"
         },
         {
           "date": "12-23",
@@ -9508,32 +9544,6 @@
         },
         {
           "date": "12-23",
-          "teamA": "Pleasant Valley",
-          "teamB": "Lehighton",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Pleasant Valley",
-            "Lehighton",
-            ""
-          ]
-        },
-        {
-          "date": "12-23",
-          "teamA": "Scranton Preparatory School",
-          "teamB": "Executive Education Academy Charter School",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Scranton Preparatory School",
-            "Executive Education Academy Charter School",
-            ""
-          ]
-        },
-        {
-          "date": "12-23",
           "teamA": "William Allen",
           "teamB": "Allentown Central Catholic",
           "venue": "",
@@ -9547,14 +9557,14 @@
         },
         {
           "date": "12-23",
-          "teamA": "Pine Grove",
-          "teamB": "Tri-Valley",
+          "teamA": "Pleasant Valley",
+          "teamB": "Lehighton",
           "venue": "",
           "time": "",
           "raw": [
             "12-23",
-            "Pine Grove Area",
-            "Tri-Valley",
+            "Pleasant Valley",
+            "Lehighton",
             ""
           ]
         },
@@ -10498,13 +10508,13 @@
             "t": 0
           },
           {
-            "school": "East Stroudsburg South",
+            "school": "Allentown Central Catholic",
             "w": 1,
             "l": 4,
             "t": 0
           },
           {
-            "school": "Allentown Central Catholic",
+            "school": "East Stroudsburg South",
             "w": 1,
             "l": 4,
             "t": 0
@@ -10548,15 +10558,15 @@
             "t": 0
           },
           {
-            "school": "Marian Catholic",
-            "w": 2,
-            "l": 0,
+            "school": "Panther Valley",
+            "w": 3,
+            "l": 1,
             "t": 0
           },
           {
-            "school": "Panther Valley",
+            "school": "Marian Catholic",
             "w": 2,
-            "l": 1,
+            "l": 0,
             "t": 0
           },
           {
@@ -10569,12 +10579,6 @@
             "school": "Minersville",
             "w": 1,
             "l": 1,
-            "t": 0
-          },
-          {
-            "school": "Nativity BVM",
-            "w": 1,
-            "l": 2,
             "t": 0
           },
           {
@@ -10596,6 +10600,12 @@
             "t": 0
           },
           {
+            "school": "Nativity BVM",
+            "w": 1,
+            "l": 2,
+            "t": 0
+          },
+          {
             "school": "Shenandoah Valley",
             "w": 1,
             "l": 3,
@@ -10608,13 +10618,13 @@
             "t": 0
           },
           {
-            "school": "Pine Grove",
+            "school": "Williams Valley",
             "w": 0,
             "l": 3,
             "t": 0
           },
           {
-            "school": "Williams Valley",
+            "school": "Pine Grove",
             "w": 0,
             "l": 3,
             "t": 0
@@ -10628,12 +10638,6 @@
             "t": 0
           },
           {
-            "school": "Northwestern Lehigh",
-            "w": 5,
-            "l": 1,
-            "t": 0
-          },
-          {
             "school": "Southern Lehigh",
             "w": 5,
             "l": 1,
@@ -10641,6 +10645,12 @@
           },
           {
             "school": "Salisbury Township",
+            "w": 5,
+            "l": 1,
+            "t": 0
+          },
+          {
+            "school": "Northwestern Lehigh",
             "w": 5,
             "l": 1,
             "t": 0
@@ -10670,6 +10680,12 @@
             "t": 0
           },
           {
+            "school": "Saucon Valley",
+            "w": 2,
+            "l": 4,
+            "t": 0
+          },
+          {
             "school": "Pen Argyl",
             "w": 2,
             "l": 4,
@@ -10683,12 +10699,6 @@
           },
           {
             "school": "Northern Lehigh",
-            "w": 2,
-            "l": 4,
-            "t": 0
-          },
-          {
-            "school": "Saucon Valley",
             "w": 2,
             "l": 4,
             "t": 0
@@ -10754,7 +10764,7 @@
       "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Basketball - BoysXIRanking.html"
     },
     "Basketball - Girls": {
-      "asOf": "Basketball - Girls as of 2026-12-23 8:38 pm",
+      "asOf": "Basketball - Girls as of 2026-12-23 10:07 pm",
       "eligibility": null,
       "classifications": {
         "1A": [
@@ -10790,9 +10800,9 @@
             "w": 4,
             "l": 3,
             "t": 0,
-            "rating": 0.409562,
+            "rating": 0.407757,
             "twp": 0.489209,
-            "owp": 0.294949,
+            "owp": 0.290547,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -10842,9 +10852,9 @@
             "w": 0,
             "l": 7,
             "t": 0,
-            "rating": 0.207984,
+            "rating": 0.22021,
             "twp": 0.0,
-            "owp": 0.507279,
+            "owp": 0.537099,
             "gamesScheduledLeft": "17(10)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -10883,9 +10893,9 @@
             "w": 5,
             "l": 2,
             "t": 0,
-            "rating": 0.637147,
+            "rating": 0.640017,
             "twp": 0.664,
-            "owp": 0.598506,
+            "owp": 0.605505,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -11015,9 +11025,9 @@
             "w": 1,
             "l": 3,
             "t": 0,
-            "rating": 0.448659,
+            "rating": 0.439895,
             "twp": 0.269231,
-            "owp": 0.706861,
+            "owp": 0.685484,
             "gamesScheduledLeft": "21(17)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -11121,9 +11131,9 @@
             "w": 6,
             "l": 2,
             "t": 0,
-            "rating": 0.714741,
+            "rating": 0.710682,
             "twp": 0.827586,
-            "owp": 0.552354,
+            "owp": 0.542453,
             "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -11173,9 +11183,9 @@
             "w": 4,
             "l": 2,
             "t": 0,
-            "rating": 0.647406,
+            "rating": 0.651476,
             "twp": 0.688525,
-            "owp": 0.588235,
+            "owp": 0.598163,
             "gamesScheduledLeft": "22(16)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -11238,9 +11248,9 @@
             "w": 2,
             "l": 7,
             "t": 0,
-            "rating": 0.301332,
+            "rating": 0.297999,
             "twp": 0.205714,
-            "owp": 0.438928,
+            "owp": 0.430799,
             "gamesScheduledLeft": "22(13)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -11279,9 +11289,9 @@
             "w": 3,
             "l": 4,
             "t": 0,
-            "rating": 0.54017,
+            "rating": 0.535389,
             "twp": 0.453237,
-            "owp": 0.665268,
+            "owp": 0.653608,
             "gamesScheduledLeft": "21(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -11344,9 +11354,9 @@
             "w": 1,
             "l": 8,
             "t": 0,
-            "rating": 0.288632,
+            "rating": 0.285848,
             "twp": 0.165563,
-            "owp": 0.465732,
+            "owp": 0.458941,
             "gamesScheduledLeft": "22(13)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -11372,9 +11382,9 @@
             "w": 5,
             "l": 3,
             "t": 0,
-            "rating": 0.677776,
+            "rating": 0.679049,
             "twp": 0.696429,
-            "owp": 0.650935,
+            "owp": 0.65404,
             "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -11398,9 +11408,9 @@
             "w": 4,
             "l": 4,
             "t": 0,
-            "rating": 0.674121,
+            "rating": 0.669106,
             "twp": 0.607595,
-            "owp": 0.769854,
+            "owp": 0.757622,
             "gamesScheduledLeft": "21(13)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -11411,9 +11421,9 @@
             "w": 6,
             "l": 2,
             "t": 0,
-            "rating": 0.650818,
+            "rating": 0.648249,
             "twp": 0.825581,
-            "owp": 0.399329,
+            "owp": 0.393064,
             "gamesScheduledLeft": "21(13)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -11448,12 +11458,12 @@
             "rank": 8,
             "school": "William Allen",
             "w": 3,
-            "l": 4,
+            "l": 5,
             "t": 0,
-            "rating": 0.506819,
-            "twp": 0.534884,
-            "owp": 0.466434,
-            "gamesScheduledLeft": "22(15)",
+            "rating": 0.485809,
+            "twp": 0.466216,
+            "owp": 0.514005,
+            "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -11463,9 +11473,9 @@
             "w": 2,
             "l": 6,
             "t": 0,
-            "rating": 0.487138,
+            "rating": 0.483111,
             "twp": 0.342466,
-            "owp": 0.695324,
+            "owp": 0.685502,
             "gamesScheduledLeft": "20(12)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -11502,9 +11512,9 @@
             "w": 3,
             "l": 6,
             "t": 0,
-            "rating": 0.395717,
+            "rating": 0.39322,
             "twp": 0.389831,
-            "owp": 0.404187,
+            "owp": 0.398097,
             "gamesScheduledLeft": "22(13)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -11515,9 +11525,9 @@
             "w": 1,
             "l": 7,
             "t": 0,
-            "rating": 0.33633,
+            "rating": 0.333406,
             "twp": 0.178571,
-            "owp": 0.563348,
+            "owp": 0.556217,
             "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -12108,19 +12118,6 @@
         }
       ],
       "upcomingGames": [
-        {
-          "date": "12-23",
-          "teamA": "Allentown Central Catholic",
-          "teamB": "William Allen",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Allentown Central Catholic",
-            "William Allen",
-            ""
-          ]
-        },
         {
           "date": "12-23",
           "teamA": "Catasauqua",
@@ -12742,12 +12739,6 @@
             "t": 0
           },
           {
-            "school": "Emmaus",
-            "w": 4,
-            "l": 1,
-            "t": 0
-          },
-          {
             "school": "Allentown Central Catholic",
             "w": 4,
             "l": 1,
@@ -12761,6 +12752,12 @@
           },
           {
             "school": "Nazareth",
+            "w": 4,
+            "l": 1,
+            "t": 0
+          },
+          {
+            "school": "Emmaus",
             "w": 4,
             "l": 1,
             "t": 0
@@ -12802,6 +12799,12 @@
             "t": 0
           },
           {
+            "school": "Liberty",
+            "w": 2,
+            "l": 4,
+            "t": 0
+          },
+          {
             "school": "Freedom",
             "w": 2,
             "l": 4,
@@ -12810,13 +12813,7 @@
           {
             "school": "William Allen",
             "w": 2,
-            "l": 4,
-            "t": 0
-          },
-          {
-            "school": "Liberty",
-            "w": 2,
-            "l": 4,
+            "l": 5,
             "t": 0
           },
           {
@@ -12826,13 +12823,13 @@
             "t": 0
           },
           {
-            "school": "East Stroudsburg South",
+            "school": "Dieruff",
             "w": 1,
             "l": 4,
             "t": 0
           },
           {
-            "school": "Dieruff",
+            "school": "East Stroudsburg South",
             "w": 1,
             "l": 4,
             "t": 0
@@ -12870,13 +12867,13 @@
             "t": 0
           },
           {
-            "school": "North Schuylkill",
+            "school": "Shenandoah Valley",
             "w": 2,
             "l": 1,
             "t": 0
           },
           {
-            "school": "Shenandoah Valley",
+            "school": "North Schuylkill",
             "w": 2,
             "l": 1,
             "t": 0
@@ -12894,6 +12891,12 @@
             "t": 0
           },
           {
+            "school": "Pottsville",
+            "w": 1,
+            "l": 2,
+            "t": 0
+          },
+          {
             "school": "Pine Grove",
             "w": 1,
             "l": 2,
@@ -12906,18 +12909,6 @@
             "t": 0
           },
           {
-            "school": "Pottsville",
-            "w": 1,
-            "l": 2,
-            "t": 0
-          },
-          {
-            "school": "Panther Valley",
-            "w": 0,
-            "l": 3,
-            "t": 0
-          },
-          {
             "school": "Williams Valley",
             "w": 0,
             "l": 3,
@@ -12925,6 +12916,12 @@
           },
           {
             "school": "Weatherly",
+            "w": 0,
+            "l": 3,
+            "t": 0
+          },
+          {
+            "school": "Panther Valley",
             "w": 0,
             "l": 3,
             "t": 0
@@ -12998,6 +12995,12 @@
             "t": 0
           },
           {
+            "school": "Palmerton",
+            "w": 2,
+            "l": 5,
+            "t": 0
+          },
+          {
             "school": "Northern Lehigh",
             "w": 2,
             "l": 5,
@@ -13005,12 +13008,6 @@
           },
           {
             "school": "Moravian Academy",
-            "w": 2,
-            "l": 5,
-            "t": 0
-          },
-          {
-            "school": "Palmerton",
             "w": 2,
             "l": 5,
             "t": 0
