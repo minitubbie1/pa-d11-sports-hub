@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:35:27.412171+00:00",
+  "updatedAt": "2026-12-24T00:46:29.159320+00:00",
   "source": "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html",
   "sources": [
     "https://powerranking.gimpsoftware.com/DistrictXISchedulePage.html"
@@ -10167,7 +10167,7 @@
       "playerStats": []
     },
     "Basketball - Girls": {
-      "asOf": "Basketball - Girls as of 2026-12-23 6:55 pm",
+      "asOf": "Basketball - Girls as of 2026-12-23 7:40 pm",
       "eligibility": null,
       "classifications": {
         "1A": [
@@ -10530,6 +10530,19 @@
           },
           {
             "rank": 3,
+            "school": "Allentown Central Catholic",
+            "w": 6,
+            "l": 2,
+            "t": 0,
+            "rating": 0.714741,
+            "twp": 0.827586,
+            "owp": 0.552354,
+            "gamesScheduledLeft": "22(14)",
+            "playoffCutoff": false,
+            "scheduleHref": "#"
+          },
+          {
+            "rank": 4,
             "school": "Northwestern Lehigh",
             "w": 6,
             "l": 1,
@@ -10537,19 +10550,6 @@
             "rating": 0.707435,
             "twp": 0.865248,
             "owp": 0.480337,
-            "gamesScheduledLeft": "22(15)",
-            "playoffCutoff": false,
-            "scheduleHref": "#"
-          },
-          {
-            "rank": 4,
-            "school": "Allentown Central Catholic",
-            "w": 5,
-            "l": 2,
-            "t": 0,
-            "rating": 0.698686,
-            "twp": 0.798658,
-            "owp": 0.554825,
             "gamesScheduledLeft": "22(15)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -10599,9 +10599,9 @@
             "w": 5,
             "l": 2,
             "t": 0,
-            "rating": 0.631129,
+            "rating": 0.635685,
             "twp": 0.726619,
-            "owp": 0.493716,
+            "owp": 0.504829,
             "gamesScheduledLeft": "21(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -10781,6 +10781,19 @@
           },
           {
             "rank": 2,
+            "school": "Emmaus",
+            "w": 4,
+            "l": 4,
+            "t": 0,
+            "rating": 0.679057,
+            "twp": 0.607595,
+            "owp": 0.781893,
+            "gamesScheduledLeft": "21(13)",
+            "playoffCutoff": false,
+            "scheduleHref": "#"
+          },
+          {
+            "rank": 3,
             "school": "Parkland",
             "w": 5,
             "l": 3,
@@ -10789,19 +10802,6 @@
             "twp": 0.696429,
             "owp": 0.650935,
             "gamesScheduledLeft": "22(14)",
-            "playoffCutoff": false,
-            "scheduleHref": "#"
-          },
-          {
-            "rank": 3,
-            "school": "Emmaus",
-            "w": 4,
-            "l": 4,
-            "t": 0,
-            "rating": 0.677178,
-            "twp": 0.607595,
-            "owp": 0.777311,
-            "gamesScheduledLeft": "21(13)",
             "playoffCutoff": false,
             "scheduleHref": "#"
           },
@@ -10850,9 +10850,9 @@
             "w": 2,
             "l": 4,
             "t": 0,
-            "rating": 0.521445,
+            "rating": 0.52529,
             "twp": 0.431034,
-            "owp": 0.651549,
+            "owp": 0.660926,
             "gamesScheduledLeft": "22(16)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -10889,9 +10889,9 @@
             "w": 2,
             "l": 4,
             "t": 0,
-            "rating": 0.451228,
+            "rating": 0.456552,
             "twp": 0.407407,
-            "owp": 0.514286,
+            "owp": 0.527273,
             "gamesScheduledLeft": "22(16)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -10902,9 +10902,9 @@
             "w": 3,
             "l": 5,
             "t": 0,
-            "rating": 0.39925,
+            "rating": 0.40534,
             "twp": 0.427711,
-            "owp": 0.358294,
+            "owp": 0.373148,
             "gamesScheduledLeft": "22(14)",
             "playoffCutoff": false,
             "scheduleHref": "#"
@@ -10938,6 +10938,13 @@
         ]
       },
       "recentGames": [
+        {
+          "date": "12-23",
+          "result": "W",
+          "teamA": "Allentown Central Catholic",
+          "teamB": "William Allen",
+          "score": "55-28"
+        },
         {
           "date": "12-23",
           "result": "W",
@@ -11878,6 +11885,12 @@
             "t": 0
           },
           {
+            "school": "Allentown Central Catholic",
+            "w": 4,
+            "l": 1,
+            "t": 0
+          },
+          {
             "school": "Northampton",
             "w": 4,
             "l": 2,
@@ -11885,12 +11898,6 @@
           },
           {
             "school": "Bethlehem Catholic",
-            "w": 3,
-            "l": 1,
-            "t": 0
-          },
-          {
-            "school": "Allentown Central Catholic",
             "w": 3,
             "l": 1,
             "t": 0
@@ -11908,13 +11915,13 @@
             "t": 0
           },
           {
-            "school": "Stroudsburg",
+            "school": "Pleasant Valley",
             "w": 2,
             "l": 3,
             "t": 0
           },
           {
-            "school": "Pleasant Valley",
+            "school": "Stroudsburg",
             "w": 2,
             "l": 3,
             "t": 0
@@ -12030,12 +12037,6 @@
             "t": 0
           },
           {
-            "school": "Williams Valley",
-            "w": 0,
-            "l": 3,
-            "t": 0
-          },
-          {
             "school": "Weatherly",
             "w": 0,
             "l": 3,
@@ -12043,6 +12044,12 @@
           },
           {
             "school": "Panther Valley",
+            "w": 0,
+            "l": 3,
+            "t": 0
+          },
+          {
+            "school": "Williams Valley",
             "w": 0,
             "l": 3,
             "t": 0
