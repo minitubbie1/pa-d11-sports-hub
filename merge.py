@@ -561,3 +561,50 @@ def build_merged_payload() -> dict:
     total_rows = sum(
         sum(len(v) for v in s.get("classifications", {}).values())
         + len(s.get("recentGames", []))
+        + len(s.get("upcomingGames", []))
+        + sum(len(v) for v in s.get("leagues", {}).values())
+        for s in sports_data.values()
+    )
+    if total_rows == 0:
+        raise RuntimeError("Parsed 0 rows across all sports; aborting write")
+
+    for sport_name, sport_obj in sports_data.items():
+        existing = list(sport_obj.get("recentGames", []))
+        sport_home_map = home_teams.get(sport_name, {})
+        existing = [orient_away_home(apply_home_away_map(g, sport_home_map)) for g in existing]
+
+        sport_media = normalize_media_map(media_links.get(sport_name, {}))
+        for g in existing:
+            k = game_key(g.get("date", ""), g.get("teamA", ""), g.get("teamB", ""))
+            if k in sport_media:
+                g["media"] = dict(sport_media[k])
+            else:
+                g.pop("media", None)
+
+        sport_obj["recentGames"] = existing
+        sport_obj["upcomingGames"] = merge_upcoming_games(
+            sport_obj.get("upcomingGames", []),
+            upcoming_manual.get(sport_name, {}).get("games", []),
+        )
+
+    apply_d11sports_enrichment(sports_data, limit_posts=5)
+
+    return {
+        "updatedAt": datetime.now(timezone.utc).isoformat(),
+        "source": INDEX_URL,
+        "sources": [INDEX_URL],
+        "sports": sports_data,
+    }
+
+
+def main() -> None:
+    payload = build_merged_payload()
+    tmp_file = f"{OUTPUT_FILE}.tmp"
+    with open(tmp_file, "w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2)
+    os.replace(tmp_file, OUTPUT_FILE)
+    print(f"[DONE] Merged feed written to {OUTPUT_FILE} ({len(payload['sports'])} sports)")
+
+
+if __name__ == "__main__":
+    main()
