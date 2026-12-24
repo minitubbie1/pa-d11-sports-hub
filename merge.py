@@ -2,7 +2,7 @@ import json
 import os
 import re
 from datetime import datetime, timezone
-from urllib.parse import quote
+from urllib.parse import quote, urldefrag
 
 import requests
 from bs4 import BeautifulSoup
@@ -100,6 +100,17 @@ def clean_school(name: str) -> str:
     name = name.replace("East Stroudsburg - South", "East Stroudsburg South")
     name = name.replace("East Stroudsburg - North", "East Stroudsburg North")
     return " ".join(name.split()).strip()
+
+
+def clean_media_url(url: str | None) -> str:
+    if not isinstance(url, str):
+        return ""
+    cleaned, _ = urldefrag(url.strip())
+    if not re.match(r"^https?://", cleaned, flags=re.IGNORECASE):
+        return ""
+    if re.search(r"d11sports\.com", cleaned, flags=re.IGNORECASE):
+        return ""
+    return cleaned
 
 
 def game_key(date: str, team_a: str, team_b: str) -> str:
@@ -409,9 +420,9 @@ def normalize_media_map(sport_media: dict) -> dict:
             k = str(raw_key).strip().lower()
         cleaned = {}
         for field in ("recapUrl", "galleryUrl"):
-            val = links.get(field)
-            if isinstance(val, str) and val.strip():
-                cleaned[field] = val.strip()
+            val = clean_media_url(links.get(field))
+            if val:
+                cleaned[field] = val
         if cleaned:
             normalized[k] = cleaned
     return normalized
@@ -494,24 +505,33 @@ def apply_d11sports_enrichment(sports_data: dict, limit_posts: int = 5) -> None:
             by_sport.setdefault(sport_name, []).append(item)
 
     for sport_name, d11_games in by_sport.items():
-        recent = sports_data[sport_name].get("recentGames", [])
+        recent = sports_data[sport_name].setdefault("recentGames", [])
         idx_map = {
             game_key(g.get("date", ""), g.get("teamA", ""), g.get("teamB", "")): i
             for i, g in enumerate(recent)
             if g.get("teamA") and g.get("teamB")
         }
-        matched = 0
+        added = 0
         for item in d11_games:
             mmdd = normalize_d11sports_date(item.get("date", ""))
-            k = game_key(mmdd, item.get("teamA", ""), item.get("teamB", ""))
-            if k in idx_map:
-                g = recent[idx_map[k]]
-                media = dict(g.get("media") or {})
-                if item.get("recapUrl") and not media.get("recapUrl"):
-                    media["recapUrl"] = item["recapUrl"]
-                    g["media"] = media
-                    matched += 1
-        print(f"[D11SPORTS] {sport_name}: attached {matched} recap links")
+            team_a = clean_school(item.get("teamA", ""))
+            team_b = clean_school(item.get("teamB", ""))
+            score = clean_text(item.get("score", ""))
+            if not (mmdd and team_a and team_b and score):
+                continue
+
+            k = game_key(mmdd, team_a, team_b)
+            if k not in idx_map:
+                idx_map[k] = len(recent)
+                recent.append({
+                    "date": mmdd,
+                    "result": item.get("result", "W"),
+                    "teamA": team_a,
+                    "teamB": team_b,
+                    "score": score,
+                })
+                added += 1
+        print(f"[D11SPORTS] {sport_name}: added {added} missing finals (no external links attached)")
 
 
 def build_merged_payload() -> dict:
