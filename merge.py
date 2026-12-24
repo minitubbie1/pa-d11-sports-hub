@@ -166,7 +166,7 @@ def parse_district11_html(html: str) -> dict:
 
                 floats = []
                 for cell in tds[2:]:
-                    if re.fullmatch(r"(?:0|1)(?:\.\d+)?", cell):
+                    if re.fullmatch(r"(?:0|1)\.\d+", cell):
                         val = float(cell)
                         if 0.0 <= val <= 1.0:
                             floats.append(val)
