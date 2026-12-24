@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Merge District 11 power rankings, D11Sports backfills, archive history, and media links."""
+"""Merge District 11 power rankings, D11Sports backfills, team swaps, archive history, and media links."""
 
 from __future__ import annotations
 
@@ -26,7 +26,6 @@ GITHUB_TOKEN = os.environ.get("KS_GITHUB_TOKEN") or os.environ.get("GITHUB_TOKEN
 GITHUB_REPO = os.environ.get("GITHUB_REPO", "minitubbie1/pa-d11-sports-hub")
 GITHUB_BRANCH = os.environ.get("GITHUB_BRANCH", "main")
 
-GIMP_RANKINGS_URL = os.environ.get("GIMP_RANKINGS_URL", "https://powerranking.gimpsoftware.com/")
 D11SPORTS_API_URL = (
     f"https://public-api.wordpress.com/rest/v1.1/sites/d11sports.com/posts/"
     f"?number={max(1, min(D11SPORTS_LIMIT_POSTS, 100))}"
@@ -44,6 +43,14 @@ SCHOOL_ALIASES: dict[str, str] = {
     "acchs": "Allentown Central Catholic",
     "emmaus": "Emmaus",
     "daniel boone": "Daniel Boone",
+    "hazleton": "Hazleton",
+    "hazleton area": "Hazleton",
+}
+
+# Format: (sport, date_mmdd, norm_team_a, norm_team_b): flip_score_too
+TEAM_SWAP_OVERRIDES: dict[tuple[str, str, str, str], bool] = {
+    ("Basketball - Girls", "12-19", "emmaus", "hazleton"): True,
+    ("Basketball - Girls", "12-19", "emmaus", "hazleton area"): True,
 }
 
 
@@ -69,6 +76,13 @@ def date_rank(date_str: str) -> int:
         return 0
     mm, dd = int(m.group(1)), int(m.group(2))
     return (mm if mm >= 8 else mm + 12) * 100 + dd
+
+
+def _flip_score_string(score: str) -> str:
+    m = re.match(r"^\s*(\d+)\s*[-–]\s*(\d+)(.*)$", str(score or ""))
+    if not m:
+        return str(score or "")
+    return f"{m.group(2)}-{m.group(1)}{m.group(3)}"
 
 
 def pair_score_key(game: dict[str, Any]) -> str:
@@ -233,14 +247,48 @@ def apply_d11sports_enrichment(sports_data: dict[str, Any], limit_posts: int = 5
             recent.append(game)
 
 
+def apply_team_swap_overrides(sports_data: dict[str, Any]) -> None:
+    for sport_name, sp in sports_data.items():
+        if not isinstance(sp, dict):
+            continue
+        for bucket in ("recentGames", "upcomingGames"):
+            games = sp.get(bucket)
+            if not isinstance(games, list):
+                continue
+            for g in games:
+                if not isinstance(g, dict):
+                    continue
+                d = str(g.get("date") or "").strip()
+                a_norm = norm_team(g.get("teamA") or "")
+                b_norm = norm_team(g.get("teamB") or "")
+                flip_score = TEAM_SWAP_OVERRIDES.get((sport_name, d, a_norm, b_norm))
+                if flip_score is None:
+                    continue
+
+                g["teamA"], g["teamB"] = g.get("teamB"), g.get("teamA")
+                if flip_score and g.get("score"):
+                    g["score"] = _flip_score_string(g["score"])
+                if isinstance(g.get("periods"), list):
+                    g["periods"] = [
+                        [p[1], p[0]] if isinstance(p, list) and len(p) >= 2 else p
+                        for p in g["periods"]
+                    ]
+                res = str(g.get("result") or "").strip().upper()
+                if res == "W":
+                    g["result"] = "L"
+                elif res == "L":
+                    g["result"] = "W"
+
+
 def attach_media_overrides(sports_data: dict[str, Any], media_links: dict[str, Any]) -> None:
     for sport_name, sp in sports_data.items():
         sport_media = media_links.get(sport_name)
         if not isinstance(sport_media, dict):
             continue
-        by_matchup = {}
+        by_matchup: dict[str, Any] = {}
         for k, v in sport_media.items():
-            parts = str(k).split("|")
+            clean_k = re.sub(r"\s*\|\s*", "|", str(k).strip())
+            parts = clean_k.split("|")
             if len(parts) == 3:
                 mk = f"{parts[0].strip()}|{'|'.join(sorted([norm_team(parts[1]), norm_team(parts[2])]))}"
                 by_matchup[mk] = v
@@ -264,8 +312,8 @@ def build_merged_payload() -> tuple[dict[str, Any], dict[str, Any]]:
         existing_archive.get("sports") if isinstance(existing_archive.get("sports"), dict) else {}
     )
 
-    # Pull deeper daily scoreboards from D11Sports during backfills (e.g. D11SPORTS_LIMIT_POSTS=30).
     apply_d11sports_enrichment(sports_data, limit_posts=D11SPORTS_LIMIT_POSTS)
+    apply_team_swap_overrides(sports_data)
 
     next_archive_sports: dict[str, Any] = {}
     for sport_name, sp in sports_data.items():
