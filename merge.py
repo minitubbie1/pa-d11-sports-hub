@@ -7,6 +7,12 @@ from urllib.parse import quote
 import requests
 from bs4 import BeautifulSoup
 
+try:
+    from d11sports_feed import fetch_d11sports_finals
+except Exception as exc:
+    fetch_d11sports_finals = None
+    print(f"[WARN] d11sports_feed unavailable: {exc}")
+
 OUTPUT_DIR = os.environ.get("OUTPUT_DIR", "data")
 OUTPUT_FILE = os.path.join(OUTPUT_DIR, "d11_data.json")
 MEDIA_FILE = os.path.join(OUTPUT_DIR, "media_links.json")
@@ -43,6 +49,26 @@ SPORT_LINKS = [
     {"sport": "Tennis - Boys", "url": "https://powerranking.gimpsoftware.com/Rankings/Tennis - BoysXIRanking.html"},
     {"sport": "Volleyball - Boys", "url": "https://powerranking.gimpsoftware.com/Rankings/Volleyball - BoysXIRanking.html"},
 ]
+
+D11SPORTS_SPORT_MAP = {
+    "basketball (b)": "Basketball - Boys",
+    "basketball (g)": "Basketball - Girls",
+    "wrestling (b)": "Wrestling - Boys",
+    "wrestling (g)": "Wrestling - Girls",
+    "football": "Football",
+    "field hockey": "Field Hockey",
+    "soccer (b)": "Soccer - Boys",
+    "soccer (g)": "Soccer - Girls",
+    "volleyball (b)": "Volleyball - Boys",
+    "volleyball (g)": "Volleyball - Girls",
+    "baseball": "Baseball",
+    "softball": "Softball",
+    "lacrosse (b)": "Lacrosse - Boys",
+    "lacrosse (g)": "Lacrosse - Girls",
+    "golf (b)": "Golf - Boys",
+    "tennis (b)": "Tennis - Boys",
+    "tennis (g)": "Tennis - Girls",
+}
 
 
 def make_soup(html: str) -> BeautifulSoup:
@@ -438,6 +464,56 @@ def merge_upcoming_games(feed_upcoming: list, manual_upcoming: list) -> list:
     return merged
 
 
+def normalize_d11sports_date(date_label: str) -> str:
+    txt = clean_text(date_label)
+    m = re.fullmatch(r"(\d{2}-\d{2})", txt)
+    if m:
+        return m.group(1)
+    for fmt in ("%B %d, %Y", "%b %d, %Y"):
+        try:
+            return datetime.strptime(txt, fmt).strftime("%m-%d")
+        except ValueError:
+            continue
+    return txt
+
+
+def apply_d11sports_enrichment(sports_data: dict, limit_posts: int = 5) -> None:
+    if not fetch_d11sports_finals:
+        return
+    try:
+        items = fetch_d11sports_finals(limit_posts=limit_posts)
+    except Exception as exc:
+        print(f"[WARN] D11Sports enrichment skipped: {exc}")
+        return
+
+    by_sport = {}
+    for item in items:
+        raw_sport = clean_text(item.get("sport", "")).lower()
+        sport_name = D11SPORTS_SPORT_MAP.get(raw_sport, item.get("sport", ""))
+        if sport_name in sports_data:
+            by_sport.setdefault(sport_name, []).append(item)
+
+    for sport_name, d11_games in by_sport.items():
+        recent = sports_data[sport_name].get("recentGames", [])
+        idx_map = {
+            game_key(g.get("date", ""), g.get("teamA", ""), g.get("teamB", "")): i
+            for i, g in enumerate(recent)
+            if g.get("teamA") and g.get("teamB")
+        }
+        matched = 0
+        for item in d11_games:
+            mmdd = normalize_d11sports_date(item.get("date", ""))
+            k = game_key(mmdd, item.get("teamA", ""), item.get("teamB", ""))
+            if k in idx_map:
+                g = recent[idx_map[k]]
+                media = dict(g.get("media") or {})
+                if item.get("recapUrl") and not media.get("recapUrl"):
+                    media["recapUrl"] = item["recapUrl"]
+                    g["media"] = media
+                    matched += 1
+        print(f"[D11SPORTS] {sport_name}: attached {matched} recap links")
+
+
 def build_merged_payload() -> dict:
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     existing_feed = load_json_if_exists(OUTPUT_FILE, {})
@@ -485,48 +561,3 @@ def build_merged_payload() -> dict:
     total_rows = sum(
         sum(len(v) for v in s.get("classifications", {}).values())
         + len(s.get("recentGames", []))
-        + len(s.get("upcomingGames", []))
-        + sum(len(v) for v in s.get("leagues", {}).values())
-        for s in sports_data.values()
-    )
-    if total_rows == 0:
-        raise RuntimeError("Parsed 0 rows across all sports; aborting write")
-
-    for sport_name, sport_obj in sports_data.items():
-        existing = list(sport_obj.get("recentGames", []))
-        sport_home_map = home_teams.get(sport_name, {})
-        existing = [orient_away_home(apply_home_away_map(g, sport_home_map)) for g in existing]
-
-        sport_media = normalize_media_map(media_links.get(sport_name, {}))
-        for g in existing:
-            k = game_key(g.get("date", ""), g.get("teamA", ""), g.get("teamB", ""))
-            if k in sport_media:
-                g["media"] = dict(sport_media[k])
-            else:
-                g.pop("media", None)
-
-        sport_obj["recentGames"] = existing
-        sport_obj["upcomingGames"] = merge_upcoming_games(
-            sport_obj.get("upcomingGames", []),
-            upcoming_manual.get(sport_name, {}).get("games", []),
-        )
-
-    return {
-        "updatedAt": datetime.now(timezone.utc).isoformat(),
-        "source": INDEX_URL,
-        "sources": [INDEX_URL],
-        "sports": sports_data,
-    }
-
-
-def main() -> None:
-    payload = build_merged_payload()
-    tmp_file = f"{OUTPUT_FILE}.tmp"
-    with open(tmp_file, "w", encoding="utf-8") as f:
-        json.dump(payload, f, indent=2)
-    os.replace(tmp_file, OUTPUT_FILE)
-    print(f"[DONE] Merged feed written to {OUTPUT_FILE} ({len(payload['sports'])} sports)")
-
-
-if __name__ == "__main__":
-    main()
