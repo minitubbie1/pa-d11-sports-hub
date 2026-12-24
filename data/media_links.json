@@ -1,8 +1,11 @@
 {
-  "Basketball - Boys": {
-    "12-21|daniel boone|emmaus": {
-      "recapUrl": "https://keystonesideline.com/",
-      "galleryUrl": "https://galleries.keystonesideline.com/"
+    "Basketball - Boys": {
+        "12-21|daniel boone|emmaus": {
+            "recapUrl": "https://keystonesideline.com/",
+            "galleryUrl": "https://galleries.keystonesideline.com/"
+        },
+        "12-22|Lehighton|Palisades": {
+            "galleryUrl": "https://galleries.keystonesideline.com/highschoolbasketball/boysbbpenargylatpalisades/"
+        }
     }
-  }
 }
