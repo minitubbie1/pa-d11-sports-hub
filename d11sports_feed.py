@@ -7,21 +7,13 @@ from bs4 import BeautifulSoup
 SCOREBOARD_URL = "https://d11sports.com/category/scoreboard/"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; KeystoneSidelineBot/1.0)"}
 
-GAME_CHUNK_RE = re.compile(
-    r"([A-Za-z0-9 .&'()/-]+?\s+d\.\s+[A-Za-z0-9 .&'()/-]+?\s+\d+\s*[-–]\s*\d+(?:\s*\([^)]+\))?)",
+GAME_MATCH_RE = re.compile(
+    r"(?:^|[;,|]|\d+\s*[-–]\s*\d+(?:\s*\([^)]+\))?)\s*"
+    r"(?P<team_a>[A-Za-z0-9 .&'()/-]{2,50}?)\s+d\.\s+"
+    r"(?P<team_b>[A-Za-z0-9 .&'()/-]{2,50}?)\s+"
+    r"(?P<score>\d+\s*[-–]\s*\d+(?:\s*\([^)]+\))?)",
     re.IGNORECASE,
 )
-
-SINGLE_GAME_RE = re.compile(
-    r"^(?P<team_a>.+?)\s+d\.\s+(?P<team_b>.+?)\s+(?P<score>\d+\s*[-–]\s*\d+(?:\s*\([^)]+\))?)$",
-    re.IGNORECASE,
-)
-
-
-def extract_d11sports_lines(text: str) -> list[str]:
-    cleaned = " ".join(str(text or "").split())
-    chunks = [m.group(1).strip() for m in GAME_CHUNK_RE.finditer(cleaned)]
-    return chunks or [cleaned]
 
 
 def is_valid_d11sports_game(team_a: str, team_b: str, score: str) -> bool:
@@ -33,7 +25,35 @@ def is_valid_d11sports_game(team_a: str, team_b: str, score: str) -> bool:
         return False
     if re.search(r"\d+\s*[-–]\s*\d+", team_a) or re.search(r"\d+\s*[-–]\s*\d+", team_b):
         return False
+    if re.search(r"\b(vs\.?|at)\b|@", team_a, re.IGNORECASE) or re.search(r"\b(vs\.?|at)\b|@", team_b, re.IGNORECASE):
+        return False
     return True
+
+
+def extract_d11sports_games(text: str, date_label: str, sport_name: str) -> list[dict]:
+    cleaned = " ".join(str(text or "").split())
+    if not cleaned or " d. " not in cleaned.lower():
+        return []
+
+    found = []
+    for m in GAME_MATCH_RE.finditer(cleaned):
+        team_a = " ".join(m.group("team_a").split()).strip(" ,;-")
+        team_b = " ".join(m.group("team_b").split()).strip(" ,;-")
+        score = re.sub(r"\s+", "", m.group("score"))
+
+        if not is_valid_d11sports_game(team_a, team_b, score):
+            continue
+
+        found.append({
+            "date": date_label,
+            "sport": sport_name,
+            "result": "W",
+            "teamA": team_a,
+            "teamB": team_b,
+            "score": score,
+            "source": "d11sports",
+        })
+    return found
 
 
 def fetch_d11sports_finals(limit_posts: int = 5) -> list[dict]:
@@ -63,6 +83,9 @@ def fetch_d11sports_finals(limit_posts: int = 5) -> list[dict]:
 
         current_sport = "General"
         for el in psoup.select("h2, h3, h4, p, li"):
+            if el.name == "li" and el.find("p") is not None:
+                continue
+
             txt = " ".join(el.get_text(" ", strip=True).split())
             if not txt:
                 continue
@@ -74,33 +97,16 @@ def fetch_d11sports_finals(limit_posts: int = 5) -> list[dict]:
             else:
                 payload_text = txt
 
-            candidates = []
-            for seg in re.split(r"\s*\|\s*|\s*;\s*", payload_text):
-                candidates.extend(extract_d11sports_lines(seg))
-
-            for entry in candidates:
-                m = SINGLE_GAME_RE.match(entry)
-                if not m:
-                    continue
-                team_a = " ".join(m.group("team_a").split()).strip()
-                team_b = " ".join(m.group("team_b").split()).strip()
-                score = re.sub(r"\s+", "", m.group("score"))
-
-                if not is_valid_d11sports_game(team_a, team_b, score):
-                    continue
-
-                dedup_key = (date_label, current_sport.lower(), team_a.lower(), team_b.lower(), score)
+            for entry in extract_d11sports_games(payload_text, date_label, current_sport):
+                dedup_key = (
+                    entry["date"],
+                    entry["sport"].lower(),
+                    entry["teamA"].lower(),
+                    entry["teamB"].lower(),
+                    entry["score"],
+                )
                 if dedup_key in seen:
                     continue
                 seen.add(dedup_key)
-
-                games.append({
-                    "date": date_label,
-                    "sport": current_sport,
-                    "result": "W",
-                    "teamA": team_a,
-                    "teamB": team_b,
-                    "score": score,
-                    "source": "d11sports",
-                })
+                games.append(entry)
     return games
