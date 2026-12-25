@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Merge District 11 power rankings, D11Sports backfills, team swaps, archive history, and media links."""
+"""Merge District 11 power rankings, D11Sports backfills, SportzWire staged data, archive history, and media links."""
 
 from __future__ import annotations
 
@@ -13,12 +13,15 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
+REPO_ROOT = Path(__file__).resolve().parent
 DATA_DIR = REPO_ROOT / "data"
 
 DATA_JSON_PATH = DATA_DIR / "d11_data.json"
 ARCHIVE_JSON_PATH = DATA_DIR / "d11_archive.json"
 MEDIA_LINKS_PATH = DATA_DIR / "media_links.json"
+SPORTZWIRE_STAGED_PATH = Path(
+    os.environ.get("SPORTZWIRE_STAGED_FILE", str(DATA_DIR / "sportzwire_staged.json"))
+)
 
 D11SPORTS_LIMIT_POSTS = int(os.environ.get("D11SPORTS_LIMIT_POSTS", "5"))
 MAX_ACTIVE_RECENT_GAMES = int(os.environ.get("MAX_ACTIVE_RECENT_GAMES", "120"))
@@ -233,7 +236,10 @@ def apply_d11sports_enrichment(sports_data: dict[str, Any], limit_posts: int = 5
     posts_games = parse_d11sports_posts(limit_posts=limit_posts)
     for item in posts_games:
         sport = item["sport"]
-        sports_data.setdefault(sport, {"recentGames": [], "upcomingGames": [], "classifications": {}, "leagues": {}})
+        sports_data.setdefault(
+            sport,
+            {"recentGames": [], "upcomingGames": [], "classifications": {}, "leagues": {}},
+        )
         recent = sports_data[sport].setdefault("recentGames", [])
         game = {
             "date": item["date"],
@@ -245,6 +251,64 @@ def apply_d11sports_enrichment(sports_data: dict[str, Any], limit_posts: int = 5
         seen_pair_scores = {pair_score_key(g) for g in recent if isinstance(g, dict)}
         if pair_score_key(game) not in seen_pair_scores:
             recent.append(game)
+
+
+def apply_sportzwire_staged_enrichment(sports_data: dict[str, Any], staged_path: Path) -> None:
+    staged = load_existing_json(staged_path)
+    staged_sports = staged.get("sports")
+    if not isinstance(staged_sports, dict):
+        return
+
+    for sport_name, bucket in staged_sports.items():
+        if not isinstance(bucket, dict):
+            continue
+        sp = sports_data.setdefault(
+            sport_name,
+            {"recentGames": [], "upcomingGames": [], "classifications": {}, "leagues": {}},
+        )
+
+        # Merge recent finals while preserving provenance metadata and enriching missing periods/venue.
+        recent = sp.setdefault("recentGames", [])
+        by_key: dict[str, dict[str, Any]] = {
+            pair_score_key(g): g for g in recent if isinstance(g, dict)
+        }
+        for g in bucket.get("recentGames") or []:
+            if not isinstance(g, dict) or not g.get("teamA") or not g.get("teamB") or not g.get("score"):
+                continue
+            item = dict(g)
+            item["teamA"] = canonical_team_name(item["teamA"])
+            item["teamB"] = canonical_team_name(item["teamB"])
+            item["source"] = item.get("source") or "sportzwire"
+            k = pair_score_key(item)
+            existing_game = by_key.get(k)
+            if existing_game is None:
+                recent.append(item)
+                by_key[k] = item
+            else:
+                for meta_key in ("sourceDoc", "sourceSiteId", "syncBy", "verifiedBy", "status"):
+                    if item.get(meta_key) and not existing_game.get(meta_key):
+                        existing_game[meta_key] = item[meta_key]
+                if item.get("venue") and not existing_game.get("venue"):
+                    existing_game["venue"] = item["venue"]
+                if item.get("periods") and not existing_game.get("periods"):
+                    existing_game["periods"] = item["periods"]
+
+        # Merge upcoming schedule entries without duplicating existing matchups.
+        upcoming = sp.setdefault("upcomingGames", [])
+        existing_matchups = {
+            matchup_key(g) for g in upcoming if isinstance(g, dict)
+        }
+        for g in bucket.get("upcomingGames") or []:
+            if not isinstance(g, dict) or not g.get("teamA") or not g.get("teamB"):
+                continue
+            item = dict(g)
+            item["teamA"] = canonical_team_name(item["teamA"])
+            item["teamB"] = canonical_team_name(item["teamB"])
+            item["source"] = item.get("source") or "sportzwire"
+            mk = matchup_key(item)
+            if item.get("date") and mk not in existing_matchups:
+                upcoming.append(item)
+                existing_matchups.add(mk)
 
 
 def apply_team_swap_overrides(sports_data: dict[str, Any]) -> None:
@@ -313,6 +377,7 @@ def build_merged_payload() -> tuple[dict[str, Any], dict[str, Any]]:
     )
 
     apply_d11sports_enrichment(sports_data, limit_posts=D11SPORTS_LIMIT_POSTS)
+    apply_sportzwire_staged_enrichment(sports_data, SPORTZWIRE_STAGED_PATH)
     apply_team_swap_overrides(sports_data)
 
     next_archive_sports: dict[str, Any] = {}
@@ -327,20 +392,37 @@ def build_merged_payload() -> tuple[dict[str, Any], dict[str, Any]]:
             g_copy = dict(g)
             g_copy["teamA"] = canonical_team_name(g_copy["teamA"])
             g_copy["teamB"] = canonical_team_name(g_copy["teamB"])
+            g_copy["source"] = g_copy.get("source") or "gimp"
             combined.append(g_copy)
 
         deduped: dict[str, dict[str, Any]] = {}
         for g in combined:
             key = pair_score_key(g)
             prev = deduped.get(key)
-            if prev is None or (prev.get("source") == "d11sports" and g.get("source") != "d11sports"):
+            if prev is None:
                 deduped[key] = g
+            else:
+                prev_src = str(prev.get("source") or "")
+                cur_src = str(g.get("source") or "")
+                if prev_src == "d11sports" and cur_src != "d11sports":
+                    merged = dict(g)
+                    for k, v in prev.items():
+                        merged.setdefault(k, v)
+                    deduped[key] = merged
+                else:
+                    for meta_key in ("sourceDoc", "sourceSiteId", "syncBy", "verifiedBy", "venue", "periods", "status"):
+                        if g.get(meta_key) and not prev.get(meta_key):
+                            prev[meta_key] = g[meta_key]
 
         ordered = sorted(deduped.values(), key=lambda x: date_rank(str(x.get("date") or "")), reverse=True)
         sp["recentGames"] = ordered[:MAX_ACTIVE_RECENT_GAMES]
         overflow = ordered[MAX_ACTIVE_RECENT_GAMES:]
         if overflow:
             next_archive_sports[sport_name] = {"recentGames": overflow}
+
+        for up in sp.get("upcomingGames") or []:
+            if isinstance(up, dict):
+                up["source"] = up.get("source") or "gimp"
 
     attach_media_overrides(sports_data, media_links)
     attach_media_overrides(next_archive_sports, media_links)
@@ -349,6 +431,9 @@ def build_merged_payload() -> tuple[dict[str, Any], dict[str, Any]]:
     payload = {
         "updatedAt": now_iso,
         "d11sportsLimitPosts": D11SPORTS_LIMIT_POSTS,
+        "sportzwireStagedFile": str(SPORTZWIRE_STAGED_PATH.relative_to(REPO_ROOT))
+        if SPORTZWIRE_STAGED_PATH.is_relative_to(REPO_ROOT)
+        else str(SPORTZWIRE_STAGED_PATH),
         "sports": sports_data,
     }
     archive_payload = {
