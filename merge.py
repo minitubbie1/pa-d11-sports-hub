@@ -278,7 +278,7 @@ def apply_sportzwire_staged_enrichment(sports_data: dict[str, Any], staged_path:
             item = dict(g)
             item["teamA"] = canonical_team_name(item["teamA"])
             item["teamB"] = canonical_team_name(item["teamB"])
-            item["source"] = item.get("source") or "sportzwire"
+            item["source"] = str(item.get("source") or "sportzwire").strip()
             k = pair_score_key(item)
             existing_game = by_key.get(k)
             if existing_game is None:
@@ -304,7 +304,7 @@ def apply_sportzwire_staged_enrichment(sports_data: dict[str, Any], staged_path:
             item = dict(g)
             item["teamA"] = canonical_team_name(item["teamA"])
             item["teamB"] = canonical_team_name(item["teamB"])
-            item["source"] = item.get("source") or "sportzwire"
+            item["source"] = str(item.get("source") or "sportzwire").strip()
             mk = matchup_key(item)
             if item.get("date") and mk not in existing_matchups:
                 upcoming.append(item)
@@ -392,7 +392,7 @@ def build_merged_payload() -> tuple[dict[str, Any], dict[str, Any]]:
             g_copy = dict(g)
             g_copy["teamA"] = canonical_team_name(g_copy["teamA"])
             g_copy["teamB"] = canonical_team_name(g_copy["teamB"])
-            g_copy["source"] = g_copy.get("source") or "gimp"
+            g_copy["source"] = str(g_copy.get("source") or "").strip()
             combined.append(g_copy)
 
         deduped: dict[str, dict[str, Any]] = {}
@@ -422,7 +422,7 @@ def build_merged_payload() -> tuple[dict[str, Any], dict[str, Any]]:
 
         for up in sp.get("upcomingGames") or []:
             if isinstance(up, dict):
-                up["source"] = up.get("source") or "gimp"
+                up["source"] = str(up.get("source") or "").strip()
 
     attach_media_overrides(sports_data, media_links)
     attach_media_overrides(next_archive_sports, media_links)
