@@ -1,30 +1,63 @@
-name: Sync District 11 Data
+name: D11 Sync
 
 on:
   schedule:
-    - cron: "*/30 22-23 * * 1-6"
-    - cron: "*/30 0-4 * * 1-6"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
+    inputs:
+      d11sports_limit_posts:
+        description: "D11Sports post lookback (default 5, backfill ~30)"
+        required: false
+        default: "5"
+      max_active_recent_games:
+        description: "Max games kept in d11_data.json recentGames before archiving"
+        required: false
+        default: "120"
 
 permissions:
   contents: write
 
 jobs:
-  scrape:
+  sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -r requirements.txt
-      - env:
-          OUTPUT_DIR: data
-        run: python -u merge.py
-      - run: |
-          git config user.name "d11-bot"
-          git config user.email "bot@users.noreply.github.com"
-          git add data/d11_data.json
-          git diff --staged --quiet || git commit -m "chore: sync D11 scores"
-          git push
+
+      - name: Stage SportzWire Firestore Listen dump
+        run: |
+          if [ -f data/sportzwire_channel.txt ]; then
+            python scripts/ingest_sportzwire.py \
+              --input data/sportzwire_channel.txt \
+              --output data/sportzwire_staged.json
+          else
+            echo "No data/sportzwire_channel.txt found; skipping SportzWire staging."
+          fi
+
+      - name: Run merge pipeline
+        env:
+          D11SPORTS_LIMIT_POSTS: ${{ inputs.d11sports_limit_posts || '5' }}
+          MAX_ACTIVE_RECENT_GAMES: ${{ inputs.max_active_recent_games || '120' }}
+          SPORTZWIRE_STAGED_FILE: data/sportzwire_staged.json
+          KS_GITHUB_TOKEN: ${{ secrets.KS_GITHUB_TOKEN }}
+        run: python scripts/merge.py
+
+      - name: Commit updated feeds
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/d11_data.json data/d11_archive.json
+          if [ -f data/sportzwire_staged.json ]; then
+            git add data/sportzwire_staged.json
+          fi
+          if git diff --staged --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "Sync District 11 scoreboard data"
+            git push
+          fi
