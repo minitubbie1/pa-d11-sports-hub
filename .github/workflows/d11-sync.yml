@@ -31,21 +31,21 @@ jobs:
 
       - name: Stage SportzWire Firestore Listen dump
         run: |
-          if [ -f data/sportzwire_channel.txt ]; then
-            python scripts/ingest_sportzwire.py \
+          if [ -f data/sportzwire_channel.txt ] && [ -f scrapers/ingest_sportzwire.py ]; then
+            python scrapers/ingest_sportzwire.py \
               --input data/sportzwire_channel.txt \
               --output data/sportzwire_staged.json
           else
-            echo "No data/sportzwire_channel.txt found; skipping SportzWire staging."
+            echo "Skipping SportzWire staging (using existing data/sportzwire_staged.json if present)."
           fi
 
       - name: Run merge pipeline
         env:
-          D11SPORTS_LIMIT_POSTS: ${{ inputs.d11sports_limit_posts || '5' }}
-          MAX_ACTIVE_RECENT_GAMES: ${{ inputs.max_active_recent_games || '120' }}
+          D11SPORTS_LIMIT_POSTS: ${{ github.event.inputs.d11sports_limit_posts || '5' }}
+          MAX_ACTIVE_RECENT_GAMES: ${{ github.event.inputs.max_active_recent_games || '120' }}
           SPORTZWIRE_STAGED_FILE: data/sportzwire_staged.json
           KS_GITHUB_TOKEN: ${{ secrets.KS_GITHUB_TOKEN }}
-        run: python scripts/merge.py
+        run: python merge.py
 
       - name: Commit updated feeds
         run: |
