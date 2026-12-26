@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:04:00.790962+00:00",
+  "updatedAt": "2026-12-26T21:32:51.986358+00:00",
   "d11sportsLimitPosts": 5,
   "sportzwireStagedFile": "data/sportzwire_staged.json",
   "hudlEmmausFile": "data/hudl_emmaus.json",
@@ -9651,6 +9651,98 @@
           "teamB": "William Allen",
           "score": "42-40",
           "source": "gimp"
+        },
+        {
+          "date": "12-17",
+          "season": "2025",
+          "teamA": "Emmaus",
+          "teamB": "Liberty",
+          "score": "46-63",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-17",
+          "result": "W",
+          "teamA": "Schuylkill Haven",
+          "teamB": "Weatherly",
+          "score": "78-38",
+          "source": "gimp"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "William Allen",
+          "teamB": "Emmaus",
+          "score": "46-47",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-13",
+          "season": "2025",
+          "teamA": "Emmaus",
+          "teamB": "Quakertown",
+          "score": "61-33",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-12",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Boyertown",
+          "score": "67-64",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-11",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Northampton",
+          "score": "57-59",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-08",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Allentown Central Catholic",
+          "score": "61-43",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-05",
+          "season": "2026",
+          "teamA": "Wilkes-Barre Area",
+          "teamB": "Emmaus",
+          "score": "69-82",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
         }
       ],
       "upcomingGames": [
