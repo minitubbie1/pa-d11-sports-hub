@@ -627,6 +627,7 @@ def build_merged_payload() -> tuple[dict[str, Any], dict[str, Any]]:
                             prev[meta_key] = g[meta_key]
 
         ordered = sorted(deduped.values(), key=lambda x: date_rank(str(x.get("date") or "")), reverse=True)
+        ordered = _dedupe_adjacent_hudl_games(ordered)
         sp["recentGames"] = ordered[:MAX_ACTIVE_RECENT_GAMES]
         overflow = ordered[MAX_ACTIVE_RECENT_GAMES:]
         if overflow:
