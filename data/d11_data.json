@@ -1020,14 +1020,6 @@
           "source": "gimp"
         },
         {
-          "date": "10-29",
-          "result": "L",
-          "teamA": "East Stroudsburg North",
-          "teamB": "East Stroudsburg South",
-          "score": "45-7",
-          "source": "gimp"
-        },
-        {
           "date": "10-24",
           "result": "W",
           "teamA": "Allentown Central Catholic",
@@ -8790,18 +8782,6 @@
           "orgId": "15851"
         },
         {
-          "date": "01-15",
-          "season": "2026",
-          "teamA": "Emmaus",
-          "teamB": "Whitehall",
-          "score": "39-53",
-          "status": "FINAL",
-          "result": "L",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
           "date": "01-12",
           "season": "2026",
           "teamA": "Bethlehem Catholic",
@@ -8815,18 +8795,6 @@
         },
         {
           "date": "01-10",
-          "season": "2026",
-          "teamA": "Emmaus",
-          "teamB": "Pocono Mountain East",
-          "score": "54-40",
-          "status": "FINAL",
-          "result": "W",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
-          "date": "01-09",
           "season": "2026",
           "teamA": "Emmaus",
           "teamB": "Pocono Mountain East",
@@ -9087,14 +9055,6 @@
         {
           "date": "12-22",
           "result": "W",
-          "teamA": "Bethlehem Catholic",
-          "teamB": "Lehigh Valley Academy",
-          "score": "60-58",
-          "source": "gimp"
-        },
-        {
-          "date": "12-22",
-          "result": "W",
           "teamA": "Southern Lehigh 71 Notre Dame Jr/Sr",
           "teamB": "Salem Christian",
           "score": "59-44",
@@ -9246,14 +9206,6 @@
           "teamA": "OT Freedom",
           "teamB": "Northampton",
           "score": "55-51",
-          "source": "gimp"
-        },
-        {
-          "date": "12-21",
-          "result": "W",
-          "teamA": "Berks Catholic",
-          "teamB": "North Schuylkill",
-          "score": "56-37",
           "source": "gimp"
         },
         {
@@ -9539,14 +9491,6 @@
         {
           "date": "12-18",
           "result": "W",
-          "teamA": "Lehigh Valley Academy",
-          "teamB": "Lincoln Leadership Academy",
-          "score": "77-48",
-          "source": "gimp"
-        },
-        {
-          "date": "12-18",
-          "result": "W",
           "teamA": "Berks Catholic",
           "teamB": "North Schuylkill",
           "score": "56-37",
@@ -9611,18 +9555,6 @@
           "teamB": "Saucon Valley",
           "score": "48-45",
           "source": "gimp"
-        },
-        {
-          "date": "12-17",
-          "result": "W",
-          "teamA": "East Stroudsburg South",
-          "teamB": "Emmaus",
-          "score": "55-37",
-          "source": "hudl",
-          "season": "2026",
-          "status": "FINAL",
-          "venue": "VS",
-          "orgId": "15851"
         },
         {
           "date": "12-17",

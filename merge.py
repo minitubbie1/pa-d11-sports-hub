@@ -92,16 +92,28 @@ def _flip_score_string(score: str) -> str:
     return f"{m.group(2)}-{m.group(1)}{m.group(3)}"
 
 
+def _canon_dedupe_team(name: str) -> str:
+    t = canonical_team_name(norm_team(name)).lower()
+    t = re.sub(r"\b(regional charter school|charter school|hs|high school)\b", "", t)
+    return re.sub(r"\s+", " ", t).strip()
+
 def pair_score_key(game: dict[str, Any]) -> str:
     d = str(game.get("date") or "").strip()
-    a = norm_team(game.get("teamA") or "")
-    b = norm_team(game.get("teamB") or "")
+    a = _canon_dedupe_team(game.get("teamA") or "")
+    b = _canon_dedupe_team(game.get("teamB") or "")
     pair = "|".join(sorted([a, b]))
-    score = re.sub(r"\s+", "", str(game.get("score") or "").replace("–", "-"))
+    raw_score = str(game.get("score") or "")
+    for dash in ("\u2013", "\u2014", "\u2212"):
+        raw_score = raw_score.replace(dash, "-")
+    score = re.sub(r"\s+", "", raw_score)
     parts = sorted(int(x) for x in re.findall(r"\d+", score))
     score_sig = "-".join(str(x) for x in parts)
-    return f"{d}|{pair}|{score_sig}"
-
+    day_bucket = d
+    if len(d) == 5 and d[2] == "-" and d[:2].isdigit() and d[3:].isdigit():
+        mm, dd = int(d[:2]), int(d[3:])
+        if dd > 1:
+            day_bucket = f"{mm:02d}-d{(dd - 1) // 2}"
+    return f"{day_bucket}|{pair}|{score_sig}"
 
 def matchup_key(game: dict[str, Any]) -> str:
     d = str(game.get("date") or "").strip()
@@ -549,6 +561,8 @@ def build_merged_payload() -> tuple[dict[str, Any], dict[str, Any]]:
             g_copy["source"] = str(g_copy.get("source") or "").strip()
             combined.append(g_copy)
 
+        ref_today = dt.datetime.now(dt.timezone.utc).date()
+        combined = [g for g in combined if _is_active_season_game(g, ref_today)]
         deduped: dict[str, dict[str, Any]] = {}
         for g in combined:
             key = pair_score_key(g)
