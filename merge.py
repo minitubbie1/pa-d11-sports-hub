@@ -122,7 +122,7 @@ def pair_score_key(game: dict[str, Any]) -> str:
         return int(parts[0]), int(parts[1]), int(parts[2])
     if len(parts) == 2 and all(x.isdigit() for x in parts):
         mo, da = int(parts[0]), int(parts[1])
-        return (2025 if mo >= 8 else 2026), mo, da
+        return (2025 if mo >= 8 else 2026), mo, dA
     return None
 
 
