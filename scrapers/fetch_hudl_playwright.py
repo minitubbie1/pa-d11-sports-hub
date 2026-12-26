@@ -42,7 +42,7 @@ def load_json(path: Path) -> dict[str, Any]:
     if not path.exists():
         return {}
     try:
-        data = json.loads(path.read_text(encoding="utf-8"))
+        data = json.loads(path.read_text(encoding="utf-8-sig"))
         return data if isinstance(data, dict) else {}
     except json.JSONDecodeError:
         return {}
@@ -170,7 +170,7 @@ def main() -> None:
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=args.headless)
-        context = browser.new_context(storage_state=str(args.storage_state)) if args.storage_state else browser.new_context()
+        context = browser.new_context(storage_state=str(args.storage_state), timezone_id="America/New_York") if args.storage_state else browser.new_context(timezone_id="America/New_York")
         page = context.new_page()
 
         for sport_name, cfg in teams.items():
@@ -190,6 +190,12 @@ def main() -> None:
 
         browser.close()
 
+    import sys as _s; _s.path.insert(0, str(Path(__file__).resolve().parents[1])); import merge as _m; from zoneinfo import ZoneInfo as _Z; _ny = dt.datetime.now(_Z('America/New_York')).date()
+    for _v in sports.values():
+        if isinstance(_v, dict) and isinstance(_v.get('recentGames'), list):
+            _g = [_x for _x in _v['recentGames'] if _m._is_active_season_game(_x, _ny)]
+            _g.sort(key=lambda _x: _m.date_rank(str(_x.get('date') or '')), reverse=True)
+            _v['recentGames'] = _m._dedupe_adjacent_hudl_games(_g)
     payload = {
         "source": "hudl",
         "orgId": args.org_id,
