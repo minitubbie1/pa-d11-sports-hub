@@ -2,5 +2,57 @@
   "Basketball - Boys": {
     "teamId": "109322",
     "url": "https://fan.hudl.com/usa/pa/emmaus/organization/15851/emmaus-high-school/team/109322/boys-varsity-basketball"
+  },
+  "Basketball - Girls": {
+    "teamId": "109321",
+    "url": "https://fan.hudl.com/usa/pa/emmaus/organization/15851/emmaus-high-school/team/109321/girls-varsity-basketball"
+  },
+  "Baseball": {
+    "teamId": "752426",
+    "url": "https://fan.hudl.com/usa/pa/emmaus/organization/15851/emmaus-high-school/team/752426/boys-varsity-baseball"
+  },
+  "Field Hockey": {
+    "teamId": "195609",
+    "url": "https://fan.hudl.com/usa/pa/emmaus/organization/15851/emmaus-high-school/team/195609/girls-varsity-field-hockey"
+  },
+  "Football": {
+    "teamId": "32458",
+    "url": "https://fan.hudl.com/usa/pa/emmaus/organization/15851/emmaus-high-school/team/32458/boys-varsity-football"
+  },
+  "Lacrosse - Boys": {
+    "teamId": "373422",
+    "url": "https://fan.hudl.com/usa/pa/emmaus/organization/15851/emmaus-high-school/team/373422/boys-varsity-lacrosse"
+  },
+  "Lacrosse - Girls": {
+    "teamId": "373421",
+    "url": "https://fan.hudl.com/usa/pa/emmaus/organization/15851/emmaus-high-school/team/373421/girls-varsity-lacrosse"
+  },
+  "Soccer - Boys": {
+    "teamId": "401735",
+    "url": "https://fan.hudl.com/usa/pa/emmaus/organization/15851/emmaus-high-school/team/401735/boys-varsity-soccer"
+  },
+  "Soccer - Girls": {
+    "teamId": "401736",
+    "url": "https://fan.hudl.com/usa/pa/emmaus/organization/15851/emmaus-high-school/team/401736/girls-varsity-soccer"
+  },
+  "Softball": {
+    "teamId": "752427",
+    "url": "https://fan.hudl.com/usa/pa/emmaus/organization/15851/emmaus-high-school/team/752427/girls-varsity-softball"
+  },
+  "Volleyball - Girls": {
+    "teamId": "401734",
+    "url": "https://fan.hudl.com/usa/pa/emmaus/organization/15851/emmaus-high-school/team/401734/girls-varsity-volleyball"
+  },
+  "Volleyball - Boys": {
+    "teamId": "401742",
+    "url": "https://fan.hudl.com/usa/pa/emmaus/organization/15851/emmaus-high-school/team/401742/boys-varsity-volleyball"
+  },
+  "Wrestling - Boys": {
+    "teamId": "935505",
+    "url": "https://fan.hudl.com/usa/pa/emmaus/organization/15851/emmaus-high-school/team/935505/boys-varsity-wrestling"
+  },
+  "Wrestling - Girls": {
+    "teamId": "935504",
+    "url": "https://fan.hudl.com/usa/pa/emmaus/organization/15851/emmaus-high-school/team/935504/girls-varsity-wrestling"
   }
 }

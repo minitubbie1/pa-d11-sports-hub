@@ -2,44 +2,263 @@
   "source": "hudl",
   "orgId": "15851",
   "school": "Emmaus High School",
-  "updatedAt": "2026-12-26T22:03:50.466842+00:00",
+  "updatedAt": "2026-12-26T22:26:06.098525+00:00",
   "sports": {
     "Football": {
-      "recentGames": [],
-      "upcomingGames": []
+      "recentGames": [
+        {
+          "date": "11-06",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Nazareth",
+          "score": "20-45",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        }
+      ],
+      "upcomingGames": [],
+      "hudlTeamId": "32458",
+      "hudlSeasonHeader": {
+        "currentSeason": {
+          "seasonId": "U2Vhc29uMzQ1NjE5Mg==",
+          "internalId": "3456192",
+          "year": 2026,
+          "seasonRecord": {
+            "wins": 4,
+            "losses": 7,
+            "draws": 0,
+            "__typename": "SeasonRecord"
+          },
+          "__typename": "Season"
+        },
+        "seasons": [
+          {
+            "seasonId": "U2Vhc29uMzQ1NjE5Mg==",
+            "internalId": "3456192",
+            "year": 2026,
+            "seasonRecord": {
+              "wins": 4,
+              "losses": 7,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMzAwOTU1NA==",
+            "internalId": "3009554",
+            "year": 2025,
+            "seasonRecord": {
+              "wins": 4,
+              "losses": 7,
+              "draws": 1,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjU1MDQwNQ==",
+            "internalId": "2550405",
+            "year": 2024,
+            "seasonRecord": {
+              "wins": 10,
+              "losses": 3,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjEyNjk0NA==",
+            "internalId": "2126944",
+            "year": 2023,
+            "seasonRecord": {
+              "wins": 6,
+              "losses": 6,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTczMjA0OQ==",
+            "internalId": "1732049",
+            "year": 2022,
+            "seasonRecord": {
+              "wins": 10,
+              "losses": 2,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTQyOTgwMw==",
+            "internalId": "1429803",
+            "year": 2021,
+            "seasonRecord": {
+              "wins": 9,
+              "losses": 6,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTEyMDc3NQ==",
+            "internalId": "1120775",
+            "year": 2020,
+            "seasonRecord": {
+              "wins": 5,
+              "losses": 1,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uODY0NDAw",
+            "internalId": "864400",
+            "year": 2019,
+            "seasonRecord": {
+              "wins": 6,
+              "losses": 5,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uNzExNDYy",
+            "internalId": "711462",
+            "year": 2018,
+            "seasonRecord": {
+              "wins": 12,
+              "losses": 2,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uNTU3NTEx",
+            "internalId": "557511",
+            "year": 2017,
+            "seasonRecord": {
+              "wins": 5,
+              "losses": 4,
+              "draws": 1,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uNDQzNTQ4",
+            "internalId": "443548",
+            "year": 2016,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMzE2NDMz",
+            "internalId": "316433",
+            "year": 2015,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjAwMzg5",
+            "internalId": "200389",
+            "year": 2014,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTM5OTE0",
+            "internalId": "139914",
+            "year": 2013,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uODE1NTU=",
+            "internalId": "81555",
+            "year": 2012,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uNDU3NzM=",
+            "internalId": "45773",
+            "year": 2011,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTczNjE4",
+            "internalId": "173618",
+            "year": 2010,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTczNjE5",
+            "internalId": "173619",
+            "year": 2009,
+            "seasonRecord": null,
+            "__typename": "Season"
+          }
+        ],
+        "__typename": "TeamHeader"
+      }
     },
     "Basketball - Boys": {
       "recentGames": [
         {
-          "date": "12-18",
+          "date": "12-21",
           "season": "2026",
-          "teamA": "East Stroudsburg South",
-          "teamB": "Emmaus",
-          "score": "55-37",
+          "teamA": "Emmaus",
+          "teamB": "Daniel Boone",
+          "score": "71-64",
           "status": "FINAL",
           "result": "W",
-          "venue": "VS",
+          "venue": "AT",
           "source": "hudl",
           "orgId": "15851"
         },
         {
-          "date": "12-16",
+          "date": "12-17",
           "season": "2026",
-          "teamA": "William Allen",
-          "teamB": "Emmaus",
+          "teamA": "Emmaus",
+          "teamB": "East Stroudsburg South",
+          "score": "55-37",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "William Allen",
           "score": "46-47",
           "status": "FINAL",
           "result": "L",
-          "venue": "VS",
+          "venue": "AT",
           "source": "hudl",
           "orgId": "15851"
         },
         {
           "date": "12-12",
           "season": "2026",
-          "teamA": "Emmaus",
-          "teamB": "Boyertown",
-          "score": "67-64",
+          "teamA": "Boyertown",
+          "teamB": "Emmaus",
+          "score": "64-67",
           "status": "FINAL",
           "result": "W",
           "venue": "VS",
@@ -49,9 +268,9 @@
         {
           "date": "12-11",
           "season": "2026",
-          "teamA": "Emmaus",
-          "teamB": "Northampton",
-          "score": "57-59",
+          "teamA": "Northampton",
+          "teamB": "Emmaus",
+          "score": "59-57",
           "status": "FINAL",
           "result": "L",
           "venue": "VS",
@@ -61,9 +280,9 @@
         {
           "date": "12-08",
           "season": "2026",
-          "teamA": "Emmaus",
-          "teamB": "Allentown Central Catholic",
-          "score": "61-43",
+          "teamA": "Allentown Central Catholic",
+          "teamB": "Emmaus",
+          "score": "43-61",
           "status": "FINAL",
           "result": "W",
           "venue": "VS",
@@ -75,28 +294,173 @@
           "season": "2026",
           "teamA": "Wilkes-Barre Area",
           "teamB": "Emmaus",
-          "score": "69-82",
+          "score": "82-69",
           "status": "FINAL",
           "result": "L",
           "venue": "VS",
           "source": "hudl",
           "orgId": "15851"
+        },
+        {
+          "date": "12-04",
+          "season": "2026",
+          "teamA": "Holy Redeemer",
+          "teamB": "Emmaus",
+          "score": "44-70",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
         }
       ],
-      "upcomingGames": [],
+      "upcomingGames": [
+        {
+          "date": "12-28",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Easton",
+          "time": "7:00 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-05",
+          "season": "2027",
+          "teamA": "Dieruff",
+          "teamB": "Emmaus",
+          "time": "6:55 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-08",
+          "season": "2027",
+          "teamA": "Parkland",
+          "teamB": "Emmaus",
+          "time": "6:55 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-11",
+          "season": "2027",
+          "teamA": "Pleasant Valley",
+          "teamB": "Emmaus",
+          "time": "6:55 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-14",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Pocono Mountain West",
+          "time": "7:00 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-15",
+          "season": "2027",
+          "teamA": "Pocono Mountain East",
+          "teamB": "Emmaus",
+          "time": "6:55 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-19",
+          "season": "2027",
+          "teamA": "Freedom",
+          "teamB": "Emmaus",
+          "time": "6:55 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-22",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Whitehall",
+          "time": "7:00 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-26",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Allentown Central Catholic",
+          "time": "7:00 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-29",
+          "season": "2027",
+          "teamA": "William Allen",
+          "teamB": "Emmaus",
+          "time": "6:55 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "02-02",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Dieruff",
+          "time": "7:00 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "02-05",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Parkland",
+          "time": "7:00 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "02-08",
+          "season": "2027",
+          "teamA": "Whitehall",
+          "teamB": "Emmaus",
+          "time": "6:55 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        }
+      ],
       "hudlTeamId": "109322",
       "hudlSeasonHeader": {
-        "id": "VGVhbTEwOTMyMg==",
-        "internalId": "109322",
-        "gender": "MENS",
-        "logo": "https://static.hudl.com/users/prod/109322_63bc1addcd4e456eb2de20fe9dc14094.jpg",
-        "name": "Boys Varsity Basketball",
-        "organizationHeader": {
-          "id": "U2Nob29sMTU4NTE=",
-          "orgClassificationId": 4,
-          "organizationName": "Emmaus High School",
-          "__typename": "OrganizationHeader"
-        },
         "currentSeason": {
           "seasonId": "U2Vhc29uMzg5NDc1NA==",
           "internalId": "3894754",
@@ -109,65 +473,1648 @@
           },
           "__typename": "Season"
         },
-        "primaryColor": "2B7834",
-        "secondaryColor": "FFDD00",
-        "sport": "BASKETBALL",
-        "teamLevel": "VARSITY",
-        "isCoachOrAdmin": false,
-        "teamProfileUrl": "https://fan.hudl.com/usa/pa/emmaus/organization/15851/emmaus-high-school/team/109322/boys-varsity-basketball",
-        "backgroundImages": [],
-        "isTeamProfileHidden": false,
-        "isTestTeam": false,
+        "seasons": [
+          {
+            "seasonId": "U2Vhc29uMzg5NDc1NA==",
+            "internalId": "3894754",
+            "year": 2026,
+            "seasonRecord": {
+              "wins": 5,
+              "losses": 3,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMzQ0MDE3MQ==",
+            "internalId": "3440171",
+            "year": 2025,
+            "seasonRecord": {
+              "wins": 8,
+              "losses": 11,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjk4MDA2OA==",
+            "internalId": "2980068",
+            "year": 2024,
+            "seasonRecord": {
+              "wins": 4,
+              "losses": 14,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjUxNjg5Ng==",
+            "internalId": "2516896",
+            "year": 2023,
+            "seasonRecord": {
+              "wins": 6,
+              "losses": 6,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjExMzE2NA==",
+            "internalId": "2113164",
+            "year": 2022,
+            "seasonRecord": {
+              "wins": 15,
+              "losses": 3,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTcxNjIxMg==",
+            "internalId": "1716212",
+            "year": 2021,
+            "seasonRecord": {
+              "wins": 16,
+              "losses": 6,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTQxNzA0Mw==",
+            "internalId": "1417043",
+            "year": 2020,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTA3MzY4MQ==",
+            "internalId": "1073681",
+            "year": 2019,
+            "seasonRecord": {
+              "wins": 1,
+              "losses": 4,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uNzY5OTAw",
+            "internalId": "769900",
+            "year": 2018,
+            "seasonRecord": {
+              "wins": 14,
+              "losses": 3,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uNjgxMjA0",
+            "internalId": "681204",
+            "year": 2017,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uNTE3NzEz",
+            "internalId": "517713",
+            "year": 2016,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uNDE1MzA1",
+            "internalId": "415305",
+            "year": 2015,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjczNjU3",
+            "internalId": "273657",
+            "year": 2014,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTkxMzA3",
+            "internalId": "191307",
+            "year": 2013,
+            "seasonRecord": null,
+            "__typename": "Season"
+          }
+        ],
         "__typename": "TeamHeader"
       }
     },
     "Basketball - Girls": {
-      "recentGames": [],
-      "upcomingGames": []
+      "recentGames": [
+        {
+          "date": "12-19",
+          "season": "2026",
+          "teamA": "Hazleton",
+          "teamB": "Emmaus",
+          "score": "105-86",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-17",
+          "season": "2026",
+          "teamA": "East Stroudsburg South",
+          "teamB": "Emmaus",
+          "score": "24-74",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "William Allen",
+          "teamB": "Emmaus",
+          "score": "12-65",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-12",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Crestwood",
+          "score": "53-68",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-11",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Northampton",
+          "score": "50-32",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-08",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Allentown Central Catholic",
+          "score": "63-48",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-05",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Wilson",
+          "score": "38-56",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-04",
+          "season": "2026",
+          "teamA": "Easton",
+          "teamB": "Emmaus",
+          "score": "56-42",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        }
+      ],
+      "upcomingGames": [
+        {
+          "date": "12-28",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Easton",
+          "time": "6:00 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-29",
+          "season": "2026",
+          "teamA": "Wilson",
+          "teamB": "Emmaus",
+          "time": "1:30 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-08",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Parkland",
+          "time": "6:55 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-11",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Pleasant Valley",
+          "time": "6:45 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-14",
+          "season": "2027",
+          "teamA": "Pocono Mountain West",
+          "teamB": "Emmaus",
+          "time": "6:50 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-19",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Freedom",
+          "time": "6:45 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-22",
+          "season": "2027",
+          "teamA": "Whitehall",
+          "teamB": "Emmaus",
+          "time": "6:50 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-25",
+          "season": "2027",
+          "teamA": "Parkland",
+          "teamB": "Emmaus",
+          "time": "6:50 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-26",
+          "season": "2027",
+          "teamA": "Allentown Central Catholic",
+          "teamB": "Emmaus",
+          "time": "6:50 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-29",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "William Allen",
+          "time": "5:55 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "02-01",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Whitehall",
+          "time": "6:45 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "02-02",
+          "season": "2027",
+          "teamA": "Dieruff",
+          "teamB": "Emmaus",
+          "time": "6:50 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        }
+      ],
+      "hudlTeamId": "109321",
+      "hudlSeasonHeader": {
+        "currentSeason": {
+          "seasonId": "U2Vhc29uMzcwNzQ2OA==",
+          "internalId": "3707468",
+          "year": 2026,
+          "seasonRecord": {
+            "wins": 5,
+            "losses": 4,
+            "draws": 0,
+            "__typename": "SeasonRecord"
+          },
+          "__typename": "Season"
+        },
+        "seasons": [
+          {
+            "seasonId": "U2Vhc29uMzcwNzQ2OA==",
+            "internalId": "3707468",
+            "year": 2026,
+            "seasonRecord": {
+              "wins": 5,
+              "losses": 4,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMzIzODY4MQ==",
+            "internalId": "3238681",
+            "year": 2025,
+            "seasonRecord": {
+              "wins": 21,
+              "losses": 8,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjc5OTAzMw==",
+            "internalId": "2799033",
+            "year": 2024,
+            "seasonRecord": {
+              "wins": 24,
+              "losses": 3,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjQ4MTU4MA==",
+            "internalId": "2481580",
+            "year": 2023,
+            "seasonRecord": {
+              "wins": 21,
+              "losses": 12,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjAyNzQ5MQ==",
+            "internalId": "2027491",
+            "year": 2022,
+            "seasonRecord": {
+              "wins": 14,
+              "losses": 11,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTYzODM5Mw==",
+            "internalId": "1638393",
+            "year": 2021,
+            "seasonRecord": {
+              "wins": 13,
+              "losses": 12,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTI5NTYxNQ==",
+            "internalId": "1295615",
+            "year": 2020,
+            "seasonRecord": {
+              "wins": 5,
+              "losses": 8,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTA3MzY4MA==",
+            "internalId": "1073680",
+            "year": 2019,
+            "seasonRecord": {
+              "wins": 13,
+              "losses": 18,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uNjk0NTU3",
+            "internalId": "694557",
+            "year": 2018,
+            "seasonRecord": {
+              "wins": 11,
+              "losses": 25,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uNjgxMjAz",
+            "internalId": "681203",
+            "year": 2017,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uNTE0NTMw",
+            "internalId": "514530",
+            "year": 2016,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMzU3NjA2",
+            "internalId": "357606",
+            "year": 2015,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMzAyOTkz",
+            "internalId": "302993",
+            "year": 2014,
+            "seasonRecord": null,
+            "__typename": "Season"
+          }
+        ],
+        "__typename": "TeamHeader"
+      }
     },
     "Wrestling - Boys": {
       "recentGames": [],
-      "upcomingGames": []
+      "upcomingGames": [],
+      "hudlTeamId": "935505",
+      "hudlSeasonHeader": {
+        "currentSeason": {
+          "seasonId": "U2Vhc29uMzQ5MDg2Ng==",
+          "internalId": "3490866",
+          "year": 2023,
+          "seasonRecord": null,
+          "__typename": "Season"
+        },
+        "seasons": [
+          {
+            "seasonId": "U2Vhc29uMzQ5MDg2Ng==",
+            "internalId": "3490866",
+            "year": 2023,
+            "seasonRecord": null,
+            "__typename": "Season"
+          }
+        ],
+        "__typename": "TeamHeader"
+      }
     },
     "Wrestling - Girls": {
       "recentGames": [],
-      "upcomingGames": []
+      "upcomingGames": [],
+      "hudlTeamId": "935504",
+      "hudlSeasonHeader": {
+        "currentSeason": {
+          "seasonId": "U2Vhc29uMzQ5MDg2NQ==",
+          "internalId": "3490865",
+          "year": 2023,
+          "seasonRecord": null,
+          "__typename": "Season"
+        },
+        "seasons": [
+          {
+            "seasonId": "U2Vhc29uMzQ5MDg2NQ==",
+            "internalId": "3490865",
+            "year": 2023,
+            "seasonRecord": null,
+            "__typename": "Season"
+          }
+        ],
+        "__typename": "TeamHeader"
+      }
     },
     "Field Hockey": {
-      "recentGames": [],
-      "upcomingGames": []
+      "recentGames": [
+        {
+          "date": "11-17",
+          "season": "2026",
+          "teamA": "Villa Maria Academy",
+          "teamB": "Emmaus",
+          "score": "2-1",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "11-14",
+          "season": "2026",
+          "teamA": "Downingtown West Whippets",
+          "teamB": "Emmaus",
+          "score": "0-2",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "11-10",
+          "season": "2026",
+          "teamA": "Garnet Valley Jaguars",
+          "teamB": "Emmaus",
+          "score": "0-2",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "11-05",
+          "season": "2026",
+          "teamA": "Parkland",
+          "teamB": "Emmaus",
+          "score": "0-2",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "11-03",
+          "season": "2026",
+          "teamA": "Stroudsburg",
+          "teamB": "Emmaus",
+          "score": "1-5",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        }
+      ],
+      "upcomingGames": [],
+      "hudlTeamId": "195609",
+      "hudlSeasonHeader": {
+        "currentSeason": {
+          "seasonId": "U2Vhc29uMzQ4Mjg3MA==",
+          "internalId": "3482870",
+          "year": 2026,
+          "seasonRecord": {
+            "wins": 21,
+            "losses": 1,
+            "draws": 0,
+            "__typename": "SeasonRecord"
+          },
+          "__typename": "Season"
+        },
+        "seasons": [
+          {
+            "seasonId": "U2Vhc29uMzQ4Mjg3MA==",
+            "internalId": "3482870",
+            "year": 2026,
+            "seasonRecord": {
+              "wins": 21,
+              "losses": 1,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMzEyMTM1MA==",
+            "internalId": "3121350",
+            "year": 2025,
+            "seasonRecord": {
+              "wins": 27,
+              "losses": 1,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjk0NzM4Ng==",
+            "internalId": "2947386",
+            "year": 2024,
+            "seasonRecord": {
+              "wins": 22,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjQ5NjEyOQ==",
+            "internalId": "2496129",
+            "year": 2023,
+            "seasonRecord": {
+              "wins": 14,
+              "losses": 1,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTk4MDI4NQ==",
+            "internalId": "1980285",
+            "year": 2022,
+            "seasonRecord": {
+              "wins": 24,
+              "losses": 1,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTU3ODEwMQ==",
+            "internalId": "1578101",
+            "year": 2021,
+            "seasonRecord": {
+              "wins": 28,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTM3Mzg2NQ==",
+            "internalId": "1373865",
+            "year": 2020,
+            "seasonRecord": {
+              "wins": 17,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uOTI5NDI1",
+            "internalId": "929425",
+            "year": 2019,
+            "seasonRecord": {
+              "wins": 25,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uNzY5OTMy",
+            "internalId": "769932",
+            "year": 2018,
+            "seasonRecord": {
+              "wins": 24,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uNjA4ODg1",
+            "internalId": "608885",
+            "year": 2017,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uNDg1NzUx",
+            "internalId": "485751",
+            "year": 2016,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMzc2OTgy",
+            "internalId": "376982",
+            "year": 2015,
+            "seasonRecord": null,
+            "__typename": "Season"
+          }
+        ],
+        "__typename": "TeamHeader"
+      }
     },
     "Soccer - Boys": {
       "recentGames": [],
-      "upcomingGames": []
+      "upcomingGames": [],
+      "hudlTeamId": "401735",
+      "hudlSeasonHeader": {
+        "currentSeason": {
+          "seasonId": "U2Vhc29uMzc5NDY3Mg==",
+          "internalId": "3794672",
+          "year": 2026,
+          "seasonRecord": {
+            "wins": 5,
+            "losses": 0,
+            "draws": 1,
+            "__typename": "SeasonRecord"
+          },
+          "__typename": "Season"
+        },
+        "seasons": [
+          {
+            "seasonId": "U2Vhc29uMzc5NDY3Mg==",
+            "internalId": "3794672",
+            "year": 2026,
+            "seasonRecord": {
+              "wins": 5,
+              "losses": 0,
+              "draws": 1,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMzMyNTU0OA==",
+            "internalId": "3325548",
+            "year": 2025,
+            "seasonRecord": {
+              "wins": 9,
+              "losses": 1,
+              "draws": 2,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjg3OTM0Mg==",
+            "internalId": "2879342",
+            "year": 2024,
+            "seasonRecord": {
+              "wins": 15,
+              "losses": 2,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjM2NDcxNg==",
+            "internalId": "2364716",
+            "year": 2023,
+            "seasonRecord": {
+              "wins": 1,
+              "losses": 1,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTkyODc5Mg==",
+            "internalId": "1928792",
+            "year": 2022,
+            "seasonRecord": {
+              "wins": 2,
+              "losses": 3,
+              "draws": 1,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTU5NDYyNA==",
+            "internalId": "1594624",
+            "year": 2021,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTI4Mjg0Mw==",
+            "internalId": "1282843",
+            "year": 2020,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uOTg2OTU2",
+            "internalId": "986956",
+            "year": 2019,
+            "seasonRecord": {
+              "wins": 15,
+              "losses": 3,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uOTA0NjM5",
+            "internalId": "904639",
+            "year": 2018,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          }
+        ],
+        "__typename": "TeamHeader"
+      }
     },
     "Soccer - Girls": {
       "recentGames": [],
-      "upcomingGames": []
+      "upcomingGames": [],
+      "hudlTeamId": "401736",
+      "hudlSeasonHeader": {
+        "currentSeason": {
+          "seasonId": "U2Vhc29uMzc5NDY3Mw==",
+          "internalId": "3794673",
+          "year": 2026,
+          "seasonRecord": {
+            "wins": 5,
+            "losses": 0,
+            "draws": 0,
+            "__typename": "SeasonRecord"
+          },
+          "__typename": "Season"
+        },
+        "seasons": [
+          {
+            "seasonId": "U2Vhc29uMzc5NDY3Mw==",
+            "internalId": "3794673",
+            "year": 2026,
+            "seasonRecord": {
+              "wins": 5,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMzMyNTU0OQ==",
+            "internalId": "3325549",
+            "year": 2025,
+            "seasonRecord": {
+              "wins": 4,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjg3OTM0Mw==",
+            "internalId": "2879343",
+            "year": 2024,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjM2NDcxNw==",
+            "internalId": "2364717",
+            "year": 2023,
+            "seasonRecord": {
+              "wins": 3,
+              "losses": 2,
+              "draws": 1,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTkyMzc2Mw==",
+            "internalId": "1923763",
+            "year": 2022,
+            "seasonRecord": {
+              "wins": 5,
+              "losses": 1,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTU5NDYyNQ==",
+            "internalId": "1594625",
+            "year": 2021,
+            "seasonRecord": {
+              "wins": 6,
+              "losses": 5,
+              "draws": 1,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTI4Mjg0NA==",
+            "internalId": "1282844",
+            "year": 2020,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 1,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uOTIwOTM2",
+            "internalId": "920936",
+            "year": 2019,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 1,
+              "draws": 1,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uOTA0NjQw",
+            "internalId": "904640",
+            "year": 2018,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          }
+        ],
+        "__typename": "TeamHeader"
+      }
     },
     "Volleyball - Boys": {
       "recentGames": [],
-      "upcomingGames": []
+      "upcomingGames": [],
+      "hudlTeamId": "401742",
+      "hudlSeasonHeader": {
+        "currentSeason": {
+          "seasonId": "U2Vhc29uMzcyODY5NQ==",
+          "internalId": "3728695",
+          "year": 2026,
+          "seasonRecord": null,
+          "__typename": "Season"
+        },
+        "seasons": [
+          {
+            "seasonId": "U2Vhc29uMzcyODY5NQ==",
+            "internalId": "3728695",
+            "year": 2026,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMzI2MDAwMA==",
+            "internalId": "3260000",
+            "year": 2025,
+            "seasonRecord": {
+              "wins": 16,
+              "losses": 4,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjgyMDQyMQ==",
+            "internalId": "2820421",
+            "year": 2024,
+            "seasonRecord": {
+              "wins": 20,
+              "losses": 2,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjMwOTIwNg==",
+            "internalId": "2309206",
+            "year": 2023,
+            "seasonRecord": {
+              "wins": 13,
+              "losses": 2,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTg4MTg0MQ==",
+            "internalId": "1881841",
+            "year": 2022,
+            "seasonRecord": {
+              "wins": 24,
+              "losses": 4,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTU2MDE4MQ==",
+            "internalId": "1560181",
+            "year": 2021,
+            "seasonRecord": {
+              "wins": 13,
+              "losses": 3,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTI2Mzg1MQ==",
+            "internalId": "1263851",
+            "year": 2020,
+            "seasonRecord": {
+              "wins": 21,
+              "losses": 3,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTAwMzAxMw==",
+            "internalId": "1003013",
+            "year": 2019,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uOTA0NjQ2",
+            "internalId": "904646",
+            "year": 2018,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          }
+        ],
+        "__typename": "TeamHeader"
+      }
     },
     "Volleyball - Girls": {
-      "recentGames": [],
-      "upcomingGames": []
+      "recentGames": [
+        {
+          "date": "11-02",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Liberty Hurricane",
+          "score": "0-3",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        }
+      ],
+      "upcomingGames": [],
+      "hudlTeamId": "401734",
+      "hudlSeasonHeader": {
+        "currentSeason": {
+          "seasonId": "U2Vhc29uMzcyODY5NA==",
+          "internalId": "3728694",
+          "year": 2026,
+          "seasonRecord": {
+            "wins": 8,
+            "losses": 7,
+            "draws": 0,
+            "__typename": "SeasonRecord"
+          },
+          "__typename": "Season"
+        },
+        "seasons": [
+          {
+            "seasonId": "U2Vhc29uMzcyODY5NA==",
+            "internalId": "3728694",
+            "year": 2026,
+            "seasonRecord": {
+              "wins": 8,
+              "losses": 7,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMzI1OTk5OQ==",
+            "internalId": "3259999",
+            "year": 2025,
+            "seasonRecord": {
+              "wins": 17,
+              "losses": 6,
+              "draws": 2,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjgyMDQyMA==",
+            "internalId": "2820420",
+            "year": 2024,
+            "seasonRecord": {
+              "wins": 15,
+              "losses": 12,
+              "draws": 1,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjMwOTIwNQ==",
+            "internalId": "2309205",
+            "year": 2023,
+            "seasonRecord": {
+              "wins": 14,
+              "losses": 11,
+              "draws": 5,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTg4MTg0MA==",
+            "internalId": "1881840",
+            "year": 2022,
+            "seasonRecord": {
+              "wins": 16,
+              "losses": 8,
+              "draws": 1,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTU2MDE4MA==",
+            "internalId": "1560180",
+            "year": 2021,
+            "seasonRecord": {
+              "wins": 21,
+              "losses": 8,
+              "draws": 1,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTI2Mzg1MA==",
+            "internalId": "1263850",
+            "year": 2020,
+            "seasonRecord": {
+              "wins": 8,
+              "losses": 3,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTAwMzAxMg==",
+            "internalId": "1003012",
+            "year": 2019,
+            "seasonRecord": {
+              "wins": 4,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uOTA0NjM4",
+            "internalId": "904638",
+            "year": 2018,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          }
+        ],
+        "__typename": "TeamHeader"
+      }
     },
     "Lacrosse - Boys": {
       "recentGames": [],
-      "upcomingGames": []
+      "upcomingGames": [],
+      "hudlTeamId": "373422",
+      "hudlSeasonHeader": {
+        "currentSeason": {
+          "seasonId": "U2Vhc29uMzYwOTQ1Nw==",
+          "internalId": "3609457",
+          "year": 2026,
+          "seasonRecord": null,
+          "__typename": "Season"
+        },
+        "seasons": [
+          {
+            "seasonId": "U2Vhc29uMzYwOTQ1Nw==",
+            "internalId": "3609457",
+            "year": 2026,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMzE0MTM4MA==",
+            "internalId": "3141380",
+            "year": 2025,
+            "seasonRecord": {
+              "wins": 7,
+              "losses": 5,
+              "draws": 1,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjcwNTAxMA==",
+            "internalId": "2705010",
+            "year": 2024,
+            "seasonRecord": {
+              "wins": 6,
+              "losses": 8,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjI2ODM1MA==",
+            "internalId": "2268350",
+            "year": 2023,
+            "seasonRecord": {
+              "wins": 12,
+              "losses": 4,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTk3NDEyNw==",
+            "internalId": "1974127",
+            "year": 2022,
+            "seasonRecord": {
+              "wins": 1,
+              "losses": 5,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uODQ2NTc3",
+            "internalId": "846577",
+            "year": 2018,
+            "seasonRecord": {
+              "wins": 28,
+              "losses": 9,
+              "draws": 3,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          }
+        ],
+        "__typename": "TeamHeader"
+      }
     },
     "Lacrosse - Girls": {
       "recentGames": [],
-      "upcomingGames": []
+      "upcomingGames": [],
+      "hudlTeamId": "373421",
+      "hudlSeasonHeader": {
+        "currentSeason": {
+          "seasonId": "U2Vhc29uMzU5MDk5MA==",
+          "internalId": "3590990",
+          "year": 2026,
+          "seasonRecord": null,
+          "__typename": "Season"
+        },
+        "seasons": [
+          {
+            "seasonId": "U2Vhc29uMzU5MDk5MA==",
+            "internalId": "3590990",
+            "year": 2026,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMzEyMzA2Nw==",
+            "internalId": "3123067",
+            "year": 2025,
+            "seasonRecord": {
+              "wins": 13,
+              "losses": 7,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjY4Nzc5Mw==",
+            "internalId": "2687793",
+            "year": 2024,
+            "seasonRecord": {
+              "wins": 14,
+              "losses": 9,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjI1MTM5Mw==",
+            "internalId": "2251393",
+            "year": 2023,
+            "seasonRecord": {
+              "wins": 14,
+              "losses": 8,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTk2OTYxOA==",
+            "internalId": "1969618",
+            "year": 2022,
+            "seasonRecord": {
+              "wins": 16,
+              "losses": 6,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTczNzE3OQ==",
+            "internalId": "1737179",
+            "year": 2021,
+            "seasonRecord": {
+              "wins": 20,
+              "losses": 4,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTQzMTIxNA==",
+            "internalId": "1431214",
+            "year": 2020,
+            "seasonRecord": {
+              "wins": 18,
+              "losses": 3,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMTE0MTU0Mg==",
+            "internalId": "1141542",
+            "year": 2019,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uODQ2NTc1",
+            "internalId": "846575",
+            "year": 2018,
+            "seasonRecord": {
+              "wins": 8,
+              "losses": 10,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          }
+        ],
+        "__typename": "TeamHeader"
+      }
     },
     "Baseball": {
       "recentGames": [],
-      "upcomingGames": []
+      "upcomingGames": [],
+      "hudlTeamId": "752426",
+      "hudlSeasonHeader": {
+        "currentSeason": {
+          "seasonId": "U2Vhc29uMzgzOTg2MA==",
+          "internalId": "3839860",
+          "year": 2026,
+          "seasonRecord": null,
+          "__typename": "Season"
+        },
+        "seasons": [
+          {
+            "seasonId": "U2Vhc29uMzgzOTg2MA==",
+            "internalId": "3839860",
+            "year": 2026,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMzM3MDY1Nw==",
+            "internalId": "3370657",
+            "year": 2025,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjkxOTc0MA==",
+            "internalId": "2919740",
+            "year": 2024,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjQ5ODk3Mg==",
+            "internalId": "2498972",
+            "year": 2022,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          }
+        ],
+        "__typename": "TeamHeader"
+      }
     },
     "Softball": {
       "recentGames": [],
-      "upcomingGames": []
+      "upcomingGames": [],
+      "hudlTeamId": "752427",
+      "hudlSeasonHeader": {
+        "currentSeason": {
+          "seasonId": "U2Vhc29uMzg1MDIzMA==",
+          "internalId": "3850230",
+          "year": 2026,
+          "seasonRecord": null,
+          "__typename": "Season"
+        },
+        "seasons": [
+          {
+            "seasonId": "U2Vhc29uMzg1MDIzMA==",
+            "internalId": "3850230",
+            "year": 2026,
+            "seasonRecord": null,
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMzM4MTAzNg==",
+            "internalId": "3381036",
+            "year": 2025,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjkyODgwOQ==",
+            "internalId": "2928809",
+            "year": 2024,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          },
+          {
+            "seasonId": "U2Vhc29uMjQ5ODk3Mw==",
+            "internalId": "2498973",
+            "year": 2022,
+            "seasonRecord": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "__typename": "SeasonRecord"
+            },
+            "__typename": "Season"
+          }
+        ],
+        "__typename": "TeamHeader"
+      }
     },
     "Cross Country - Boys": {
       "recentGames": [],

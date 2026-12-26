@@ -122,6 +122,235 @@ def parse_body_games(body_text: str, org_id: str) -> list[dict[str, Any]]:
     return games
 
 
+MONTH_NUM = {
+    "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3,
+    "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6, "jul": 7, "july": 7,
+    "aug": 8, "august": 8, "sep": 9, "sept": 9, "september": 9,
+    "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12, "december": 12,
+}
+
+DOW_TOKENS = {"mon", "tue", "tues", "wed", "thu", "thur", "thurs", "fri", "sat", "sun"}
+
+EXACT_TEAM_ALIASES = {
+    "allen": "William Allen",
+    "william allen": "William Allen",
+    "allentown central": "Allentown Central Catholic",
+    "allentown central catholic": "Allentown Central Catholic",
+    "central catholic": "Allentown Central Catholic",
+    "east stroudsburg": "East Stroudsburg South",
+    "east stroudsburg south": "East Stroudsburg South",
+    "east stroudsburg north": "East Stroudsburg North",
+    "wilkes-barre": "Wilkes-Barre Area",
+    "wilkes barre": "Wilkes-Barre Area",
+    "wilkes-barre area": "Wilkes-Barre Area",
+    "louis e. dieruff": "Dieruff",
+    "dieruff": "Dieruff",
+    "pocono mountain": "Pocono Mountain East",
+}
+
+MASCOT_PATTERNS = [
+    r"\s+Vikings/Vikettes$",
+    r"\s+The\s+Wolfpack$",
+    r"\s+Konkrete\s+Kids$",
+    r"\s+Red\s+Rovers$",
+    r"\s+Blue\s+Eagles$",
+    r"\s+Golden\s+Hawks$",
+    r"\s+Green\s+Hornets$",
+    r"\s+Fighting\s+Irish$",
+    r"\s+Little\s+Lions$",
+    r"\s+Mountain\s+Lions$",
+    r"\s+Crimson\s+Tide$",
+    r"\s+Rough\s+Riders$",
+    r"\s+Black\s+Knights$",
+    r"\s+Silver\s+Knights$",
+    r"\s+zephyrs$",
+    r"\s+(?:Trojans|Royals|Wolfpack|Bears|Canaries|Cavaliers|Blazers|Huskies|Panthers|Patriots|Bears|Eagles|Hawks|Falcons|Hornets|Tigers|Lions|Bulldogs|Wildcats|Warriors|Indians|Raiders|Crusaders|Spartans|Titans|Knights|Cougars|Mountaineers|Cardinals|Hurricanes|Zephyrs|Rovers|astres|Colonials|Ghosts|Pioneers|Rams|Bucks|Vikings|Vikettes|Saints|Devils|Dragons|Comets|Bullets|Terriers|Owls|hornets)$",
+]
+
+def clean_hudl_opponent(raw: str) -> str:
+    s = re.sub(r"\s+", " ", (raw or "").strip())
+    if not s:
+        return ""
+    for pat in MASCOT_PATTERNS:
+        s = re.sub(pat, "", s, flags=re.I).strip()
+    s = re.sub(r"\s+(?:Area\s+)?(?:Senior\s+)?High(?:\s+School)?\b", "", s, flags=re.I).strip()
+    for pat in MASCOT_PATTERNS:
+        s = re.sub(pat, "", s, flags=re.I).strip()
+    low = s.lower()
+    if low in EXACT_TEAM_ALIASES:
+        return EXACT_TEAM_ALIASES[low]
+    return s
+
+def is_non_game_opponent(raw: str) -> bool:
+    low = (raw or "").lower()
+    return any(tok in low for tok in ("film", "scrimmage", "practice", "workout", "open gym", "test", "jh ", "jv ", "jh/", "jv/", "freshman", "middle school", "middle scool"))
+
+def active_season_bounds() -> tuple[dt.date, dt.date, dt.date]:
+    try:
+        from zoneinfo import ZoneInfo
+        today = dt.datetime.now(ZoneInfo("America/New_York")).date()
+    except Exception:
+        today = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=5)).date()
+    m = today.month
+    if m in (11, 12):
+        return dt.date(today.year, 11, 1), dt.date(today.year + 1, 3, 31), today
+    if m in (1, 2):
+        return dt.date(today.year - 1, 11, 1), dt.date(today.year, 3, 31), today
+    if m in (3, 4, 5, 6):
+        return dt.date(today.year, 3, 1), dt.date(today.year, 6, 30), today
+    return dt.date(today.year, 8, 1), dt.date(today.year, 11, 30), today
+
+def parse_schedule_lines(lines: list[str], org_id: str) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    win_start, win_end, today = active_season_bounds()
+    hdr_re = re.compile(r"^(January|February|March|April|May|June|July|August|September|October|November|December),\s*(20\d{2})$", re.I)
+    time_re = re.compile(r"^(\d{1,2}:\d{2}\s*(?:AM|PM)|TBD|TBA)$", re.I)
+    score_re = re.compile(r"^(\d+)\s*[-?]\s*(\d+)$")
+
+    cur_year = today.year
+    recent_by_key: dict[str, dict[str, Any]] = {}
+    upcoming_by_key: dict[str, dict[str, Any]] = {}
+
+    start_idx = next((idx for idx, x in enumerate(lines) if x == "Month"), 0)
+    i = start_idx
+    n = len(lines)
+
+    while i < n:
+        tok = lines[i].strip()
+        if tok in ("Context Team", "Privacy Policy", "Game Highlights"):
+            break
+        hm = hdr_re.match(tok)
+        if hm:
+            cur_year = int(hm.group(2))
+            i += 1
+            continue
+
+        if (
+            tok.lower().rstrip(".") in DOW_TOKENS
+            and i + 4 < n
+            and re.match(r"^\d{1,2}$", lines[i + 1])
+            and lines[i + 2].lower().rstrip(".") in MONTH_NUM
+            and lines[i + 3].upper() in ("VS", "AT")
+        ):
+            day_num = int(lines[i + 1])
+            mon_num = MONTH_NUM[lines[i + 2].lower().rstrip(".")]
+            venue = lines[i + 3].upper()
+            raw_opp = lines[i + 4].strip()
+
+            yr = cur_year
+            try:
+                gdate = dt.date(yr, mon_num, day_num)
+            except ValueError:
+                i += 1
+                continue
+            if not (win_start <= gdate <= win_end):
+                for cand_yr in (win_start.year, win_end.year):
+                    try:
+                        cand = dt.date(cand_yr, mon_num, day_num)
+                        if win_start <= cand <= win_end:
+                            gdate = cand
+                            break
+                    except ValueError:
+                        pass
+            if not (win_start <= gdate <= win_end):
+                i += 5
+                continue
+
+            j = i + 5
+            wl = ""
+            raw_score = ""
+            game_time = ""
+            no_score = False
+
+            while j < min(n, i + 10):
+                nxt = lines[j].strip()
+                if nxt.lower().rstrip(".") in DOW_TOKENS or hdr_re.match(nxt) or nxt in ("Context Team", "Privacy Policy"):
+                    break
+                if nxt.upper() in ("W", "L", "T") and j + 1 < n and score_re.match(lines[j + 1].strip()):
+                    wl = nxt.upper()
+                    raw_score = lines[j + 1].strip()
+                    j += 2
+                    continue
+                if score_re.match(nxt) and not raw_score:
+                    raw_score = nxt
+                    j += 1
+                    continue
+                if time_re.match(nxt) and not game_time:
+                    game_time = nxt.upper()
+                    j += 1
+                    continue
+                if "no score reported" in nxt.lower():
+                    no_score = True
+                    j += 1
+                    continue
+                if nxt in ("Watch", "Preview", "Share", "Highlights", "Tickets", "Recap"):
+                    j += 1
+                    continue
+                break
+
+            if is_non_game_opponent(raw_opp):
+                i = max(i + 5, j)
+                continue
+
+            opp = clean_hudl_opponent(raw_opp)
+            if not opp or opp.lower() == "emmaus":
+                i = max(i + 5, j)
+                continue
+
+            mmdd = f"{gdate.month:02d}-{gdate.day:02d}"
+            season_str = str(gdate.year)
+            if venue == "AT":
+                team_a, team_b = "Emmaus", opp
+            else:
+                team_a, team_b = opp, "Emmaus"
+
+            if raw_score:
+                sm = score_re.match(raw_score)
+                em_pts, opp_pts = int(sm.group(1)), int(sm.group(2))
+                # Hudl lists Emmaus's score first after W/L; align score order with teamA - teamB
+                if venue == "AT":
+                    aligned_score = f"{em_pts}-{opp_pts}"
+                else:
+                    aligned_score = f"{opp_pts}-{em_pts}"
+                key = f"{gdate.isoformat()}|{opp.lower()}"
+                recent_by_key[key] = {
+                    "date": mmdd,
+                    "season": season_str,
+                    "teamA": team_a,
+                    "teamB": team_b,
+                    "score": aligned_score,
+                    "status": "FINAL",
+                    "result": wl,
+                    "venue": venue,
+                    "source": "hudl",
+                    "orgId": org_id,
+                }
+            elif gdate >= today and (game_time or not no_score):
+                key = f"{gdate.isoformat()}|{opp.lower()}"
+                if key not in recent_by_key:
+                    upcoming_by_key[key] = {
+                        "date": mmdd,
+                        "season": season_str,
+                        "teamA": team_a,
+                        "teamB": team_b,
+                        "time": game_time or "TBD",
+                        "status": "UPCOMING",
+                        "venue": venue,
+                        "source": "hudl",
+                        "orgId": org_id,
+                    }
+            i = max(i + 5, j)
+            continue
+        i += 1
+
+    for k in list(upcoming_by_key.keys()):
+        if k in recent_by_key:
+            del upcoming_by_key[k]
+
+    recent_sorted = [recent_by_key[k] for k in sorted(recent_by_key.keys(), reverse=True)]
+    upcoming_sorted = [upcoming_by_key[k] for k in sorted(upcoming_by_key.keys())]
+    return recent_sorted, upcoming_sorted
+
+
 def scrape_team_page(page: Any, url: str, org_id: str) -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any] | None]:
     captured_headers: list[dict[str, Any]] = []
 
@@ -138,18 +367,58 @@ def scrape_team_page(page: Any, url: str, org_id: str) -> tuple[list[dict[str, A
                 captured_headers.append(header)
 
     page.on("response", on_response)
-    page.goto(url, wait_until="domcontentloaded", timeout=45000)
-    page.wait_for_timeout(5000)
+    base_team_url = re.sub(r"/(?:home|video|schedule|roster)/?(?:\?.*)?$", "", url.rstrip("/"))
+    win_start, win_end, today = active_season_bounds()
+    sched_url = f"{base_team_url}/schedule?range=Month&date={today.strftime('%Y-%m-01')}"
 
-    past_tab = page.get_by_role("button", name=re.compile(r"^past$", re.I))
-    if past_tab.count() > 0:
-        past_tab.first.click()
-        page.wait_for_timeout(2000)
+    page.goto(sched_url, wait_until="domcontentloaded", timeout=45000)
+    page.wait_for_timeout(4500)
+
+    m_btn = page.get_by_text("Month", exact=True)
+    if m_btn.count() > 0:
+        try:
+            m_btn.first.click()
+            page.wait_for_timeout(1500)
+        except Exception:
+            pass
+
+    # Expand all collapsed month accordions within the active season window
+    cur = dt.date(win_start.year, win_start.month, 1)
+    month_headers: list[str] = []
+    while cur <= win_end:
+        month_headers.append(f"{cur.strftime('%B')}, {cur.year}")
+        if cur.month == 12:
+            cur = dt.date(cur.year + 1, 1, 1)
+        else:
+            cur = dt.date(cur.year, cur.month + 1, 1)
+
+    for hdr in month_headers:
+        # Skip clicking the anchor month if it's already open by default; inspect first
+        body_now = page.inner_text("body")
+        el = page.get_by_text(hdr, exact=True)
+        if el.count() > 0:
+            # Check if the very next non-empty line after hdr is another month header or footer (collapsed)
+            blines = [x.strip() for x in body_now.splitlines() if x.strip()]
+            if hdr in blines:
+                idx = blines.index(hdr)
+                nxt = blines[idx + 1] if idx + 1 < len(blines) else ""
+                if nxt.lower().rstrip(".") not in DOW_TOKENS:
+                    try:
+                        el.first.click()
+                        page.wait_for_timeout(1200)
+                    except Exception:
+                        pass
 
     body_text = page.inner_text("body")
-    recent_games = parse_body_games(body_text, org_id)
+    lines = [ln.strip() for ln in body_text.splitlines() if ln.strip()]
+    recent_games, upcoming_games = parse_schedule_lines(lines, org_id)
+
+    if not recent_games and not upcoming_games:
+        # Fallback to legacy body parser if team lacks a /schedule tab
+        recent_games = parse_body_games(body_text, org_id)
+
     header_out = captured_headers[-1] if captured_headers else None
-    return recent_games, [], header_out
+    return recent_games, upcoming_games, header_out
 
 
 def main() -> None:

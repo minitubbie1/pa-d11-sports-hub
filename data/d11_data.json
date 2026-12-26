@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:05:01.636563+00:00",
+  "updatedAt": "2026-12-26T22:26:07.426718+00:00",
   "d11sportsLimitPosts": 5,
   "sportzwireStagedFile": "data/sportzwire_staged.json",
   "hudlEmmausFile": "data/hudl_emmaus.json",
@@ -367,6 +367,66 @@
         ]
       },
       "recentGames": [
+        {
+          "date": "11-17",
+          "season": "2026",
+          "teamA": "Villa Maria Academy",
+          "teamB": "Emmaus",
+          "score": "2-1",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "11-14",
+          "season": "2026",
+          "teamA": "Downingtown West Whippets",
+          "teamB": "Emmaus",
+          "score": "0-2",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "11-10",
+          "season": "2026",
+          "teamA": "Garnet Valley Jaguars",
+          "teamB": "Emmaus",
+          "score": "0-2",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "11-05",
+          "season": "2026",
+          "teamA": "Parkland",
+          "teamB": "Emmaus",
+          "score": "0-2",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "11-03",
+          "season": "2026",
+          "teamA": "Stroudsburg",
+          "teamB": "Emmaus",
+          "score": "1-5",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
         {
           "date": "10-21",
           "result": "L",
@@ -819,6 +879,18 @@
         ]
       },
       "recentGames": [
+        {
+          "date": "11-06",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Nazareth",
+          "score": "20-45",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
         {
           "date": "10-31",
           "result": "W",
@@ -5438,6 +5510,18 @@
       },
       "recentGames": [
         {
+          "date": "11-02",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Liberty Hurricane",
+          "score": "0-3",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
           "date": "10-21",
           "result": "W",
           "teamA": "Executive Education Academy Charter School",
@@ -9010,7 +9094,11 @@
             "recapUrl": "https://keystonesideline.com/",
             "galleryUrl": "https://galleries.keystonesideline.com/"
           },
-          "source": "gimp"
+          "source": "hudl",
+          "season": "2026",
+          "status": "FINAL",
+          "venue": "AT",
+          "orgId": "15851"
         },
         {
           "date": "12-21",
@@ -9579,9 +9667,9 @@
         {
           "date": "12-12",
           "season": "2026",
-          "teamA": "Emmaus",
-          "teamB": "Boyertown",
-          "score": "67-64",
+          "teamA": "Boyertown",
+          "teamB": "Emmaus",
+          "score": "64-67",
           "status": "FINAL",
           "result": "W",
           "venue": "VS",
@@ -9591,9 +9679,9 @@
         {
           "date": "12-11",
           "season": "2026",
-          "teamA": "Emmaus",
-          "teamB": "Northampton",
-          "score": "57-59",
+          "teamA": "Northampton",
+          "teamB": "Emmaus",
+          "score": "59-57",
           "status": "FINAL",
           "result": "L",
           "venue": "VS",
@@ -9603,9 +9691,9 @@
         {
           "date": "12-08",
           "season": "2026",
-          "teamA": "Emmaus",
-          "teamB": "Allentown Central Catholic",
-          "score": "61-43",
+          "teamA": "Allentown Central Catholic",
+          "teamB": "Emmaus",
+          "score": "43-61",
           "status": "FINAL",
           "result": "W",
           "venue": "VS",
@@ -9617,9 +9705,21 @@
           "season": "2026",
           "teamA": "Wilkes-Barre Area",
           "teamB": "Emmaus",
-          "score": "69-82",
+          "score": "82-69",
           "status": "FINAL",
           "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-04",
+          "season": "2026",
+          "teamA": "Holy Redeemer",
+          "teamB": "Emmaus",
+          "score": "44-70",
+          "status": "FINAL",
+          "result": "W",
           "venue": "VS",
           "source": "hudl",
           "orgId": "15851"
@@ -10591,6 +10691,149 @@
             "N"
           ],
           "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Easton",
+          "time": "7:00 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-05",
+          "season": "2027",
+          "teamA": "Dieruff",
+          "teamB": "Emmaus",
+          "time": "6:55 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-08",
+          "season": "2027",
+          "teamA": "Parkland",
+          "teamB": "Emmaus",
+          "time": "6:55 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-11",
+          "season": "2027",
+          "teamA": "Pleasant Valley",
+          "teamB": "Emmaus",
+          "time": "6:55 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-14",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Pocono Mountain West",
+          "time": "7:00 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-15",
+          "season": "2027",
+          "teamA": "Pocono Mountain East",
+          "teamB": "Emmaus",
+          "time": "6:55 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-19",
+          "season": "2027",
+          "teamA": "Freedom",
+          "teamB": "Emmaus",
+          "time": "6:55 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-22",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Whitehall",
+          "time": "7:00 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-26",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Allentown Central Catholic",
+          "time": "7:00 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-29",
+          "season": "2027",
+          "teamA": "William Allen",
+          "teamB": "Emmaus",
+          "time": "6:55 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "02-02",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Dieruff",
+          "time": "7:00 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "02-05",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Parkland",
+          "time": "7:00 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "02-08",
+          "season": "2027",
+          "teamA": "Whitehall",
+          "teamB": "Emmaus",
+          "time": "6:55 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
         }
       ],
       "leagues": {
@@ -11991,14 +12234,18 @@
         },
         {
           "date": "12-19",
-          "result": "W",
+          "result": "L",
           "teamA": "Hazleton",
           "teamB": "Emmaus",
-          "score": "86-105",
-          "source": "gimp",
+          "score": "105-86",
+          "source": "hudl",
           "media": {
             "galleryUrl": "https://galleries.keystonesideline.com/highschoolbasketball/girlsbbhazletonatemmaus/"
-          }
+          },
+          "season": "2026",
+          "status": "FINAL",
+          "venue": "VS",
+          "orgId": "15851"
         },
         {
           "date": "12-19",
@@ -12258,11 +12505,15 @@
         },
         {
           "date": "12-17",
-          "result": "L",
+          "result": "W",
           "teamA": "East Stroudsburg South",
           "teamB": "Emmaus",
-          "score": "74-24",
-          "source": "gimp"
+          "score": "24-74",
+          "source": "hudl",
+          "season": "2026",
+          "status": "FINAL",
+          "venue": "VS",
+          "orgId": "15851"
         },
         {
           "date": "12-17",
@@ -12367,6 +12618,78 @@
           "teamB": "Wyomissing",
           "score": "34-29",
           "source": "gimp"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "William Allen",
+          "teamB": "Emmaus",
+          "score": "12-65",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-12",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Crestwood",
+          "score": "53-68",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-11",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Northampton",
+          "score": "50-32",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-08",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Allentown Central Catholic",
+          "score": "63-48",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-05",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Wilson",
+          "score": "38-56",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-04",
+          "season": "2026",
+          "teamA": "Easton",
+          "teamB": "Emmaus",
+          "score": "56-42",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
         }
       ],
       "upcomingGames": [
@@ -12456,17 +12779,14 @@
         },
         {
           "date": "12-28",
-          "teamA": "Easton",
-          "teamB": "Emmaus",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-28",
-            "Easton",
-            "Emmaus",
-            ""
-          ],
-          "source": "gimp"
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Easton",
+          "time": "6:00 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
         },
         {
           "date": "12-28",
@@ -12890,17 +13210,14 @@
         },
         {
           "date": "12-29",
-          "teamA": "Emmaus",
-          "teamB": "Wilson",
-          "venue": "N",
-          "time": "",
-          "raw": [
-            "12-29",
-            "Emmaus",
-            "Wilson Area (11)",
-            "N"
-          ],
-          "source": "gimp"
+          "season": "2026",
+          "teamA": "Wilson",
+          "teamB": "Emmaus",
+          "time": "1:30 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
         },
         {
           "date": "12-29",
@@ -13027,6 +13344,116 @@
             "N"
           ],
           "source": "gimp"
+        },
+        {
+          "date": "01-08",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Parkland",
+          "time": "6:55 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-11",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Pleasant Valley",
+          "time": "6:45 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-14",
+          "season": "2027",
+          "teamA": "Pocono Mountain West",
+          "teamB": "Emmaus",
+          "time": "6:50 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-19",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Freedom",
+          "time": "6:45 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-22",
+          "season": "2027",
+          "teamA": "Whitehall",
+          "teamB": "Emmaus",
+          "time": "6:50 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-25",
+          "season": "2027",
+          "teamA": "Parkland",
+          "teamB": "Emmaus",
+          "time": "6:50 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-26",
+          "season": "2027",
+          "teamA": "Allentown Central Catholic",
+          "teamB": "Emmaus",
+          "time": "6:50 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-29",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "William Allen",
+          "time": "5:55 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "02-01",
+          "season": "2027",
+          "teamA": "Emmaus",
+          "teamB": "Whitehall",
+          "time": "6:45 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "02-02",
+          "season": "2027",
+          "teamA": "Dieruff",
+          "teamB": "Emmaus",
+          "time": "6:50 PM",
+          "status": "UPCOMING",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
         }
       ],
       "leagues": {
