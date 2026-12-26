@@ -1,4 +1,45 @@
 {
-  "updatedAt": "2026-12-26T19:20:02.500560+00:00",
-  "sports": {}
+  "updatedAt": "2026-12-26T19:34:27.354624+00:00",
+  "sports": {
+    "Basketball - Boys": {
+      "recentGames": [
+        {
+          "date": "12-11",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Northampton",
+          "score": "57-59",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-08",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Allentown Central Catholic",
+          "score": "61-43",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-05",
+          "season": "2026",
+          "teamA": "Wilkes-Barre Area",
+          "teamB": "Emmaus",
+          "score": "69-82",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        }
+      ]
+    }
+  }
 }

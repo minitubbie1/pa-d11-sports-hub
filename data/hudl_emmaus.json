@@ -2,15 +2,244 @@
   "source": "hudl",
   "orgId": "15851",
   "school": "Emmaus High School",
-  "updatedAt": "2026-12-26T18:57:00Z",
+  "updatedAt": "2026-12-26T19:33:28.974427+00:00",
   "sports": {
     "Football": {
       "recentGames": [],
       "upcomingGames": []
     },
     "Basketball - Boys": {
-      "recentGames": [],
-      "upcomingGames": []
+      "recentGames": [
+        {
+          "date": "12-17",
+          "season": "2026",
+          "teamA": "East Stroudsburg South",
+          "teamB": "Emmaus",
+          "score": "55-37",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "William Allen",
+          "teamB": "Emmaus",
+          "score": "46-47",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-12",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Boyertown",
+          "score": "67-64",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-11",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Northampton",
+          "score": "57-59",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-08",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Allentown Central Catholic",
+          "score": "61-43",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-05",
+          "season": "2026",
+          "teamA": "Wilkes-Barre Area",
+          "teamB": "Emmaus",
+          "score": "69-82",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "02-02",
+          "season": "2026",
+          "teamA": "Whitehall",
+          "teamB": "Emmaus",
+          "score": "26-51",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-22",
+          "season": "2026",
+          "teamA": "Southern Lehigh",
+          "teamB": "Emmaus",
+          "score": "52-45",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-20",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Allentown Central Catholic",
+          "score": "48-46",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-15",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Whitehall",
+          "score": "39-53",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-12",
+          "season": "2026",
+          "teamA": "Bethlehem Catholic",
+          "teamB": "Emmaus",
+          "score": "60-45",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-09",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Pocono Mountain East",
+          "score": "54-40",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-06",
+          "season": "2026",
+          "teamA": "Stroudsburg",
+          "teamB": "Emmaus",
+          "score": "63-59",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-20",
+          "season": "2025",
+          "teamA": "Parkland",
+          "teamB": "Emmaus",
+          "score": "42-67",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-16",
+          "season": "2025",
+          "teamA": "Emmaus",
+          "teamB": "Liberty",
+          "score": "46-63",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-13",
+          "season": "2025",
+          "teamA": "Emmaus",
+          "teamB": "Quakertown",
+          "score": "61-33",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        }
+      ],
+      "upcomingGames": [],
+      "hudlTeamId": "109322",
+      "hudlSeasonHeader": {
+        "id": "VGVhbTEwOTMyMg==",
+        "internalId": "109322",
+        "gender": "MENS",
+        "logo": "https://static.hudl.com/users/prod/109322_63bc1addcd4e456eb2de20fe9dc14094.jpg",
+        "name": "Boys Varsity Basketball",
+        "organizationHeader": {
+          "id": "U2Nob29sMTU4NTE=",
+          "orgClassificationId": 4,
+          "organizationName": "Emmaus High School",
+          "__typename": "OrganizationHeader"
+        },
+        "currentSeason": {
+          "seasonId": "U2Vhc29uMzg5NDc1NA==",
+          "internalId": "3894754",
+          "year": 2026,
+          "seasonRecord": {
+            "wins": 5,
+            "losses": 3,
+            "draws": 0,
+            "__typename": "SeasonRecord"
+          },
+          "__typename": "Season"
+        },
+        "primaryColor": "2B7834",
+        "secondaryColor": "FFDD00",
+        "sport": "BASKETBALL",
+        "teamLevel": "VARSITY",
+        "isCoachOrAdmin": false,
+        "teamProfileUrl": "https://fan.hudl.com/usa/pa/emmaus/organization/15851/emmaus-high-school/team/109322/boys-varsity-basketball",
+        "backgroundImages": [],
+        "isTeamProfileHidden": false,
+        "isTestTeam": false,
+        "__typename": "TeamHeader"
+      }
     },
     "Basketball - Girls": {
       "recentGames": [],
