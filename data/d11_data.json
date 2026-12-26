@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:27:47.376731+00:00",
+  "updatedAt": "2026-12-26T22:35:40.799456+00:00",
   "d11sportsLimitPosts": 5,
   "sportzwireStagedFile": "data/sportzwire_staged.json",
   "hudlEmmausFile": "data/hudl_emmaus.json",
@@ -6754,104 +6754,6 @@
       ],
       "upcomingGames": [
         {
-          "date": "12-23",
-          "teamA": "Bethlehem Catholic",
-          "teamB": "Nazareth",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Bethlehem Catholic",
-            "Nazareth",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Dieruff",
-          "teamB": "Pocono Mountain East",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Dieruff",
-            "Pocono Mountain East",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Notre Dame of Green Pond",
-          "teamB": "Jim Thorpe",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Notre Dame of Green Pond",
-            "Jim Thorpe",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Pen Argyl",
-          "teamB": "Catasauqua",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Pen Argyl",
-            "Catasauqua",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Saucon Valley",
-          "teamB": "Northern Lehigh",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Saucon Valley",
-            "Northern Lehigh",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Whitehall",
-          "teamB": "William Allen",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Whitehall",
-            "William Allen",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Stroudsburg",
-          "teamB": "Emmaus",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Stroudsburg",
-            "Emmaus",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
           "date": "12-28",
           "teamA": "Jim Thrope Chistmas Tournament",
           "teamB": "Pocono Mountain East",
@@ -7682,134 +7584,7 @@
           "source": "gimp"
         }
       ],
-      "upcomingGames": [
-        {
-          "date": "12-23",
-          "teamA": "Emmaus",
-          "teamB": "Stroudsburg",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Emmaus",
-            "Stroudsburg",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Northampton",
-          "teamB": "Liberty",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Northampton",
-            "Liberty",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Palmerton",
-          "teamB": "Southern Lehigh",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Palmerton",
-            "Southern Lehigh",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Panther Valley",
-          "teamB": "Southern Lehigh",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Panther Valley",
-            "Southern Lehigh",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Parkland",
-          "teamB": "Pocono Mountain West",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Parkland",
-            "Pocono Mountain West",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Whitehall",
-          "teamB": "William Allen",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Whitehall",
-            "William Allen",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Easton",
-          "teamB": "East Stroudsburg North",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Easton",
-            "East Stroudsburg - North",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Palmerton",
-          "teamB": "Panther Valley",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Palmerton",
-            "Panther Valley",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Saucon Valley",
-          "teamB": "Northern Lehigh",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Saucon Valley",
-            "Northern Lehigh",
-            ""
-          ],
-          "source": "gimp"
-        }
-      ],
+      "upcomingGames": [],
       "leagues": {
         "Eastern Pa Conference": [
           {
@@ -9727,48 +9502,6 @@
       ],
       "upcomingGames": [
         {
-          "date": "12-23",
-          "teamA": "Nativity BVM",
-          "teamB": "Tamaqua",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Nativity BVM",
-            "Tamaqua",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Panther Valley",
-          "teamB": "Shenandoah Valley",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Panther Valley",
-            "Shenandoah Valley",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Pleasant Valley",
-          "teamB": "Lehighton",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Pleasant Valley",
-            "Lehighton",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
           "date": "12-26",
           "teamA": "Marian Catholic",
           "teamB": "MMI Preparatory School",
@@ -10131,6 +9864,17 @@
             "N"
           ],
           "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Easton",
+          "time": "7:00 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
         },
         {
           "date": "12-29",
@@ -10691,17 +10435,6 @@
             "N"
           ],
           "source": "gimp"
-        },
-        {
-          "date": "12-28",
-          "season": "2026",
-          "teamA": "Emmaus",
-          "teamB": "Easton",
-          "time": "7:00 PM",
-          "status": "UPCOMING",
-          "venue": "AT",
-          "source": "hudl",
-          "orgId": "15851"
         },
         {
           "date": "01-05",
@@ -12693,48 +12426,6 @@
         }
       ],
       "upcomingGames": [
-        {
-          "date": "12-23",
-          "teamA": "Catasauqua",
-          "teamB": "Executive Education Academy Charter School",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Catasauqua",
-            "Executive Education Academy Charter School",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Minersville",
-          "teamB": "Panther Valley",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Minersville",
-            "Panther Valley",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-23",
-          "teamA": "Tamaqua",
-          "teamB": "Pocono Mountain East",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-23",
-            "Tamaqua",
-            "Pocono Mountain East",
-            ""
-          ],
-          "source": "gimp"
-        },
         {
           "date": "12-28",
           "teamA": "Allentown Central Catholic",

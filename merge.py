@@ -673,9 +673,36 @@ def build_merged_payload() -> tuple[dict[str, Any], dict[str, Any]]:
         if overflow:
             next_archive_sports[sport_name] = {"recentGames": overflow}
 
+        recent_keys = {matchup_key(rg) for rg in sp.get("recentGames") or [] if isinstance(rg, dict)}
+        try:
+            from zoneinfo import ZoneInfo
+            ny_today = dt.datetime.now(ZoneInfo("America/New_York")).date()
+        except Exception:
+            ny_today = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=5)).date()
+        cleaned_up = []
         for up in sp.get("upcomingGames") or []:
-            if isinstance(up, dict):
-                up["source"] = str(up.get("source") or "").strip()
+            if not isinstance(up, dict):
+                continue
+            up["source"] = str(up.get("source") or "").strip()
+            if matchup_key(up) in recent_keys:
+                continue
+            mmdd = str(up.get("date") or "").strip()
+            m_dt = re.match(r"^(\d{1,2})-(\d{1,2})$", mmdd)
+            if m_dt:
+                mo, da = int(m_dt.group(1)), int(m_dt.group(2))
+                yr_raw = str(up.get("season") or "").strip()
+                yr = int(yr_raw) if yr_raw.isdigit() else (ny_today.year + 1 if (ny_today.month >= 11 and mo <= 4) else ny_today.year)
+                try:
+                    if dt.date(yr, mo, da) < ny_today:
+                        continue
+                except ValueError:
+                    pass
+            cleaned_up.append(up)
+        cleaned_up.sort(key=lambda g: (
+            str(g.get("season") or ("2027" if str(g.get("date") or "").startswith(("01-","02-","03-")) else "2026")),
+            str(g.get("date") or "")
+        ))
+        sp["upcomingGames"] = cleaned_up
 
     attach_media_overrides(sports_data, media_links)
     attach_media_overrides(next_archive_sports, media_links)
