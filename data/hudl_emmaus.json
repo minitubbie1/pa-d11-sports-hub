@@ -165,42 +165,6 @@
           "venue": "VS",
           "source": "hudl",
           "orgId": "15851"
-        },
-        {
-          "date": "12-20",
-          "season": "2025",
-          "teamA": "Parkland",
-          "teamB": "Emmaus",
-          "score": "42-67",
-          "status": "FINAL",
-          "result": "L",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
-          "date": "12-16",
-          "season": "2025",
-          "teamA": "Emmaus",
-          "teamB": "Liberty",
-          "score": "46-63",
-          "status": "FINAL",
-          "result": "L",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
-          "date": "12-13",
-          "season": "2025",
-          "teamA": "Emmaus",
-          "teamB": "Quakertown",
-          "score": "61-33",
-          "status": "FINAL",
-          "result": "W",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
         }
       ],
       "upcomingGames": [],
