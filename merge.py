@@ -576,13 +576,31 @@ def attach_media_overrides(sports_data: dict[str, Any], media_links: dict[str, A
 
 def _is_active_season_game(game, ref_today):
     if not isinstance(game, dict): return False
-    ymd = _parse_md_date(game.get('date'))
-    if not ymd: return True
-    from datetime import date
-    game_dt = date(*ymd)
+    from datetime import date, timedelta
     if hasattr(ref_today, 'date'): ref_today = ref_today.date()
+    raw_d = str(game.get('date') or '').strip()
+    raw_s = str(game.get('season') or '').strip()
+    parts = raw_d.split('-')
+    ymd = None
+    if len(parts) == 3 and all(x.isdigit() for x in parts):
+        ymd = (int(parts[0]), int(parts[1]), int(parts[2]))
+    elif len(parts) == 2 and all(x.isdigit() for x in parts):
+        mo, da = int(parts[0]), int(parts[1])
+        if len(raw_s) == 4 and raw_s.isdigit():
+            ymd = (int(raw_s), mo, da)
+        else:
+            ymd = _parse_md_date(raw_d)
+    if not ymd: return True
+    try:
+        game_dt = date(*ymd)
+    except ValueError:
+        return False
     start = date(ref_today.year if ref_today.month >= 7 else ref_today.year - 1, 7, 1)
-    return start <= game_dt <= date(start.year + 1, 6, 30)
+    end = date(start.year + 1, 6, 30)
+    if not (start <= game_dt <= end): return False
+    has_score = bool(str(game.get('score') or '').strip()) or str(game.get('status') or '').upper() == 'FINAL'
+    if has_score and game_dt > (ref_today + timedelta(days=1)): return False
+    return True
 
 
 def build_merged_payload() -> tuple[dict[str, Any], dict[str, Any]]:
