@@ -8722,18 +8722,6 @@
           "orgId": "15851"
         },
         {
-          "date": "02-02",
-          "season": "2026",
-          "teamA": "Whitehall",
-          "teamB": "Emmaus",
-          "score": "26-51",
-          "status": "FINAL",
-          "result": "L",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
           "date": "01-22",
           "season": "2026",
           "teamA": "Southern Lehigh",
@@ -8747,18 +8735,6 @@
         },
         {
           "date": "01-21",
-          "season": "2026",
-          "teamA": "Emmaus",
-          "teamB": "Allentown Central Catholic",
-          "score": "48-46",
-          "status": "FINAL",
-          "result": "W",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
-          "date": "01-20",
           "season": "2026",
           "teamA": "Emmaus",
           "teamB": "Allentown Central Catholic",
