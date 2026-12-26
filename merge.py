@@ -122,7 +122,7 @@ def _parse_md_date(val):
         return int(parts[0]), int(parts[1]), int(parts[2])
     if len(parts) == 2 and all(x.isdigit() for x in parts):
         mo, da = int(parts[0]), int(parts[1])
-        return (2025 if mo >= 8 else 2026), mo, da
+        from datetime import date; today = date.today(); sy = today.year if today.month >= 7 else today.year - 1; return (sy if mo >= 7 else sy + 1), mo, da
     return None
 
 
@@ -572,6 +572,17 @@ def attach_media_overrides(sports_data: dict[str, Any], media_links: dict[str, A
                 g["media"] = sport_media[exact_k]
             elif matchup_key(g) in by_matchup:
                 g["media"] = by_matchup[matchup_key(g)]
+
+
+def _is_active_season_game(game, ref_today):
+    if not isinstance(game, dict): return False
+    ymd = _parse_md_date(game.get('date'))
+    if not ymd: return True
+    from datetime import date
+    game_dt = date(*ymd)
+    if hasattr(ref_today, 'date'): ref_today = ref_today.date()
+    start = date(ref_today.year if ref_today.month >= 7 else ref_today.year - 1, 7, 1)
+    return start <= game_dt <= date(start.year + 1, 6, 30)
 
 
 def build_merged_payload() -> tuple[dict[str, Any], dict[str, Any]]:
