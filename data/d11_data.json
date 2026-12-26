@@ -1,7 +1,8 @@
 {
-  "updatedAt": "2026-12-26T14:46:05.797455+00:00",
+  "updatedAt": "2026-12-26T19:12:47.391825+00:00",
   "d11sportsLimitPosts": 5,
   "sportzwireStagedFile": "data/sportzwire_staged.json",
+  "hudlEmmausFile": "data/hudl_emmaus.json",
   "sports": {
     "Field Hockey": {
       "asOf": "Field Hockey as of 2026-10-21 6:33 pm",
@@ -17215,6 +17216,102 @@
         ]
       },
       "sourceUrl": "https://powerranking.gimpsoftware.com/Rankings/Volleyball - BoysXIRanking.html"
+    },
+    "Cross Country - Boys": {
+      "recentGames": [],
+      "upcomingGames": [],
+      "classifications": {},
+      "leagues": {}
+    },
+    "Cross Country - Girls": {
+      "recentGames": [],
+      "upcomingGames": [],
+      "classifications": {},
+      "leagues": {}
+    },
+    "Track & Field - Boys": {
+      "recentGames": [],
+      "upcomingGames": [],
+      "classifications": {},
+      "leagues": {}
+    },
+    "Track & Field - Girls": {
+      "recentGames": [],
+      "upcomingGames": [],
+      "classifications": {},
+      "leagues": {}
+    },
+    "Indoor Track & Field - Boys": {
+      "recentGames": [],
+      "upcomingGames": [],
+      "classifications": {},
+      "leagues": {}
+    },
+    "Indoor Track & Field - Girls": {
+      "recentGames": [],
+      "upcomingGames": [],
+      "classifications": {},
+      "leagues": {}
+    },
+    "Swimming & Diving - Boys": {
+      "recentGames": [],
+      "upcomingGames": [],
+      "classifications": {},
+      "leagues": {}
+    },
+    "Swimming & Diving - Girls": {
+      "recentGames": [],
+      "upcomingGames": [],
+      "classifications": {},
+      "leagues": {}
+    },
+    "Diving - Boys": {
+      "recentGames": [],
+      "upcomingGames": [],
+      "classifications": {},
+      "leagues": {}
+    },
+    "Diving - Girls": {
+      "recentGames": [],
+      "upcomingGames": [],
+      "classifications": {},
+      "leagues": {}
+    },
+    "Golf - Girls": {
+      "recentGames": [],
+      "upcomingGames": [],
+      "classifications": {},
+      "leagues": {}
+    },
+    "Rifle - Boys": {
+      "recentGames": [],
+      "upcomingGames": [],
+      "classifications": {},
+      "leagues": {}
+    },
+    "Competitive Spirit - Girls": {
+      "recentGames": [],
+      "upcomingGames": [],
+      "classifications": {},
+      "leagues": {}
+    },
+    "Sideline Cheerleading - Girls": {
+      "recentGames": [],
+      "upcomingGames": [],
+      "classifications": {},
+      "leagues": {}
+    },
+    "Flag Football - Girls": {
+      "recentGames": [],
+      "upcomingGames": [],
+      "classifications": {},
+      "leagues": {}
+    },
+    "Ice Hockey - Boys": {
+      "recentGames": [],
+      "upcomingGames": [],
+      "classifications": {},
+      "leagues": {}
     }
   }
 }
