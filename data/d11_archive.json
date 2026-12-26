@@ -1,8 +1,88 @@
 {
-  "updatedAt": "2026-12-26T19:42:51.253968+00:00",
+  "updatedAt": "2026-12-26T20:00:25.487187+00:00",
   "sports": {
     "Basketball - Boys": {
       "recentGames": [
+        {
+          "date": "12-17",
+          "result": "W",
+          "teamA": "Schuylkill Haven",
+          "teamB": "Weatherly",
+          "score": "78-38",
+          "source": "gimp"
+        },
+        {
+          "date": "12-17",
+          "season": "2025",
+          "teamA": "Emmaus",
+          "teamB": "Liberty",
+          "score": "46-63",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-16",
+          "season": "2025",
+          "teamA": "Emmaus",
+          "teamB": "Liberty",
+          "score": "46-63",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "William Allen",
+          "teamB": "Emmaus",
+          "score": "46-47",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "William Allen",
+          "teamB": "Emmaus",
+          "score": "46-47",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-13",
+          "season": "2025",
+          "teamA": "Emmaus",
+          "teamB": "Quakertown",
+          "score": "61-33",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-12",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Boyertown",
+          "score": "67-64",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
         {
           "date": "12-11",
           "season": "2026",

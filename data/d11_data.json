@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T19:42:51.253968+00:00",
+  "updatedAt": "2026-12-26T20:00:25.487187+00:00",
   "d11sportsLimitPosts": 5,
-  "sportzwireStagedFile": "data\\sportzwire_staged.json",
-  "hudlEmmausFile": "data\\hudl_emmaus.json",
+  "sportzwireStagedFile": "data/sportzwire_staged.json",
+  "hudlEmmausFile": "data/hudl_emmaus.json",
   "sports": {
     "Field Hockey": {
       "asOf": "Field Hockey as of 2026-10-21 6:33 pm",
@@ -8718,6 +8718,18 @@
       },
       "recentGames": [
         {
+          "date": "02-03",
+          "season": "2026",
+          "teamA": "Whitehall",
+          "teamB": "Emmaus",
+          "score": "26-51",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
           "date": "02-02",
           "season": "2026",
           "teamA": "Whitehall",
@@ -8742,6 +8754,18 @@
           "orgId": "15851"
         },
         {
+          "date": "01-21",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Allentown Central Catholic",
+          "score": "48-46",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
           "date": "01-20",
           "season": "2026",
           "teamA": "Emmaus",
@@ -8749,6 +8773,18 @@
           "score": "48-46",
           "status": "FINAL",
           "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-16",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Whitehall",
+          "score": "39-53",
+          "status": "FINAL",
+          "result": "L",
           "venue": "VS",
           "source": "hudl",
           "orgId": "15851"
@@ -8771,6 +8807,18 @@
           "teamA": "Bethlehem Catholic",
           "teamB": "Emmaus",
           "score": "60-45",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "01-10",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Pocono Mountain East",
+          "score": "54-40",
           "status": "FINAL",
           "result": "W",
           "venue": "VS",
@@ -9505,6 +9553,18 @@
           "source": "gimp"
         },
         {
+          "date": "12-18",
+          "season": "2026",
+          "teamA": "East Stroudsburg South",
+          "teamB": "Emmaus",
+          "score": "55-37",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
           "date": "12-17",
           "result": "L",
           "teamA": "Allentown Central Catholic",
@@ -9683,62 +9743,6 @@
           "teamB": "William Allen",
           "score": "42-40",
           "source": "gimp"
-        },
-        {
-          "date": "12-17",
-          "result": "W",
-          "teamA": "Schuylkill Haven",
-          "teamB": "Weatherly",
-          "score": "78-38",
-          "source": "gimp"
-        },
-        {
-          "date": "12-16",
-          "season": "2025",
-          "teamA": "Emmaus",
-          "teamB": "Liberty",
-          "score": "46-63",
-          "status": "FINAL",
-          "result": "L",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
-          "date": "12-15",
-          "season": "2026",
-          "teamA": "William Allen",
-          "teamB": "Emmaus",
-          "score": "46-47",
-          "status": "FINAL",
-          "result": "L",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
-          "date": "12-13",
-          "season": "2025",
-          "teamA": "Emmaus",
-          "teamB": "Quakertown",
-          "score": "61-33",
-          "status": "FINAL",
-          "result": "W",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
-          "date": "12-12",
-          "season": "2026",
-          "teamA": "Emmaus",
-          "teamB": "Boyertown",
-          "score": "67-64",
-          "status": "FINAL",
-          "result": "W",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
         }
       ],
       "upcomingGames": [
