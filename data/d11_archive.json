@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-26T20:00:25.487187+00:00",
+  "updatedAt": "2026-12-26T20:01:09.565726+00:00",
   "sports": {
     "Basketball - Boys": {
       "recentGames": [
+        {
+          "date": "12-17",
+          "season": "2025",
+          "teamA": "Emmaus",
+          "teamB": "Liberty",
+          "score": "46-63",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
         {
           "date": "12-17",
           "result": "W",
@@ -12,35 +24,23 @@
           "source": "gimp"
         },
         {
-          "date": "12-17",
-          "season": "2025",
-          "teamA": "Emmaus",
-          "teamB": "Liberty",
-          "score": "46-63",
-          "status": "FINAL",
-          "result": "L",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
-          "date": "12-16",
-          "season": "2025",
-          "teamA": "Emmaus",
-          "teamB": "Liberty",
-          "score": "46-63",
-          "status": "FINAL",
-          "result": "L",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
           "date": "12-16",
           "season": "2026",
           "teamA": "William Allen",
           "teamB": "Emmaus",
           "score": "46-47",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-16",
+          "season": "2025",
+          "teamA": "Emmaus",
+          "teamB": "Liberty",
+          "score": "46-63",
           "status": "FINAL",
           "result": "L",
           "venue": "VS",
