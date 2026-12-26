@@ -122,7 +122,7 @@ def _parse_md_date(val):
         return int(parts[0]), int(parts[1]), int(parts[2])
     if len(parts) == 2 and all(x.isdigit() for x in parts):
         mo, da = int(parts[0]), int(parts[1])
-        from datetime import date; today = date.today(); sy = today.year if today.month >= 7 else today.year - 1; return (sy if mo >= 7 else sy + 1), mo, da
+        from datetime import datetime; from zoneinfo import ZoneInfo; today = datetime.now(ZoneInfo('America/New_York')).date(); sy = today.year if today.month >= 7 else today.year - 1; return (sy if mo >= 7 else sy + 1), mo, da
     return None
 
 
@@ -601,6 +601,17 @@ def _is_active_season_game(game, ref_today):
     has_score = bool(str(game.get('score') or '').strip()) or str(game.get('status') or '').upper() == 'FINAL'
     if has_score and game_dt > (ref_today + timedelta(days=1)): return False
     return True
+
+
+def clean_hudl_sports(sports):
+    import datetime as _d, zoneinfo as _z
+    ny = _d.datetime.now(_z.ZoneInfo('America/New_York')).date()
+    for v in (sports or {}).values():
+        if isinstance(v, dict) and isinstance(v.get('recentGames'), list):
+            g = [x for x in v['recentGames'] if _is_active_season_game(x, ny)]
+            g.sort(key=lambda x: date_rank(str(x.get('date') or '')), reverse=True)
+            v['recentGames'] = _dedupe_adjacent_hudl_games(g)
+    return sports
 
 
 def build_merged_payload() -> tuple[dict[str, Any], dict[str, Any]]:
