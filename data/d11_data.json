@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:31:51.764327+00:00",
+  "updatedAt": "2026-12-27T09:16:38.159504+00:00",
   "d11sportsLimitPosts": 5,
   "sportzwireStagedFile": "data/sportzwire_staged.json",
   "hudlEmmausFile": "data/hudl_emmaus.json",
@@ -9501,34 +9501,6 @@
         }
       ],
       "upcomingGames": [
-        {
-          "date": "12-26",
-          "teamA": "Marian Catholic",
-          "teamB": "MMI Preparatory School",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-26",
-            "Marian Catholic",
-            "MMI Preparatory School",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-26",
-          "teamA": "Jim Thorpe",
-          "teamB": "Panther Valley",
-          "venue": "N",
-          "time": "",
-          "raw": [
-            "12-26",
-            "Jim Thorpe",
-            "Panther Valley",
-            "N"
-          ],
-          "source": "gimp"
-        },
         {
           "date": "12-27",
           "teamA": "Marian Catholic",
