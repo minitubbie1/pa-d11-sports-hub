@@ -2,7 +2,7 @@
   "source": "hudl",
   "orgId": "15851",
   "school": "Emmaus High School",
-  "updatedAt": "2026-12-26T22:27:46.181505+00:00",
+  "updatedAt": "2026-12-27T03:31:50.642213+00:00",
   "sports": {
     "Football": {
       "recentGames": [
@@ -727,6 +727,17 @@
           "teamA": "Emmaus",
           "teamB": "Easton",
           "time": "6:00 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
+          "date": "12-29",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Easton",
+          "time": "1:30 PM",
           "status": "UPCOMING",
           "venue": "AT",
           "source": "hudl",

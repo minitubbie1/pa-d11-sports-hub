@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:25:12.388797+00:00",
+  "updatedAt": "2026-12-27T03:31:51.764327+00:00",
   "d11sportsLimitPosts": 5,
   "sportzwireStagedFile": "data/sportzwire_staged.json",
   "hudlEmmausFile": "data/hudl_emmaus.json",
@@ -12937,6 +12937,17 @@
             "N"
           ],
           "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Easton",
+          "time": "1:30 PM",
+          "status": "UPCOMING",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
         },
         {
           "date": "12-30",
