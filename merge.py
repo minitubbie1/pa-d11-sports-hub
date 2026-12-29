@@ -27,7 +27,7 @@ SPORTZWIRE_STAGED_PATH = Path(
     os.environ.get("SPORTZWIRE_STAGED_FILE", str(DATA_DIR / "sportzwire_staged.json"))
 )
 
-D11SPORTS_LIMIT_POSTS = int(os.environ.get("D11SPORTS_LIMIT_POSTS", "5"))
+D11SPORTS_LIMIT_POSTS = int(os.environ.get("D11SPORTS_LIMIT_POSTS", \"20\"))
 MAX_ACTIVE_RECENT_GAMES = int(os.environ.get("MAX_ACTIVE_RECENT_GAMES", "120"))
 GITHUB_TOKEN = os.environ.get("KS_GITHUB_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
 GITHUB_REPO = os.environ.get("GITHUB_REPO", "minitubbie1/pa-d11-sports-hub")

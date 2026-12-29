@@ -129,7 +129,7 @@ MONTH_NUM = {
     "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12, "december": 12,
 }
 
-DOW_TOKENS = {"mon", "tue", "tues", "wed", "thu", "thur", "thurs", "fri", "sat", "sun"}
+DOW_TOKENS = {"mon", "tue", "tues", "wed", "thu", "thur", "thurs", "fri", "sat", "sun", "today", "tomorrow"}
 
 EXACT_TEAM_ALIASES = {
     "allen": "William Allen",
