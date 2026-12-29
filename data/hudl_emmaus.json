@@ -2,7 +2,7 @@
   "source": "hudl",
   "orgId": "15851",
   "school": "Emmaus High School",
-  "updatedAt": "2026-12-28T03:31:52.826347+00:00",
+  "updatedAt": "2026-12-29T03:31:52.631983+00:00",
   "sports": {
     "Football": {
       "recentGames": [
@@ -316,17 +316,6 @@
       ],
       "upcomingGames": [
         {
-          "date": "12-28",
-          "season": "2026",
-          "teamA": "Emmaus",
-          "teamB": "Easton",
-          "time": "7:00 PM",
-          "status": "UPCOMING",
-          "venue": "AT",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
           "date": "01-05",
           "season": "2027",
           "teamA": "Dieruff",
@@ -466,7 +455,7 @@
           "internalId": "3894754",
           "year": 2026,
           "seasonRecord": {
-            "wins": 5,
+            "wins": 6,
             "losses": 3,
             "draws": 0,
             "__typename": "SeasonRecord"
@@ -479,7 +468,7 @@
             "internalId": "3894754",
             "year": 2026,
             "seasonRecord": {
-              "wins": 5,
+              "wins": 6,
               "losses": 3,
               "draws": 0,
               "__typename": "SeasonRecord"
@@ -722,17 +711,6 @@
       ],
       "upcomingGames": [
         {
-          "date": "12-28",
-          "season": "2026",
-          "teamA": "Emmaus",
-          "teamB": "Easton",
-          "time": "6:00 PM",
-          "status": "UPCOMING",
-          "venue": "AT",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
           "date": "12-29",
           "season": "2026",
           "teamA": "Emmaus",
@@ -873,7 +851,7 @@
           "year": 2026,
           "seasonRecord": {
             "wins": 5,
-            "losses": 4,
+            "losses": 5,
             "draws": 0,
             "__typename": "SeasonRecord"
           },
@@ -886,7 +864,7 @@
             "year": 2026,
             "seasonRecord": {
               "wins": 5,
-              "losses": 4,
+              "losses": 5,
               "draws": 0,
               "__typename": "SeasonRecord"
             },
