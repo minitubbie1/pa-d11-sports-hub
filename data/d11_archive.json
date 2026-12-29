@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:12:10.434062+00:00",
+  "updatedAt": "2026-12-29T13:16:07.010086+00:00",
   "sports": {
     "Basketball - Boys": {
       "recentGames": [
@@ -374,18 +374,6 @@
         {
           "date": "12-08",
           "season": "2026",
-          "teamA": "Allentown Central Catholic",
-          "teamB": "Emmaus",
-          "score": "43-61",
-          "status": "FINAL",
-          "result": "W",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
-          "date": "12-08",
-          "season": "2026",
           "teamA": "Bethlehem Christian",
           "teamB": "Salem Christian",
           "score": "54-48",
@@ -494,6 +482,18 @@
           "teamB": "Dieruff",
           "score": "50-31",
           "source": "d11sports"
+        },
+        {
+          "date": "12-08",
+          "season": "2026",
+          "teamA": "Allentown Central Catholic",
+          "teamB": "Emmaus",
+          "score": "43-61",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
         },
         {
           "date": "12-07",
@@ -686,18 +686,6 @@
         {
           "date": "12-08",
           "season": "2026",
-          "teamA": "Emmaus",
-          "teamB": "Allentown Central Catholic",
-          "score": "63-48",
-          "status": "FINAL",
-          "result": "W",
-          "venue": "AT",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
-          "date": "12-08",
-          "season": "2026",
           "teamA": "Bethlehem Christian",
           "teamB": "Salem Christian",
           "score": "41-9",
@@ -806,6 +794,18 @@
           "teamB": "Pottsville",
           "score": "41-19",
           "source": "d11sports"
+        },
+        {
+          "date": "12-08",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Allentown Central Catholic",
+          "score": "63-48",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
         },
         {
           "date": "12-07",

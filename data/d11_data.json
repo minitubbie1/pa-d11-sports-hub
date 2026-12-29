@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:12:10.434062+00:00",
+  "updatedAt": "2026-12-29T13:16:07.010086+00:00",
   "d11sportsLimitPosts": 20,
   "sportzwireStagedFile": "data/sportzwire_staged.json",
   "hudlEmmausFile": "data/hudl_emmaus.json",
@@ -10030,20 +10030,6 @@
             "12-29",
             "Delaware Valley",
             "East Stroudsburg - South",
-            ""
-          ],
-          "source": "gimp"
-        },
-        {
-          "date": "12-29",
-          "teamA": "Easton",
-          "teamB": "Emmaus",
-          "venue": "",
-          "time": "",
-          "raw": [
-            "12-29",
-            "Easton",
-            "Emmaus",
             ""
           ],
           "source": "gimp"

@@ -542,6 +542,18 @@ def apply_hudl_master_override(sports_data: dict[str, Any], hudl_path: Path = HU
                 by_matchup[mk] = len(recent) - 1
 
         upcoming = sp.setdefault("upcomingGames", [])
+        if bucket.get("upcomingGames"):
+            upcoming[:] = [
+                ug for ug in upcoming
+                if not (
+                    isinstance(ug, dict)
+                    and str(ug.get("source") or "").lower() not in ("hudl", "manual")
+                    and "Emmaus" in (
+                        canonical_team_name(str(ug.get("teamA") or "")),
+                        canonical_team_name(str(ug.get("teamB") or "")),
+                    )
+                )
+            ]
         up_by_matchup = {
             matchup_key(g): idx for idx, g in enumerate(upcoming) if isinstance(g, dict)
         }
