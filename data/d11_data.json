@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:03:40.330892+00:00",
+  "updatedAt": "2026-12-29T13:12:10.434062+00:00",
   "d11sportsLimitPosts": 20,
   "sportzwireStagedFile": "data/sportzwire_staged.json",
   "hudlEmmausFile": "data/hudl_emmaus.json",
@@ -6672,6 +6672,14 @@
           "source": "gimp"
         },
         {
+          "date": "12-23",
+          "season": "2026",
+          "teamA": "Notre Dame GP",
+          "teamB": "Jim Thorpe",
+          "score": "61-3",
+          "source": "d11sports"
+        },
+        {
           "date": "12-22",
           "result": "L",
           "teamA": "East Stroudsburg South",
@@ -6750,6 +6758,294 @@
           "teamB": "Hamburg",
           "score": "59-18",
           "source": "gimp"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Bangor",
+          "teamB": "Catasauqua",
+          "score": "64-6",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "East Stroudsburg South",
+          "teamB": "William Allen",
+          "score": "48-23",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Easton Area",
+          "teamB": "Stroudsburg",
+          "score": "59-9",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Dierufff",
+          "score": "59-15",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Executive Education Academy",
+          "teamB": "Panther Valley",
+          "score": "36-36",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Northampton",
+          "teamB": "Pocono Mountain West",
+          "score": "57-9",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Northwestern Lehigh",
+          "teamB": "Salisbury",
+          "score": "46-18",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Notre Dame GP",
+          "teamB": "Palisades",
+          "score": "60-0",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Palmerton Area",
+          "teamB": "Northern Lehigh",
+          "score": "40-27",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Parkland",
+          "teamB": "Pleasant Valley",
+          "score": "71-0",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Pine Grove Area",
+          "teamB": "Tri-Valley",
+          "score": "45-15",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Pottsville",
+          "teamB": "Tamaqua Area",
+          "score": "48-24",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Saucon Valley",
+          "teamB": "Wilson Area",
+          "score": "49-18",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Whitehall",
+          "teamB": "Freedom",
+          "score": "53-12",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Wyomissing Area",
+          "teamB": "Schuylkill Haven",
+          "score": "51-15",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "East Stroudsburg North",
+          "teamB": "Pocono Mountain East",
+          "score": "48-24",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-10",
+          "season": "2026",
+          "teamA": "Bangor",
+          "teamB": "Southern Lehigh",
+          "score": "35-33",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-10",
+          "season": "2026",
+          "teamA": "Lehighton",
+          "teamB": "Northern Lehigh",
+          "score": "53-6",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-10",
+          "season": "2026",
+          "teamA": "Northwestern Lehigh",
+          "teamB": "Palmerton Area",
+          "score": "33-27",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-10",
+          "season": "2026",
+          "teamA": "Stroudsburg",
+          "teamB": "East Stroudsburg South",
+          "score": "61-10",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-09",
+          "season": "2026",
+          "teamA": "Bethlehem Catholic",
+          "teamB": "Freedom",
+          "score": "72-0",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-09",
+          "season": "2026",
+          "teamA": "East Stroudsburg North",
+          "teamB": "Pleasant Valley",
+          "score": "40-35",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-09",
+          "season": "2026",
+          "teamA": "Easton Area",
+          "teamB": "Parkland",
+          "score": "39-14",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-09",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Nazareth Area",
+          "score": "33-24",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-09",
+          "season": "2026",
+          "teamA": "Liberty",
+          "teamB": "East Strodusburg South",
+          "score": "65-9",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-09",
+          "season": "2026",
+          "teamA": "Northampton",
+          "teamB": "Whitehall",
+          "score": "41-25",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-09",
+          "season": "2026",
+          "teamA": "Pine Grove Area",
+          "teamB": "Schuylkill Valley",
+          "score": "59-12",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-09",
+          "season": "2026",
+          "teamA": "Pocono Mountain East",
+          "teamB": "Pocono Mountain West",
+          "score": "37-36",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-09",
+          "season": "2026",
+          "teamA": "Pottsville",
+          "teamB": "Williams Valley",
+          "score": "45-18",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-09",
+          "season": "2026",
+          "teamA": "Tri-Valley",
+          "teamB": "North Schuylkill",
+          "score": "36-29",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-09",
+          "season": "2026",
+          "teamA": "Wilson Area",
+          "teamB": "Salisbury",
+          "score": "39-36",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-08",
+          "season": "2026",
+          "teamA": "Bangor",
+          "teamB": "Jim Thorpe",
+          "score": "61-3",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-08",
+          "season": "2026",
+          "teamA": "Blue Mountain",
+          "teamB": "Schuylkill Valley",
+          "score": "63-9",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-08",
+          "season": "2026",
+          "teamA": "Northwestern Lehigh",
+          "teamB": "Northern Lehigh",
+          "score": "60-12",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-08",
+          "season": "2026",
+          "teamA": "Saucon Valley",
+          "teamB": "Palmerton Area",
+          "score": "60-7",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-08",
+          "season": "2026",
+          "teamA": "Wilkes-Barre",
+          "teamB": "Pocono Mountain West",
+          "score": "47-30",
+          "source": "d11sports"
         }
       ],
       "upcomingGames": [],
@@ -7567,6 +7863,174 @@
           "teamB": "Northeastern",
           "score": "45-30",
           "source": "gimp"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Catasauqua",
+          "teamB": "Bangor",
+          "score": "42-27",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "East Stroudsburg South",
+          "teamB": "William Allen",
+          "score": "48-18",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Dieruff",
+          "score": "66-11",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Freedom",
+          "teamB": "Whitehall",
+          "score": "39-28",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Northern Lehigh",
+          "teamB": "Palmerton Area",
+          "score": "48-16",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Panther Valley",
+          "teamB": "Executive Education Academy",
+          "score": "48-24",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Liberty",
+          "score": "47-27",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Pocono Mountain East",
+          "teamB": "East Stroudsburg North",
+          "score": "60-12",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-10",
+          "season": "2026",
+          "teamA": "Bangor",
+          "teamB": "Southern Lehigh",
+          "score": "41-24",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-10",
+          "season": "2026",
+          "teamA": "East Stroudsburg South",
+          "teamB": "Stroudsburg",
+          "score": "48-30",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-10",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Nazareth Area",
+          "score": "54-21",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-10",
+          "season": "2026",
+          "teamA": "Lehighton",
+          "teamB": "Northern Lehigh",
+          "score": "54-23",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-09",
+          "season": "2026",
+          "teamA": "Freedom",
+          "teamB": "Bethlehem Catholic",
+          "score": "66-3",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-09",
+          "season": "2026",
+          "teamA": "Liberty",
+          "teamB": "East Stroudsburg South",
+          "score": "42-36",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-09",
+          "season": "2026",
+          "teamA": "Northampton",
+          "teamB": "Whitehall",
+          "score": "42-36",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-09",
+          "season": "2026",
+          "teamA": "Pine Grove Area",
+          "teamB": "Schuylkill Valley",
+          "score": "48-30",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-09",
+          "season": "2026",
+          "teamA": "Pleasant Valley",
+          "teamB": "East Stroudsburg North",
+          "score": "52-18",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-09",
+          "season": "2026",
+          "teamA": "Pocono Mountain West",
+          "teamB": "Pocono Mountain East",
+          "score": "48-28",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-08",
+          "season": "2026",
+          "teamA": "Bangor",
+          "teamB": "Jim Thorpe",
+          "score": "54-12",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-08",
+          "season": "2026",
+          "teamA": "Saucon Valley",
+          "teamB": "Palmerton Area",
+          "score": "42-18",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-08",
+          "season": "2026",
+          "teamA": "Wilkes-Barre",
+          "teamB": "Pocono Mountain West",
+          "score": "47-30",
+          "source": "d11sports"
         }
       ],
       "upcomingGames": [],
@@ -8566,6 +9030,22 @@
           "orgId": "15851"
         },
         {
+          "date": "12-26",
+          "season": "2026",
+          "teamA": "Marian Catholic",
+          "teamB": "MMI Prep",
+          "score": "54-39",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-26",
+          "season": "2026",
+          "teamA": "Panther Valley",
+          "teamB": "Jim Thorpe",
+          "score": "50-43",
+          "source": "d11sports"
+        },
+        {
           "date": "12-23",
           "result": "L",
           "teamA": "Allentown Central Catholic",
@@ -8684,6 +9164,30 @@
           "teamB": "Lehigh Valley Academy",
           "score": "60-58",
           "source": "gimp"
+        },
+        {
+          "date": "12-23",
+          "season": "2026",
+          "teamA": "Phillipsburg (NJ)",
+          "teamB": "Warren Hills",
+          "score": "39-36",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-23",
+          "season": "2026",
+          "teamA": "Scranton Prep",
+          "teamB": "Executive Education Academy",
+          "score": "72-54",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-23",
+          "season": "2026",
+          "teamA": "Notre Dame-Green Pond",
+          "teamB": "Southern Lehigh",
+          "score": "79-71",
+          "source": "d11sports"
         },
         {
           "date": "12-22",
@@ -8825,6 +9329,14 @@
           "source": "gimp"
         },
         {
+          "date": "12-22",
+          "season": "2026",
+          "teamA": "Notre Dame GP",
+          "teamB": "Southern Lehigh",
+          "score": "79-71",
+          "source": "d11sports"
+        },
+        {
           "date": "12-21",
           "result": "W",
           "teamA": "Blue Mountain",
@@ -8959,6 +9471,30 @@
           "teamB": "Northampton",
           "score": "55-51",
           "source": "gimp"
+        },
+        {
+          "date": "12-21",
+          "season": "2026",
+          "teamA": "Phillipsburg (NJ)",
+          "teamB": "Pope John",
+          "score": "51-35",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-21",
+          "season": "2026",
+          "teamA": "Saucon Valley",
+          "teamB": "Quakertown",
+          "score": "51-43",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-21",
+          "season": "2026",
+          "teamA": "Weatherly",
+          "teamB": "Nativity BVM",
+          "score": "52-39",
+          "source": "d11sports"
         },
         {
           "date": "12-19",
@@ -9155,6 +9691,22 @@
           "teamB": "North Schuylkill",
           "score": "56-37",
           "source": "gimp"
+        },
+        {
+          "date": "12-19",
+          "season": "2026",
+          "teamA": "Conwell Egan",
+          "teamB": "Executive Education Academy",
+          "score": "65-49",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-19",
+          "season": "2026",
+          "teamA": "Salisbury",
+          "teamB": "Lehighton",
+          "score": "47-31",
+          "source": "d11sports"
         },
         {
           "date": "12-18",
@@ -9425,6 +9977,22 @@
           "source": "gimp"
         },
         {
+          "date": "12-17",
+          "season": "2026",
+          "teamA": "Jim Thorpe",
+          "teamB": "Salisbury",
+          "score": "47-45",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-17",
+          "season": "2026",
+          "teamA": "Stroudsburg",
+          "teamB": "Central Catholic",
+          "score": "61-37",
+          "source": "d11sports"
+        },
+        {
           "date": "12-16",
           "season": "2026",
           "teamA": "William Allen",
@@ -9432,66 +10000,6 @@
           "score": "46-47",
           "status": "FINAL",
           "result": "L",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
-          "date": "12-12",
-          "season": "2026",
-          "teamA": "Boyertown",
-          "teamB": "Emmaus",
-          "score": "64-67",
-          "status": "FINAL",
-          "result": "W",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
-          "date": "12-11",
-          "season": "2026",
-          "teamA": "Northampton",
-          "teamB": "Emmaus",
-          "score": "59-57",
-          "status": "FINAL",
-          "result": "L",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
-          "date": "12-08",
-          "season": "2026",
-          "teamA": "Allentown Central Catholic",
-          "teamB": "Emmaus",
-          "score": "43-61",
-          "status": "FINAL",
-          "result": "W",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
-          "date": "12-05",
-          "season": "2026",
-          "teamA": "Wilkes-Barre Area",
-          "teamB": "Emmaus",
-          "score": "82-69",
-          "status": "FINAL",
-          "result": "L",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
-        },
-        {
-          "date": "12-04",
-          "season": "2026",
-          "teamA": "Holy Redeemer",
-          "teamB": "Emmaus",
-          "score": "44-70",
-          "status": "FINAL",
-          "result": "W",
           "venue": "VS",
           "source": "hudl",
           "orgId": "15851"
@@ -11504,6 +12012,14 @@
           "source": "gimp"
         },
         {
+          "date": "12-22",
+          "season": "2026",
+          "teamA": "Phillipsburg (NJ)",
+          "teamB": "Montgomery",
+          "score": "39-28",
+          "source": "d11sports"
+        },
+        {
           "date": "12-21",
           "result": "W",
           "teamA": "Allentown Central Catholic",
@@ -11971,6 +12487,22 @@
           "source": "gimp"
         },
         {
+          "date": "12-17",
+          "season": "2026",
+          "teamA": "Jim Thorpe",
+          "teamB": "Salisbury",
+          "score": "36-28",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-17",
+          "season": "2026",
+          "teamA": "Notre Dame GP",
+          "teamB": "Moravian Academy",
+          "score": "34-31",
+          "source": "d11sports"
+        },
+        {
           "date": "12-16",
           "result": "W",
           "teamA": "Allentown Central Catholic",
@@ -11987,6 +12519,14 @@
           "source": "gimp"
         },
         {
+          "date": "12-16",
+          "season": "2026",
+          "teamA": "Central Catholic",
+          "teamB": "Stroudsburg",
+          "score": "59-14",
+          "source": "d11sports"
+        },
+        {
           "date": "12-15",
           "season": "2026",
           "teamA": "William Allen",
@@ -11997,6 +12537,198 @@
           "venue": "VS",
           "source": "hudl",
           "orgId": "15851"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Bethlehem Christian",
+          "teamB": "Lehigh Valley Academy",
+          "score": "45-38",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Blue Mountain",
+          "teamB": "Tamaqua Area",
+          "score": "39-37",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Catasauqua",
+          "teamB": "Notre Dame Jr/Sr",
+          "score": "59-9",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Jim Thorpe",
+          "teamB": "Pen Argyl",
+          "score": "42-36",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Minersville",
+          "teamB": "Pottsville",
+          "score": "39-21",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Moravian Academy",
+          "teamB": "Palmerton Area",
+          "score": "38-30",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "North Schuylkill",
+          "teamB": "Mahanoy Area",
+          "score": "64-40",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Northwestern Lehigh",
+          "teamB": "Bangor",
+          "score": "56-16",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Notre Dame GP",
+          "teamB": "Northern Lehigh",
+          "score": "54-11",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Pine Grove Area",
+          "teamB": "Panther Valley",
+          "score": "60-50",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Salisbury",
+          "teamB": "Palisades",
+          "score": "33-16",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Saucon Valley",
+          "teamB": "Southern Lehigh",
+          "score": "42-29",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Schuylkill Haven",
+          "teamB": "Nativity BVM",
+          "score": "65-21",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Shenandoah Valley",
+          "teamB": "Marian Catholic",
+          "score": "47-41",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Tri-Valley",
+          "teamB": "Weatherly",
+          "score": "25-23",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Wilkes-Barre",
+          "teamB": "East Stroudsburg South",
+          "score": "59-27",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-15",
+          "season": "2026",
+          "teamA": "Wilson Area",
+          "teamB": "Lehighton",
+          "score": "50-18",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-14",
+          "season": "2026",
+          "teamA": "Central Catholic",
+          "teamB": "Dieruff",
+          "score": "39-25",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-14",
+          "season": "2026",
+          "teamA": "Easton Area",
+          "teamB": "Pleasant Valley",
+          "score": "71-19",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-14",
+          "season": "2026",
+          "teamA": "Freedom",
+          "teamB": "Pocono Mountain West",
+          "score": "47-34",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-14",
+          "season": "2026",
+          "teamA": "Liberty",
+          "teamB": "Stroudsburg",
+          "score": "73-41",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-14",
+          "season": "2026",
+          "teamA": "Nazareth Area",
+          "teamB": "East Stroudsburg North",
+          "score": "75-11",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-14",
+          "season": "2026",
+          "teamA": "Northampton",
+          "teamB": "East Stroudsburg South",
+          "score": "52-31",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-14",
+          "season": "2026",
+          "teamA": "Parkland",
+          "teamB": "Whitehall",
+          "score": "56-36",
+          "source": "d11sports"
         },
         {
           "date": "12-12",
@@ -12023,40 +12755,44 @@
           "orgId": "15851"
         },
         {
-          "date": "12-08",
+          "date": "12-10",
           "season": "2026",
-          "teamA": "Emmaus",
-          "teamB": "Allentown Central Catholic",
-          "score": "63-48",
-          "status": "FINAL",
-          "result": "W",
-          "venue": "AT",
-          "source": "hudl",
-          "orgId": "15851"
+          "teamA": "Bethlehem Catholic",
+          "teamB": "Parkland",
+          "score": "57-51",
+          "source": "d11sports"
         },
         {
-          "date": "12-05",
+          "date": "12-10",
           "season": "2026",
-          "teamA": "Emmaus",
-          "teamB": "Wilson",
-          "score": "38-56",
-          "status": "FINAL",
-          "result": "L",
-          "venue": "AT",
-          "source": "hudl",
-          "orgId": "15851"
+          "teamA": "Blue Mountain",
+          "teamB": "Northwestern Lehigh",
+          "score": "51-36",
+          "source": "d11sports"
         },
         {
-          "date": "12-04",
+          "date": "12-10",
           "season": "2026",
-          "teamA": "Easton",
-          "teamB": "Emmaus",
-          "score": "56-42",
-          "status": "FINAL",
-          "result": "L",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
+          "teamA": "Pen Argyl",
+          "teamB": "Pleasant Valley",
+          "score": "37-24",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-10",
+          "season": "2026",
+          "teamA": "Weatherly",
+          "teamB": "Lincoln Leadership Academy",
+          "score": "27-26",
+          "source": "d11sports"
+        },
+        {
+          "date": "12-10",
+          "season": "2026",
+          "teamA": "Wilkes-Barre",
+          "teamB": "Pottsville",
+          "score": "46-38",
+          "source": "d11sports"
         }
       ],
       "upcomingGames": [
@@ -12336,17 +13072,6 @@
             "N"
           ],
           "source": "gimp"
-        },
-        {
-          "date": "12-29",
-          "season": "2026",
-          "teamA": "Emmaus",
-          "teamB": "Easton",
-          "time": "1:30 PM",
-          "status": "UPCOMING",
-          "venue": "AT",
-          "source": "hudl",
-          "orgId": "15851"
         },
         {
           "date": "12-30",

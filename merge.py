@@ -34,10 +34,7 @@ GITHUB_REPO = os.environ.get("GITHUB_REPO", "minitubbie1/pa-d11-sports-hub")
 GITHUB_BRANCH = os.environ.get("GITHUB_BRANCH", "main")
 WP_SCORES_URL = os.environ.get("WP_SCORES_URL", "")
 
-D11SPORTS_API_URL = (
-    f"https://public-api.wordpress.com/rest/v1.1/sites/d11sports.com/posts/"
-    f"?number={max(1, min(D11SPORTS_LIMIT_POSTS, 100))}"
-)
+D11SPORTS_API_URL = "https://d11sports.com/wp-json/wp/v2/posts"
 
 SCHOOL_ALIASES: dict[str, str] = {
     "east stroudsburg north": "East Stroudsburg North",
@@ -236,43 +233,132 @@ def infer_sport_from_text(text: str) -> str | None:
 def parse_d11sports_posts(limit_posts: int) -> list[dict[str, Any]]:
     if limit_posts <= 0:
         return []
+    per_page = max(1, min(int(limit_posts), 100))
+    sep = "&" if "?" in D11SPORTS_API_URL else "?"
+    url = f"{D11SPORTS_API_URL}{sep}per_page={per_page}"
     try:
-        data = fetch_json_url(D11SPORTS_API_URL)
+        data = fetch_json_url(url)
     except (urllib.error.URLError, json.JSONDecodeError, ValueError):
         return []
 
-    posts = data.get("posts") if isinstance(data, dict) else []
+    posts = data if isinstance(data, list) else (data.get("posts") if isinstance(data, dict) else [])
     if not isinstance(posts, list):
         return []
 
-    extracted: list[dict[str, Any]] = []
-    line_re = re.compile(
-        r"^\s*([A-Za-z0-9&.'\- ()/]+?)\s+(\d{1,3})\s*,\s*([A-Za-z0-9&.'\- ()/]+?)\s+(\d{1,3})\s*$"
+    month_map = {
+        "january": "01", "february": "02", "march": "03", "april": "04",
+        "may": "05", "june": "06", "july": "07", "august": "08",
+        "september": "09", "october": "10", "november": "11", "december": "12",
+    }
+    sec_map = {
+        "basketball (b)": "Basketball - Boys",
+        "boys basketball": "Basketball - Boys",
+        "basketball (g)": "Basketball - Girls",
+        "girls basketball": "Basketball - Girls",
+        "wrestling (b)": "Wrestling - Boys",
+        "boys wrestling": "Wrestling - Boys",
+        "wrestling (g)": "Wrestling - Girls",
+        "girls wrestling": "Wrestling - Girls",
+        "football": "Football",
+        "field hockey": "Field Hockey",
+        "soccer (b)": "Soccer - Boys",
+        "boys soccer": "Soccer - Boys",
+        "soccer (g)": "Soccer - Girls",
+        "girls soccer": "Soccer - Girls",
+        "volleyball (g)": "Volleyball - Girls",
+        "girls volleyball": "Volleyball - Girls",
+        "volleyball (b)": "Volleyball - Boys",
+        "boys volleyball": "Volleyball - Boys",
+        "baseball": "Baseball",
+        "softball": "Softball",
+        "lacrosse (b)": "Lacrosse - Boys",
+        "lacrosse (g)": "Lacrosse - Girls",
+    }
+    non_tracked_headers = (
+        "swimming", "diving", "cross country", "golf", "tennis", "track", "bowling", "rifle", "competitive spirit"
+    )
+    title_dt_re = re.compile(
+        r"(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2}),?\s+(20\d{2})",
+        re.I,
+    )
+    def_re = re.compile(
+        r"^\s*([A-Za-z0-9&.'\- ()/]+?)\s+(?:d\.|def\.)\s+([A-Za-z0-9&.'\- ()/]+?)\s+(\d{1,3})\s*[-\u2013]\s*(\d{1,3})(?:\s*\(?\d*\s*OT\)?)?\.?\s*$",
+        re.I,
+    )
+    comma_re = re.compile(
+        r"^\s*([A-Za-z0-9&.'\- ()/]+?)\s+(\d{1,3})\s*,\s*([A-Za-z0-9&.'\- ()/]+?)\s+(\d{1,3})(?:\s*\(?\d*\s*OT\)?)?\.?\s*$"
     )
 
+    extracted: list[dict[str, Any]] = []
     for post in posts[:limit_posts]:
-        date_raw = str(post.get("date") or "")
-        m_date = re.match(r"^\d{4}-(\d{2})-(\d{2})", date_raw)
-        mmdd = f"{m_date.group(1)}-{m_date.group(2)}" if m_date else ""
-        title = strip_html(str(post.get("title") or ""))
-        content = strip_html(str(post.get("content") or ""))
-        sport = infer_sport_from_text(f"{title}\n{content[:400]}")
-        if not sport or not mmdd:
+        if not isinstance(post, dict):
             continue
+        raw_title = post.get("title")
+        if isinstance(raw_title, dict):
+            raw_title = raw_title.get("rendered") or ""
+        title = strip_html(str(raw_title or "")).strip()
+
+        raw_content = post.get("content")
+        if isinstance(raw_content, dict):
+            raw_content = raw_content.get("rendered") or ""
+        content = strip_html(str(raw_content or ""))
+
+        mmdd = ""
+        season_yr = ""
+        tm = title_dt_re.search(title)
+        if tm:
+            mm_str = month_map[tm.group(1).lower()]
+            mmdd = f"{mm_str}-{int(tm.group(2)):02d}"
+            season_yr = tm.group(3)
+        else:
+            date_raw = str(post.get("date") or "")
+            m_date = re.match(r"^(\d{4})-(\d{2})-(\d{2})", date_raw)
+            if m_date:
+                season_yr = m_date.group(1)
+                mmdd = f"{m_date.group(2)}-{m_date.group(3)}"
+        if not mmdd:
+            continue
+
+        is_roundup = "daily scoreboard" in title.lower() or "scoreboard results" in title.lower()
+        current_sport = None if is_roundup else infer_sport_from_text(f"{title}\n{content[:300]}")
 
         for raw_line in content.splitlines():
             line = raw_line.strip()
-            m = line_re.match(line)
-            if not m:
+            if not line:
                 continue
-            team_a = canonical_team_name(m.group(1))
-            score_a = int(m.group(2))
-            team_b = canonical_team_name(m.group(3))
-            score_b = int(m.group(4))
+            hdr = line.rstrip(":").strip().lower()
+            if line.endswith(":") and len(hdr) <= 40:
+                if hdr in sec_map:
+                    current_sport = sec_map[hdr]
+                    continue
+                if any(h in hdr for h in non_tracked_headers):
+                    current_sport = None
+                    continue
+
+            if not current_sport:
+                continue
+
+            m = def_re.match(line)
+            if m:
+                team_a = canonical_team_name(m.group(1))
+                team_b = canonical_team_name(m.group(2))
+                score_a, score_b = int(m.group(3)), int(m.group(4))
+            else:
+                m = comma_re.match(line)
+                if not m:
+                    continue
+                team_a = canonical_team_name(m.group(1))
+                score_a = int(m.group(2))
+                team_b = canonical_team_name(m.group(3))
+                score_b = int(m.group(4))
+
+            if not team_a or not team_b or team_a == team_b:
+                continue
             extracted.append(
                 {
-                    "sport": sport,
+                    "sport": current_sport,
                     "date": mmdd,
+                    "season": season_yr,
                     "teamA": team_a,
                     "teamB": team_b,
                     "score": f"{score_a}-{score_b}",
@@ -280,6 +366,7 @@ def parse_d11sports_posts(limit_posts: int) -> list[dict[str, Any]]:
                 }
             )
     return extracted
+
 
 
 def load_existing_json(path: Path) -> dict[str, Any]:
@@ -303,6 +390,7 @@ def apply_d11sports_enrichment(sports_data: dict[str, Any], limit_posts: int = 5
         recent = sports_data[sport].setdefault("recentGames", [])
         game = {
             "date": item["date"],
+            "season": item.get("season") or "",
             "teamA": item["teamA"],
             "teamB": item["teamB"],
             "score": item["score"],
@@ -702,6 +790,25 @@ def build_merged_payload() -> tuple[dict[str, Any], dict[str, Any]]:
             str(g.get("season") or ("2027" if str(g.get("date") or "").startswith(("01-","02-","03-")) else "2026")),
             str(g.get("date") or "")
         ))
+        by_emmaus_slot: dict[tuple[str, str], dict[str, Any]] = {}
+        deduped_up: list[dict[str, Any]] = []
+        for up in cleaned_up:
+            t_str = str(up.get("time") or "").strip()
+            has_em = "Emmaus" in (up.get("teamA"), up.get("teamB"))
+            if has_em and t_str and t_str.upper() != "TBD":
+                sk = (str(up.get("date") or ""), t_str)
+                prev_up = by_emmaus_slot.get(sk)
+                if prev_up is None:
+                    by_emmaus_slot[sk] = up
+                    deduped_up.append(up)
+                else:
+                    if str(up.get("venue") or "").upper() == "VS" and str(prev_up.get("venue") or "").upper() != "VS":
+                        idx = deduped_up.index(prev_up)
+                        deduped_up[idx] = up
+                        by_emmaus_slot[sk] = up
+            else:
+                deduped_up.append(up)
+        cleaned_up = deduped_up
         sp["upcomingGames"] = cleaned_up
 
     attach_media_overrides(sports_data, media_links)
