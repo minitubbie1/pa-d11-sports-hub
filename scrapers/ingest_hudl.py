@@ -155,9 +155,35 @@ def main() -> None:
         "sports": sports,
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    args.output.write_text(json.dumps(_dedupe_same_slot_upcoming(out), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote {args.output} (sport={args.sport}, header={bool(header)}, recent={len(recent)}, upcoming={len(upcoming)})")
 
+
+
+def _dedupe_same_slot_upcoming(payload: dict) -> dict:
+    for bucket in (payload.get("sports") or {}).values():
+        if not isinstance(bucket, dict) or not isinstance(bucket.get("upcomingGames"), list):
+            continue
+        by_slot = {}
+        out_list = []
+        for g in bucket["upcomingGames"]:
+            if not isinstance(g, dict):
+                continue
+            d = str(g.get("date") or "").strip()
+            t = str(g.get("time") or "").strip()
+            if d and t and t.upper() != "TBD":
+                sk = (d, t)
+                prev = by_slot.get(sk)
+                if prev is None:
+                    by_slot[sk] = g
+                    out_list.append(g)
+                elif str(g.get("venue") or "").upper() == "VS" and str(prev.get("venue") or "").upper() != "VS":
+                    out_list[out_list.index(prev)] = g
+                    by_slot[sk] = g
+            else:
+                out_list.append(g)
+        bucket["upcomingGames"] = out_list
+    return payload
 
 if __name__ == "__main__":
     main()
