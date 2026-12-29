@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T09:53:57.473067+00:00",
-  "d11sportsLimitPosts": 5,
+  "updatedAt": "2026-12-29T13:03:40.330892+00:00",
+  "d11sportsLimitPosts": 20,
   "sportzwireStagedFile": "data/sportzwire_staged.json",
   "hudlEmmausFile": "data/hudl_emmaus.json",
   "sports": {
@@ -8554,6 +8554,18 @@
       },
       "recentGames": [
         {
+          "date": "12-28",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Immaculata",
+          "score": "59-51",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
           "date": "12-23",
           "result": "L",
           "teamA": "Allentown Central Catholic",
@@ -11287,6 +11299,18 @@
         ]
       },
       "recentGames": [
+        {
+          "date": "12-28",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Easton",
+          "score": "40-54",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
         {
           "date": "12-23",
           "result": "W",

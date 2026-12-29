@@ -2,7 +2,7 @@
   "source": "hudl",
   "orgId": "15851",
   "school": "Emmaus High School",
-  "updatedAt": "2026-12-29T03:31:52.631983+00:00",
+  "updatedAt": "2026-12-29T13:03:39.213289+00:00",
   "sports": {
     "Football": {
       "recentGames": [
@@ -217,6 +217,18 @@
     },
     "Basketball - Boys": {
       "recentGames": [
+        {
+          "date": "12-28",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Immaculata",
+          "score": "59-51",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
         {
           "date": "12-21",
           "season": "2026",
@@ -612,6 +624,18 @@
     },
     "Basketball - Girls": {
       "recentGames": [
+        {
+          "date": "12-28",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Easton",
+          "score": "40-54",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
         {
           "date": "12-19",
           "season": "2026",
