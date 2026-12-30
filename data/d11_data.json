@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:15:36.049839+00:00",
+  "updatedAt": "2026-12-30T03:31:56.181320+00:00",
   "d11sportsLimitPosts": 20,
   "sportzwireStagedFile": "data/sportzwire_staged.json",
   "hudlEmmausFile": "data/hudl_emmaus.json",
@@ -9030,6 +9030,18 @@
           "orgId": "15851"
         },
         {
+          "date": "12-28",
+          "season": "2026",
+          "teamA": "Emmaus",
+          "teamB": "Easton",
+          "score": "52-59",
+          "status": "FINAL",
+          "result": "L",
+          "venue": "AT",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
           "date": "12-26",
           "season": "2026",
           "teamA": "Marian Catholic",
@@ -9991,18 +10003,6 @@
           "teamB": "Central Catholic",
           "score": "61-37",
           "source": "d11sports"
-        },
-        {
-          "date": "12-16",
-          "season": "2026",
-          "teamA": "William Allen",
-          "teamB": "Emmaus",
-          "score": "46-47",
-          "status": "FINAL",
-          "result": "L",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
         }
       ],
       "upcomingGames": [
@@ -11794,6 +11794,18 @@
       },
       "recentGames": [
         {
+          "date": "12-29",
+          "season": "2026",
+          "teamA": "Wilson",
+          "teamB": "Emmaus",
+          "score": "41-64",
+          "status": "FINAL",
+          "result": "W",
+          "venue": "VS",
+          "source": "hudl",
+          "orgId": "15851"
+        },
+        {
           "date": "12-28",
           "season": "2026",
           "teamA": "Emmaus",
@@ -12771,14 +12783,6 @@
           "teamB": "Lincoln Leadership Academy",
           "score": "27-26",
           "source": "d11sports"
-        },
-        {
-          "date": "12-10",
-          "season": "2026",
-          "teamA": "Wilkes-Barre",
-          "teamB": "Pottsville",
-          "score": "46-38",
-          "source": "d11sports"
         }
       ],
       "upcomingGames": [
@@ -13019,17 +13023,6 @@
             "N"
           ],
           "source": "gimp"
-        },
-        {
-          "date": "12-29",
-          "season": "2026",
-          "teamA": "Wilson",
-          "teamB": "Emmaus",
-          "time": "1:30 PM",
-          "status": "UPCOMING",
-          "venue": "VS",
-          "source": "hudl",
-          "orgId": "15851"
         },
         {
           "date": "12-29",
