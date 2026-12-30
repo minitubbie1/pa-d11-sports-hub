@@ -1,9 +1,18 @@
-name: Sync D11 Data
+name: D11 Sync
 
 on:
   schedule:
     - cron: "*/30 * * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      d11sports_limit_posts:
+        description: "D11Sports post lookback (default 5, backfill ~30)"
+        required: false
+        default: "5"
+      max_active_recent_games:
+        description: "Max games kept in d11_data.json recentGames before archiving"
+        required: false
+        default: "120"
 
 permissions:
   contents: write
@@ -20,21 +29,39 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install dependencies
-        run: python -m pip install --upgrade pip beautifulsoup4
+      - name: Stage SportzWire Firestore Listen dump
+        run: |
+          if [ -f data/sportzwire_channel.txt ] && [ -f scrapers/ingest_sportzwire.py ]; then
+            python scrapers/ingest_sportzwire.py \
+              --input data/sportzwire_channel.txt \
+              --output data/sportzwire_staged.json
+          else
+            echo "Skipping SportzWire staging (using existing data/sportzwire_staged.json if present)."
+          fi
 
-      - name: Sync 12-29 Gimp Basketball - Boys recent games
-        run: python ./scrapers/sync_gimp_boys_bb.py
+      - name: Run merge pipeline
+        env:
+          D11SPORTS_LIMIT_POSTS: ${{ github.event.inputs.d11sports_limit_posts || '5' }}
+          MAX_ACTIVE_RECENT_GAMES: ${{ github.event.inputs.max_active_recent_games || '120' }}
+          SPORTZWIRE_STAGED_FILE: data/sportzwire_staged.json
+          HUDL_EMMAUS_FILE: data/hudl_emmaus.json
+          KS_GITHUB_TOKEN: ${{ secrets.KS_GITHUB_TOKEN }}
+        run: python merge.py
 
-      - name: Sync 12-29 Gimp Basketball - Girls recent games
-        run: python ./scrapers/sync_gimp_girls_bb.py
-
-      - name: Commit and push updated d11_data.json
+      - name: Commit updated feeds
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/d11_data.json scrapers/sync_gimp_boys_bb.py scrapers/sync_gimp_girls_bb.py
-          if ! git diff --staged --quiet; then
-            git commit -m "Sync 12-29 Gimp Basketball recent games"
-            git push origin main
+          git add data/d11_data.json data/d11_archive.json
+          if [ -f data/sportzwire_staged.json ]; then
+            git add data/sportzwire_staged.json
+          fi
+          if [ -f data/hudl_emmaus.json ]; then
+            git add data/hudl_emmaus.json
+          fi
+          if git diff --staged --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "Sync District 11 scoreboard data"
+            git push
           fi
