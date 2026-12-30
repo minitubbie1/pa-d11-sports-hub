@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:38:40.613403+00:00",
+  "updatedAt": "2026-12-30T15:36:16.256574+00:00",
   "d11sportsLimitPosts": 20,
   "sportzwireStagedFile": "data/sportzwire_staged.json",
   "hudlEmmausFile": "data/hudl_emmaus.json",
@@ -9018,6 +9018,190 @@
       },
       "recentGames": [
         {
+          "date": "12-29",
+          "result": "L",
+          "teamA": "Bethlehem Christian",
+          "teamB": "Catasauqua",
+          "score": "70-52",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "W",
+          "teamA": "Blue Mountain",
+          "teamB": "Wyomissing",
+          "score": "54-42",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "W",
+          "teamA": "East Stroudsburg - North",
+          "teamB": "Pen Argyl",
+          "score": "74-49",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "L",
+          "teamA": "East Stroudsburg - South",
+          "teamB": "Delaware Valley",
+          "score": "48-33",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "W",
+          "teamA": "Easton",
+          "teamB": "Emmaus",
+          "score": "59-52",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "L",
+          "teamA": "Executive Education Academy Charter School",
+          "teamB": "Reading",
+          "score": "76-72",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "W",
+          "teamA": "Freedom",
+          "teamB": "Pocono Mountain East",
+          "score": "54-30",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "W",
+          "teamA": "Lehigh Valley Academy Regional Charter School",
+          "teamB": "Octorara",
+          "score": "62-43",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "W",
+          "teamA": "Liberty",
+          "teamB": "William Allen",
+          "score": "60-59",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "W",
+          "teamA": "Minersville",
+          "teamB": "Pine Grove Area",
+          "score": "60-31",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "L",
+          "teamA": "Nativity BVM",
+          "teamB": "Northern Lebanon",
+          "score": "45-42",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "L",
+          "teamA": "Nazareth",
+          "teamB": "Pennridge",
+          "score": "59-53",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "W",
+          "teamA": "Northampton",
+          "teamB": "Bethlehem Catholic",
+          "score": "55-44",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "W",
+          "teamA": "Northern Lehigh",
+          "teamB": "Pleasant Valley",
+          "score": "54-34",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "W",
+          "teamA": "Northwestern Lehigh",
+          "teamB": "Southern Lehigh",
+          "score": "46-37",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "W",
+          "teamA": "Notre Dame Jr/Sr",
+          "teamB": "Wilson Area (11)",
+          "score": "64-62",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "L",
+          "teamA": "Pocono Mountain West",
+          "teamB": "Wilkes-Barre",
+          "score": "56-52",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "W",
+          "teamA": "Pottsville",
+          "teamB": "Dieruff",
+          "score": "69-62",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "L",
+          "teamA": "Salem Christian",
+          "teamB": "Eastern Lebanon County",
+          "score": "67-58",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "L",
+          "teamA": "Stroudsburg",
+          "teamB": "Dallas",
+          "score": "67-62",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "W",
+          "teamA": "Tri-Valley",
+          "teamB": "Upper Dauphin",
+          "score": "68-54",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "W",
+          "teamA": "Whitehall",
+          "teamB": "Delaware County Christian School",
+          "score": "47-39",
+          "source": "gimp"
+        },
+        {
+          "date": "12-29",
+          "result": "W",
+          "teamA": "Williams Valley",
+          "teamB": "Millersburg",
+          "score": "57-41",
+          "source": "gimp"
+        },
+        {
           "date": "12-28",
           "season": "2026",
           "teamA": "Emmaus",
@@ -9042,6 +9226,174 @@
           "orgId": "15851"
         },
         {
+          "date": "12-28",
+          "result": "L",
+          "teamA": "Allentown Central Catholic",
+          "teamB": "Notre Dame of Green Pond",
+          "score": "63-46",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "L",
+          "teamA": "Bethlehem Christian",
+          "teamB": "Pleasant Valley",
+          "score": "56-45",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "L",
+          "teamA": "Catasauqua",
+          "teamB": "Northern Lehigh",
+          "score": "73-66",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "L",
+          "teamA": "Dieruff",
+          "teamB": "Southern Lehigh",
+          "score": "64-51",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "L",
+          "teamA": "East Stroudsburg - North",
+          "teamB": "Freedom",
+          "score": "50-45",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "W",
+          "teamA": "East Stroudsburg - South",
+          "teamB": "Minisink Valley-NY",
+          "score": "46-34",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "W",
+          "teamA": "Easton",
+          "teamB": "Phillipsburg (NJ)",
+          "score": "57-52",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "W",
+          "teamA": "Emmaus",
+          "teamB": "Immaculata (NJ)",
+          "score": "59-51",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "W",
+          "teamA": "Executive Education Academy Charter School",
+          "teamB": "Hazleton",
+          "score": "71-49",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "W",
+          "teamA": "Jim Thorpe",
+          "teamB": "MMI Preparatory School",
+          "score": "50-33",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "W",
+          "teamA": "Minersville",
+          "teamB": "Eastern Lebanon County",
+          "score": "67-32",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "W",
+          "teamA": "Nativity BVM",
+          "teamB": "Lancaster Country Day School",
+          "score": "42-33",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "W",
+          "teamA": "Northwestern Lehigh",
+          "teamB": "Pottsville",
+          "score": "47-45",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "L",
+          "teamA": "Parkland",
+          "teamB": "Abington Senior",
+          "score": "49-44",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "L",
+          "teamA": "Pen Argyl",
+          "teamB": "Pocono Mountain East",
+          "score": "61-51",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "W",
+          "teamA": "Pine Grove Area",
+          "teamB": "Salem Christian",
+          "score": "62-55",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "W",
+          "teamA": "Salisbury Township",
+          "teamB": "Kutztown",
+          "score": "45-33",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "W",
+          "teamA": "Schuylkill Haven",
+          "teamB": "Hamburg",
+          "score": "74-59",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "W",
+          "teamA": "Tri-Valley",
+          "teamB": "Millersburg",
+          "score": "80-55",
+          "source": "gimp"
+        },
+        {
+          "date": "12-28",
+          "result": "L",
+          "teamA": "Williams Valley",
+          "teamB": "Upper Dauphin",
+          "score": "63-57",
+          "source": "gimp"
+        },
+        {
+          "date": "12-27",
+          "result": "L",
+          "teamA": "Marian Catholic",
+          "teamB": "Panther Valley",
+          "score": "51-37",
+          "source": "gimp"
+        },
+        {
           "date": "12-26",
           "season": "2026",
           "teamA": "Marian Catholic",
@@ -9056,6 +9408,22 @@
           "teamB": "Jim Thorpe",
           "score": "50-43",
           "source": "d11sports"
+        },
+        {
+          "date": "12-26",
+          "result": "L",
+          "teamA": "Jim Thorpe",
+          "teamB": "Panther Valley",
+          "score": "50-43",
+          "source": "gimp"
+        },
+        {
+          "date": "12-26",
+          "result": "W",
+          "teamA": "Marian Catholic",
+          "teamB": "MMI Preparatory School",
+          "score": "54-39",
+          "source": "gimp"
         },
         {
           "date": "12-23",
@@ -9200,6 +9568,22 @@
           "teamB": "Southern Lehigh",
           "score": "79-71",
           "source": "d11sports"
+        },
+        {
+          "date": "12-23",
+          "result": "W",
+          "teamA": "Mahanoy Area",
+          "teamB": "Williams Valley",
+          "score": "56-42",
+          "source": "gimp"
+        },
+        {
+          "date": "12-23",
+          "result": "L",
+          "teamA": "Pine Grove Area",
+          "teamB": "Tri-Valley",
+          "score": "62-48",
+          "source": "gimp"
         },
         {
           "date": "12-22",
