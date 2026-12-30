@@ -1,4 +1,4 @@
-﻿import json
+import json
 import re
 import time
 from datetime import datetime, timezone
@@ -72,8 +72,21 @@ def _game_key(g: dict) -> tuple[str, str, str, str]:
     )
 
 
+def resolve_data_json_path() -> Path:
+    repo_root = Path(__file__).resolve().parents[1]
+    candidates = [
+        repo_root / "data" / "d11_data.json",
+        Path.cwd() / "data" / "d11_data.json",
+        Path(r"C:\Repos\pa-d11-sports-hub\data\d11_data.json"),
+    ]
+    for candidate in candidates:
+        if candidate.exists():
+            return candidate
+    return candidates[0]
+
+
 def main() -> None:
-    json_path = Path(r"C:\Repos\pa-d11-sports-hub\data\d11_data.json")
+    json_path = resolve_data_json_path()
     data = json.loads(json_path.read_text(encoding="utf-8"))
     sport_obj = data.setdefault("sports", {}).setdefault(SPORT_KEY, {})
     existing = sport_obj.get("recentGames") or []
@@ -98,6 +111,7 @@ def main() -> None:
     print(
         json.dumps(
             {
+                "json_path": str(json_path),
                 "parsed_gimp_count": len(gimp_games),
                 "merged_recent_count": len(merged),
                 "gimp_12_29_count": sum(
