@@ -1,8 +1,80 @@
 {
-  "updatedAt": "2026-12-31T07:46:19.151367+00:00",
+  "updatedAt": "2026-12-31T12:22:48.462727+00:00",
   "sports": {
     "Basketball - Boys": {
       "recentGames": [
+        {
+          "date": "12-19",
+          "result": "W",
+          "teamA": "East Stroudsburg South",
+          "teamB": "Pocono Mountain East",
+          "score": "39-34",
+          "source": "gimp"
+        },
+        {
+          "date": "12-19",
+          "result": "L",
+          "teamA": "Executive Education Academy Charter School",
+          "teamB": "Conwell-Egan Catholic HS",
+          "score": "65-49",
+          "source": "gimp"
+        },
+        {
+          "date": "12-19",
+          "result": "W",
+          "teamA": "Freedom",
+          "teamB": "Whitehall",
+          "score": "55-39",
+          "source": "gimp"
+        },
+        {
+          "date": "12-19",
+          "result": "W",
+          "teamA": "Jim Thorpe",
+          "teamB": "Palisades",
+          "score": "50-37",
+          "source": "gimp"
+        },
+        {
+          "date": "12-19",
+          "result": "W",
+          "teamA": "Lehigh Valley Academy Regional Charter School",
+          "teamB": "New Hope-Solebury",
+          "score": "76-51",
+          "source": "gimp"
+        },
+        {
+          "date": "12-19",
+          "result": "L",
+          "teamA": "Lehighton",
+          "teamB": "Salisbury Township",
+          "score": "47-31",
+          "source": "gimp"
+        },
+        {
+          "date": "12-19",
+          "result": "L",
+          "teamA": "Lincoln Leadership Academy Charter School",
+          "teamB": "Dock Mennonite Academy",
+          "score": "38-68",
+          "source": "gimp"
+        },
+        {
+          "date": "12-19",
+          "result": "W",
+          "teamA": "Mahanoy",
+          "teamB": "Marian Catholic",
+          "score": "51-50",
+          "source": "gimp"
+        },
+        {
+          "date": "12-19",
+          "result": "L",
+          "teamA": "Minersville",
+          "teamB": "Mount Carmel",
+          "score": "71-58",
+          "source": "gimp"
+        },
         {
           "date": "12-19",
           "result": "W",
@@ -1037,6 +1109,70 @@
     },
     "Basketball - Girls": {
       "recentGames": [
+        {
+          "date": "12-17",
+          "result": "W",
+          "teamA": "Jim Thorpe",
+          "teamB": "Salisbury Township",
+          "score": "36-28",
+          "source": "gimp"
+        },
+        {
+          "date": "12-17",
+          "result": "L",
+          "teamA": "Lehigh Valley Academy Regional Charter School",
+          "teamB": "Lincoln Leadership Academy Charter School",
+          "score": "41-36",
+          "source": "gimp"
+        },
+        {
+          "date": "12-17",
+          "result": "L",
+          "teamA": "Lehighton",
+          "teamB": "Pen Argyl",
+          "score": "45-32",
+          "source": "gimp"
+        },
+        {
+          "date": "12-17",
+          "result": "L",
+          "teamA": "Liberty",
+          "teamB": "Northampton",
+          "score": "54-41",
+          "source": "gimp"
+        },
+        {
+          "date": "12-17",
+          "result": "L",
+          "teamA": "Moravian Academy",
+          "teamB": "Notre Dame of Green Pond",
+          "score": "34-31",
+          "source": "gimp"
+        },
+        {
+          "date": "12-17",
+          "result": "L",
+          "teamA": "Northern Lehigh",
+          "teamB": "Wilson",
+          "score": "53-25",
+          "source": "gimp"
+        },
+        {
+          "date": "12-17",
+          "result": "W",
+          "teamA": "Northwestern Lehigh",
+          "teamB": "Southern Lehigh",
+          "score": "45-33",
+          "source": "gimp"
+        },
+        {
+          "date": "12-17",
+          "result": "L",
+          "teamA": "Panther Valley",
+          "teamB": "Tamaqua",
+          "score": "59-40",
+          "source": "gimp"
+        },
         {
           "date": "12-17",
           "season": "2026",
